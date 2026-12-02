@@ -7089,7 +7089,7 @@ window.X6_PROGRESS = (() => { const got = {}; return (k, loaded, total) => {
   if (bar) bar.style.width = pct + '%'; if (box) box.setAttribute('aria-valuenow', String(pct));
 }; })();
 if (!document.createElement('canvas').getContext('webgl2')) { window.X6_FALLBACK(); } else {
-const BUILD_ID = '204e03880e1dc23e';
+const BUILD_ID = '2fd5833809b6e781';
 // ===== 00_util.js =====
 // ---- utilities: seeded randomness, easing, small vector helpers, the one Blender-to-three conversion ----------------
 // Every number in the data is in Blender's world: metres, Z up, x right, y towards the back wall. Everything in the
@@ -10114,7 +10114,11 @@ const X5A = (() => {
     // the models as published: Draco-compressed copies (tools/compress_x5.sh, assets/x5c/; &draco=0 loads the originals)
     const glb = new URLSearchParams(location.search).get('draco') === '0' ? `assets/x5/${n}.glb` : `assets/x5c/${n}.glb`;
     const prog = e => { if (window.X6_PROGRESS) window.X6_PROGRESS(n, e.loaded, e.lengthComputable ? e.total : 0); };
-    const [g, side] = await Promise.all([loader.loadAsync(glb, prog), fetch(`assets/x5/${n}.x6.json`).then(r => r.json())]);
+    // a dropped request on a slow or busy connection is tried again (up to three times, a second apart, then two)
+    // before the page gives up on X5's models and plays X6's own set: one failed fetch had sent a visitor there
+    const again = async (f, k = 0) => { try { return await f(); } catch (e) { if (k >= 2) throw e; await new Promise(r => setTimeout(r, 1000 * (k + 1))); return again(f, k + 1); } };
+    const json = url => fetch(url).then(r => { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); });
+    const [g, side] = await Promise.all([again(() => loader.loadAsync(glb, prog)), again(() => json(`assets/x5/${n}.x6.json`))]);
     const root = g.scene, nodes = new Map();
     root.name = 'X5-' + n;
     root.traverse(o => {
@@ -10152,8 +10156,8 @@ const X5A = (() => {
     // prototype (grass blades, leaves, flowers, whose material is white), is the colour itself and otherwise tints its
     // texture (each roof tile, cobble and stone its own shade). The glb carries only the placements.
     if (INSTANCED.has(n)) {
-      const ij = await fetch(`assets/x5/${n}.instances.json`).then(r => r.json());
-      const bin = await fetch(`assets/x5/${ij.bin}`).then(r => r.arrayBuffer());
+      const ij = await again(() => json(`assets/x5/${n}.instances.json`));
+      const bin = await again(() => fetch(`assets/x5/${ij.bin}`).then(r => { if (!r.ok) throw new Error(ij.bin + ' ' + r.status); return r.arrayBuffer(); }));
       for (const s of ij.sets) {
         const node = nodes.get(s.node); if (!node) { console.warn(n, 'has no instancer', s.node); continue; }
         const col = new THREE.InstancedBufferAttribute(new Float32Array(bin, s.colour_offset, s.count * 3), 3);
