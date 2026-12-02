@@ -7089,7 +7089,7 @@ window.X6_PROGRESS = (() => { const got = {}; return (k, loaded, total) => {
   if (bar) bar.style.width = pct + '%'; if (box) box.setAttribute('aria-valuenow', String(pct));
 }; })();
 if (!document.createElement('canvas').getContext('webgl2')) { window.X6_FALLBACK(); } else {
-const BUILD_ID = '794c5080120ed93b';
+const BUILD_ID = '594dc424d936c388';
 // ===== 00_util.js =====
 // ---- utilities: seeded randomness, easing, small vector helpers, the one Blender-to-three conversion ----------------
 // Every number in the data is in Blender's world: metres, Z up, x right, y towards the back wall. Everything in the
@@ -10437,9 +10437,45 @@ const X5A = (() => {
       }
     }
   }
+  // the carpenter's eyes: X5's shots aim them (gaze targets, mostly on the broom); X6 had left them at rest, staring
+  // ahead. In the head's own frame (+Z forward, +Y up, +X his left), each eye turns towards the target: the pair's mean
+  // yaw within opt.yaw degrees, pitch within opt.down below and opt.up above, the eyes converging by six tenths of the
+  // difference (at most 4 degrees each). A target more than opt.off degrees round leaves them at rest (X5's head carries
+  // a big look). The lids follow the pitch only (upper 0.35, lower 0.2: a lid does not roll sideways with the eye), and
+  // a blink (opt.blink, 0 to 1) closes both onto each other. Ideas from a study of github.com/awesomeguy2323/keep-warm's
+  // rig (no code taken: that repository has no licence)
+  const EYES = ['eye.L', 'eye.R'], LUP = ['lid_up.L', 'lid_up.R'], LLO = ['lid_lo.L', 'lid_lo.R'];
+  const _qa = new THREE.Quaternion(), _qb = new THREE.Quaternion(), XA = new THREE.Vector3(1, 0, 0), YA = new THREE.Vector3(0, 1, 0);
+  const rotYX = (yaw, pitch) => _qa.setFromAxisAngle(YA, yaw).clone().multiply(_qb.setFromAxisAngle(XA, -pitch));
+  function aimEyes(target, opt = {}) {
+    const d = drivers.find(x => x.asset === 'carpenter'); if (!d) return null;
+    const A0 = d.a, head = d.bones.head, all = [...EYES, ...LUP, ...LLO];
+    d.eyeRest ||= Object.fromEntries(all.map(n => { const b = A0.nodes.get(n); return [n, b ? b.quaternion.clone() : null]; }));
+    for (const n of all) { const b = A0.nodes.get(n); if (b && d.eyeRest[n]) b.quaternion.copy(d.eyeRest[n]); }
+    if (!A0.root.visible) return null;
+    const o = Object.assign({ yaw: 15, up: 10, down: 22, off: 55, blink: 0, lidClose: 28 }, opt);
+    let yawL = 0, yawR = 0, pitch = 0, aimed = false;
+    if (target) {
+      const tl = target.clone().applyMatrix4(head.matrixWorld.clone().invert());
+      const ang = {};
+      for (const n of EYES) { const b = A0.nodes.get(n); if (!b) return null; const v = tl.clone().sub(b.position);
+        ang[n] = [Math.atan2(v.x, v.z), Math.atan2(v.y, Math.hypot(v.x, v.z))]; }
+      const mean = (ang['eye.L'][0] + ang['eye.R'][0]) / 2, half = (ang['eye.R'][0] - ang['eye.L'][0]) / 2 * 0.6;
+      const p = (ang['eye.L'][1] + ang['eye.R'][1]) / 2;
+      if (Math.abs(mean) <= o.off * DEG && p > -o.off * DEG) {
+        const m = clamp(mean, -o.yaw * DEG, o.yaw * DEG), h = clamp(half, -1 * DEG, 4 * DEG);
+        yawL = m - h; yawR = m + h; pitch = clamp(p, -o.down * DEG, o.up * DEG); aimed = true;
+      }
+    }
+    EYES.forEach((n, i) => { const b = A0.nodes.get(n); b.quaternion.copy(rotYX(i ? yawR : yawL, pitch)).multiply(d.eyeRest[n]); });
+    const bl = clamp(o.blink, 0, 1);
+    LUP.forEach(n => { const b = A0.nodes.get(n); if (b) b.quaternion.copy(rotYX(0, pitch * 0.35 * (1 - bl) - o.lidClose * DEG * bl)).multiply(d.eyeRest[n]); });
+    LLO.forEach(n => { const b = A0.nodes.get(n); if (b) b.quaternion.copy(rotYX(0, pitch * 0.2 * (1 - bl) + o.lidClose * 0.4 * DEG * bl)).multiply(d.eyeRest[n]); });
+    return aimed ? { yaw: +((yawL + yawR) / 2 / DEG).toFixed(2), pitch: +(pitch / DEG).toFixed(2) } : null;
+  }
   const castRoots = () => [...drivers.map(d => d.a.root), ...(broomGlb ? [broomGlb] : [])];
   const node = nm => byName.get(nm);
-  return { load, applyUnit, attachBroom, attachCharacter, poseCharacters, castRoots, node, A, on: () => on, toThree, C, Ci, mB, guardNormals, streetSun };
+  return { load, applyUnit, attachBroom, attachCharacter, poseCharacters, aimEyes, castRoots, node, A, on: () => on, toThree, C, Ci, mB, guardNormals, streetSun };
 })();
 
 window.X5A = X5A;                                     // for the review probes
@@ -11347,7 +11383,13 @@ const FILMRT = (() => {
         R.fire.intensity = 0;
         core.position.copy(b2t(...at)); core.target.position.copy(b2t(at[0] + d[0], at[1] + d[1], at[2] + d[2]));
         core.color.copy(lin(X.core.rgb)); core.angle = 0.9; core.penumbra = 0.4; core.distance = 0; core.decay = 2;
-        core.intensity = (cd('core') + cd('glow')) * flick;
+        core.intensity = cd('core') * flick;
+        // the glow (X5's point deep in the grate) on X6's own fire point, unused under X5's rigs: it lights the inside of
+        // the firebox and the kettle, which the outward core spot could not (they had stayed dark against X5's clips).
+        // Its reach is cut at 0.6 m; the breast's outer faces turn away from it, so it cannot light them through stone. Its
+        // strength stands for the core's light bounced round the box, which Cycles traces and the probes are too coarse
+        // to hold (&boxgain=)
+        if (X.glow) { const g = X.glow.at; R.fire.position.copy(b2t(g[0], g[1], g[2] + 0.04)); R.fire.color.copy(lin(X.glow.rgb || X.core.rgb)); R.fire.distance = 0.6; R.fire.decay = 2; R.fire.intensity = (cd('glow') + cd('core')) * S.boxGain * flick; }
         // the side light on the lantern's point and the spill on the first extra slot (no hearth unit has either)
         if (X.side) { const l = R.lane; l.distance = 0; l.decay = 2; l.position.copy(b2t(...X.side.at)); l.color.copy(lin(X.side.rgb)); l.intensity = cd('side') * flick; }
         if (X.spill) {
@@ -11561,6 +11603,17 @@ const FILMRT = (() => {
     return out;
   }
 
+  // a blink: closed over 2 frames, held 1, open over 3; one every 3 to 5 s, the first 0.8 to 2.4 s in, seeded per unit
+  function blinkAt(u, f) {
+    const R = rng([...u.id].reduce((h, c) => h * 31 + c.charCodeAt(0), 7) >>> 0);
+    let t = Math.round((0.8 + 1.6 * R()) * FPS);
+    while (t <= f + 6) {
+      const x = f - t;
+      if (x >= -2 && x <= 4) return x < 0 ? (x + 3) / 3 : x === 0 ? 1 : 1 - x / 4;
+      t += Math.round((3 + 2 * R()) * FPS);
+    }
+    return 0;
+  }
   // ---------- footsteps from a root path (for walks with no X5 plan: BR34 and the neighbours) ----------
   // Each foot lands half a step ahead of the body, stays planted while the body passes over it, then swings to the next
   // plant: a pure function of distance travelled, so it never slides; when the body stops, the feet settle beside it.
@@ -11844,7 +11897,19 @@ const FILMRT = (() => {
       if (C) (C.plan ? planPose : blockingPose)(u, f, cast.carp);
     }
     posePeople(u, f, cast);
-    if (X5A.on()) X5A.poseCharacters();                     // X5's skinned characters follow X6's posed puppets
+    if (X5A.on()) {
+      X5A.poseCharacters();                                  // X5's skinned characters follow X6's posed puppets
+      // his eyes on the broom's collar, the target averaged over the last eight frames (the eyes trail a moving broom
+      // a little, as eyes do, rather than locking to it), and a blink every three to five seconds on a seeded schedule
+      // per unit; &eyes=0 leaves them at rest. Both are pure functions of the frame: no history is kept
+      let tb = null;
+      if (cast.broom.root.visible && S.q.get('eyes') !== '0') {
+        tb = V3(0, 0, 0); let wsum = 0;
+        for (const k of [8, 6, 4, 2, 0]) { const w = 1 + (8 - k) / 4; poseBroom(u, Math.max(1, f - k), cast); tb.addScaledVector(b2t(...targetPoint(u, 'broom_light', f, cast)), w); wsum += w; }
+        tb.multiplyScalar(1 / wsum); poseBroom(u, f, cast);
+      }
+      X5A.aimEyes(tb, { yaw: +(S.q.get('eyeyaw') || 15), down: +(S.q.get('eyedown') || 22), blink: S.q.get('blink') === '0' ? 0 : blinkAt(u, f) });
+    }
     if (S.duck) {                                            // X5's duck: the spill fades as his head comes within far m
       const D = S.duck, h = cast.carp.P.head;
       const d = h.visible ? new THREE.Vector3().setFromMatrixPosition(h.matrix).distanceTo(D.at) : 9;   // Blender metres
@@ -12043,6 +12108,7 @@ const FILMRT = (() => {
       S.skyVis = +(q.get('skyvis') || 1); S.aoOut = +(q.get('aor') || 1.5); S.aoOutBias = +(q.get('aob') || 0.0015);
       S.aoK = S.post.ao.uniforms.uAOK.value; S.aoOutK = +(q.get('aokx') || 1.6);
       S.skyOn = q.get('sky') !== '0';
+      S.boxGain = +(q.get('boxgain') || 1.5);
       S.q = q; S.keyLook = S.x5rig && q.get('key') !== '0' && !!window.LOOKDEV; }
     GI.patchAll(S.scene);
     // the baked bounce light, when it was baked by this very build (film/gi.js; tools/capture.mjs --bake-gi)
