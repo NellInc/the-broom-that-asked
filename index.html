@@ -7089,7 +7089,7 @@ window.X6_PROGRESS = (() => { const got = {}; return (k, loaded, total) => {
   if (bar) bar.style.width = pct + '%'; if (box) box.setAttribute('aria-valuenow', String(pct));
 }; })();
 if (!document.createElement('canvas').getContext('webgl2')) { window.X6_FALLBACK(); } else {
-const BUILD_ID = '594dc424d936c388';
+const BUILD_ID = '204e03880e1dc23e';
 // ===== 00_util.js =====
 // ---- utilities: seeded randomness, easing, small vector helpers, the one Blender-to-three conversion ----------------
 // Every number in the data is in Blender's world: metres, Z up, x right, y towards the back wall. Everything in the
@@ -11722,6 +11722,27 @@ const FILMRT = (() => {
   // X5's acting where the blocking has none of it: a deeper kneel and a bow, and a fingertip set on a point (BR25: his
   // right index finger resting on the boards beside the old scorch mark, one small tap at 35 to 54). The body is posed
   // once with the bow, the shoulder read from it, and the wrist aimed so the finger, continuing the forearm, lands.
+  // BR31: X5 poses the carpenter just beyond the frame's left edge, bowed over, his right forearm and open hand
+  // reaching in from the top left towards the broom's heap (X5-broom-showcase/blender/shots/BR31_hand.py: stance B11,
+  // root (1.20, 1.23) facing 250 degrees, the hand from W0 (1.010, 1.970, 0.525), settling a few millimetres by frame
+  // 34, then lower and out to W2 (0.935, 1.845, 0.490) over frames 86 to 122). The grey blocking X6 reads has no
+  // carpenter in BR31, so he is staged here: BR25's kneeling, bowed body (no further drop), frozen at its first frame, set at X5's stance by the
+  // hold, with the reach aiming his hand along X5's path. &br31=0 leaves him out
+  function stageBR31() {
+    const u = byId.BR31, src = byId.BR25 && byId.BR25.carp;
+    if (!u || u.carp || !src || new URLSearchParams(location.search).get('br31') === '0') return;
+    const frozen = {};
+    for (const [k, t] of Object.entries(src.blocking)) {
+      if (t && t.p && t.q) frozen[k] = { p: { c: T(t.p, 1) }, q: { c: TQ(t.q, 1) } };
+      else if (t && t.p) frozen[k] = { p: { c: T(t.p, 1) } };
+      else if (t && t.q) frozen[k] = { q: { c: TQ(t.q, 1) } };
+      else frozen[k] = t && ('c' in t || 'f' in t) ? { c: T(t, 1) } : t;
+    }
+    const W0 = [1.010, 1.970, 0.525], S1 = [1.006, 1.967, 0.519], W2 = [0.935, 1.845, 0.490];
+    u.carp = { blocking: frozen, hands: 'blocking', hold: { root_xy: [1.20, 1.23], yaw: 250 },
+               reach: { side: 'R', bow: 50, drop: 0, headBow: 18, hand: 0.09, flex: 12,
+                        path: [[1, ...W0], [34, ...S1], [86, ...S1], [122, ...W2]] } };
+  }
   function reachPose(rc, f, rig, pose) {
     pose.world.hips[2] -= rc.drop || 0;
     const bow = (k, v) => { const r = pose.rot[k] = { ...(pose.rot[k] || {}) }; r.bow = (r.bow || 0) + v; };
@@ -11731,7 +11752,11 @@ const FILMRT = (() => {
     const fr = CARP.apply(rig, pose), sg = rc.side === 'L' ? 1 : -1, R0 = CARP.REST;
     const sh = fr.chestF.pt([sg * R0.sh[0], 0, R0.sh[2] - R0.chest[2]]);
     const lift = rc.tap && f > rc.tap[0] && f < rc.tap[1] ? rc.tap[2] * Math.sin(Math.PI * (f - rc.tap[0]) / (rc.tap[1] - rc.tap[0])) : 0;
-    const tip = V3(rc.tip[0], rc.tip[1], rc.tip[2] + lift), d = tip.clone().sub(sh).normalize();
+    // a fixed point, or a path of [frame, x, y, z] keys eased between (smootherstep)
+    let tp = rc.tip;
+    if (rc.path) { const P = rc.path; tp = P[P.length - 1].slice(1);
+      for (let i = 1; i < P.length; i++) if (f <= P[i][0]) { const a = P[i - 1], b = P[i], k = smootherstep(clamp((f - a[0]) / Math.max(1, b[0] - a[0]), 0, 1)); tp = [1, 2, 3].map(j => lerp(a[j], b[j], k)); break; } }
+    const tip = V3(tp[0], tp[1], tp[2] + lift), d = tip.clone().sub(sh).normalize();
     const wrist = tip.clone().addScaledVector(d, -(rc.hand || 0.16));
     const pole = fr.chestF.pt([sg * 0.55, 0.3, -0.15]);             // the elbow out to his side and back
     const arm = () => { pose.arms[rc.side] = { ik: { wrist: [wrist.x, wrist.y, wrist.z], pole: [pole.x, pole.y, pole.z], flex: rc.flex ?? 8 } }; };
@@ -12089,6 +12114,7 @@ const FILMRT = (() => {
   function init(stage) {
     S = stage;
     U().forEach(u => { byId[u.id] = u; });
+    stageBR31();
     S.rig = makeRig(S.scene);
     S.rtA = S.post.target(); S.rtB = S.post.target();
     S.giOn = new URLSearchParams(location.search).get('gi') !== '0';
@@ -12120,7 +12146,9 @@ const FILMRT = (() => {
   // every workshop unit's grid, as plain data for film/gi.js
   const giBake = () => { const units = {}; for (const u of U()) { giPrepare(u.id); if (giCache[u.id]) units[u.id] = GI.toData(giCache[u.id]); } return { build: BUILD_ID, rig: S.x5rig ? 'x5' : 'x6', units }; };
   const giPrepare = id => { const u = byId[id]; if (giWanted() && u.set.place === 'workshop' && !giCache[id]) giCache[id] = giCapture(u); };
-  return { init, drawFilm, drawUnit, gates, live, byId, units: U, gait, giStats, giPrepare, giBake, duration: () => window.FILM.duration };
+  // a new post pass at another resolution (the page's adaptive quality): the dissolve's two targets go with it
+  function setPost(p) { const old = S.post; S.post = p; S.rtA.dispose(); S.rtB.dispose(); S.rtA = p.target(); S.rtB = p.target(); old.dispose(); }
+  return { init, setPost, drawFilm, drawUnit, gates, live, byId, units: U, gait, giStats, giPrepare, giBake, duration: () => window.FILM.duration };
 })();
 
 // ===== 70_live.js =====
@@ -12529,7 +12557,8 @@ const POST = (() => {
     const target = () => new THREE.WebGLRenderTarget(w, h, { type: THREE.UnsignedByteType });
     function blend(a, b, mix) { blendM.uniforms.tA.value = a.texture; blendM.uniforms.tB.value = b.texture; blendM.uniforms.uMix.value = mix;
       quad.material = blendM; renderer.setRenderTarget(null); renderer.render(scene, ortho); }
-    return { render, ao, comp, target, blend };
+    const dispose = () => { for (const x of [rt, depth, rtAO, ao, comp, blendM]) x.dispose(); };
+    return { render, ao, comp, target, blend, dispose, dpr };
   }
   return { make };
 })();
@@ -12594,11 +12623,26 @@ const X6 = await (async () => {
     renderer.setTransparentSort((a, b) => a.groupOrder - b.groupOrder || a.renderOrder - b.renderOrder || b.z - a.z || ok(a) - ok(b));
   }
   const camera = new THREE.PerspectiveCamera(40, W / H, 0.05, 120);
-  const post = POST.make(renderer, W, H, dpr);
+  let post = POST.make(renderer, W, H, dpr);
   FILMRT.init({ scene, renderer, set, cast, camera, post });
   // the view transform: AgX with the Medium High Contrast look, as X5 renders (&view=aces for the earlier ACES)
-  if (q.get('view') === 'aces') post.comp.uniforms.uView.value = 0;
-  if (q.get('contrast')) post.comp.uniforms.uContrast.value = +q.get('contrast');
+  const viewSettings = p => { if (q.get('view') === 'aces') p.comp.uniforms.uView.value = 0; if (q.get('contrast')) p.comp.uniforms.uContrast.value = +q.get('contrast'); };
+  viewSettings(post);
+  // adaptive quality (the live page only, unless &dpr= fixes it): while the film plays, a two-second window under 24
+  // frames a second steps the render resolution down (2, 1.5, 1, 0.75 times the 1280 by 720 frame), never back up
+  const STEPS = [2, 1.5, 1, 0.75], adapt = { on: !capture && !q.get('dpr'), frames: 0, t0: 0, dpr };
+  const adaptStep = now => {
+    if (!adapt.on) return;
+    if (!adapt.t0) { adapt.t0 = now; adapt.frames = 0; return; }
+    adapt.frames++;
+    if (now - adapt.t0 < 2000) return;
+    const fps = adapt.frames * 1000 / (now - adapt.t0); adapt.t0 = now; adapt.frames = 0;
+    const next = STEPS.find(s => s < adapt.dpr - 1e-6);
+    if (fps >= 24 || next == null) return;
+    adapt.dpr = next; renderer.setPixelRatio(next); renderer.setSize(W, H, false);
+    post = POST.make(renderer, W, H, next); viewSettings(post); FILMRT.setPost(post);
+    console.info(`X6: ${fps.toFixed(1)} fps; resolution now ${next} times 1280 by 720`);
+  };
 
   // ---------- drawing ----------
   let last = { overlay: null, local: 0 };
@@ -12677,8 +12721,8 @@ const X6 = await (async () => {
       if (state.playing) {
         let t = !unitId && !snd.paused ? snd.currentTime : (now - state.t0) / 1000;
         if (t >= span) { t = 0; state.t0 = now; if (!unitId) snd.currentTime = 0; }
-        draw(t);
-      } else if (LIVE.busy()) draw(state.t);             // a tap or a drag still moving while the film waits
+        draw(t); adaptStep(now);
+      } else { adapt.t0 = 0; if (LIVE.busy()) draw(state.t); }             // a tap or a drag still moving while the film waits
       requestAnimationFrame(tick);
     };
     const pause = () => {
