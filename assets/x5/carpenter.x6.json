@@ -1,0 +1,4962 @@
+{
+ "asset": "carpenter",
+ "schema": "x6-x5-export/1",
+ "blender": "5.2.0 LTS",
+ "input": {
+  "blend": "/Users/nellwatson/Documents/GitHub/AIFables/output/fable-films/X5-broom-showcase/blender/assets/carpenter.blend",
+  "sha256": "94089f4ee471efe82a6f7cf6e798d7d5f89ecddb0cbdcfc554791ae00fabbb03",
+  "bytes": 23502602,
+  "collections": [
+   "ASSET-carpenter"
+  ]
+ },
+ "settings": {
+  "density_px_per_m": 1024,
+  "atlas_max": 2048,
+  "bake_samples": 8,
+  "margin_px": 8
+ },
+ "axis": "glTF Y up: Blender (x, y, z) -> glTF (x, z, -y). At the three.js scene root the glb sits where X6's WORLD group (rotation.x = -PI/2) puts Blender coordinates; inside WORLD wrap it in a group with rotation.x = +PI/2.",
+ "exclusions": [
+  {
+   "name": "COL-CARP-apron.00",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-apron.00.s1",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-apron.00.s2",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-apron.00.s3",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-apron.01.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-apron.01.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-apron.01.s1.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-apron.01.s1.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-apron.01.s2.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-apron.01.s2.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-apron.01.s3.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-apron.01.s3.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-apron.02.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-apron.02.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-apron.02.s1.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-apron.02.s1.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-apron.02.s2.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-apron.02.s2.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-apron.02.s3.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-apron.02.s3.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-apron.03.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-apron.03.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-apron.03.s1.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-apron.03.s1.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-belly",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-chest",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-finger.index.01.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-finger.index.01.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-finger.index.tip.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-finger.index.tip.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-finger.middle.01.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-finger.middle.01.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-finger.middle.tip.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-finger.middle.tip.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-finger.pinky.01.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-finger.pinky.01.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-finger.pinky.tip.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-finger.pinky.tip.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-finger.ring.01.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-finger.ring.01.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-finger.ring.tip.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-finger.ring.tip.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-foot.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-foot.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-forearm.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-forearm.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-hair",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-hand.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-hand.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-head",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-head.jaw",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-head.nose",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-pelvis",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-shin.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-shin.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-thigh.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-thigh.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-thumb.01.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-thumb.01.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-thumb.tip.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-thumb.tip.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-toe.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-toe.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-upper_arm.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-upper_arm.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-CARP-waist",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  }
+ ],
+ "lights": [],
+ "nodes": {
+  "_curls": {
+   "CARP-hair-curls": {
+    "source": "CARP-hair",
+    "instances": 3266,
+    "weighted_groups": 5,
+    "how": "geometry-node curls realised into one mesh, each curl weighted rigidly with the bone weights GN stamped on its instance; they follow the bones, not the face's shape keys"
+   },
+   "CARP-head-curls": {
+    "source": "CARP-head",
+    "instances": 2465,
+    "weighted_groups": 5,
+    "how": "geometry-node curls realised into one mesh, each curl weighted rigidly with the bone weights GN stamped on its instance; they follow the bones, not the face's shape keys"
+   }
+  },
+  "RIG-carp": {
+   "type": "ARMATURE",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "bones": [
+    {
+     "name": "root",
+     "parent": null,
+     "head": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "tail": [
+      0.0,
+      0.25,
+      0.0
+     ],
+     "roll": 0.0,
+     "deform": false
+    },
+    {
+     "name": "hips",
+     "parent": "root",
+     "head": [
+      0.0,
+      0.0,
+      0.93
+     ],
+     "tail": [
+      0.0,
+      0.22,
+      0.93
+     ],
+     "roll": 0.0,
+     "deform": false
+    },
+    {
+     "name": "pelvis",
+     "parent": "hips",
+     "head": [
+      0.0,
+      0.0,
+      0.93
+     ],
+     "tail": [
+      0.0,
+      0.0,
+      0.8
+     ],
+     "roll": -3.141593,
+     "deform": true
+    },
+    {
+     "name": "thigh.L",
+     "parent": "pelvis",
+     "head": [
+      0.122,
+      0.0,
+      0.888
+     ],
+     "tail": [
+      0.125,
+      -0.047,
+      0.481
+     ],
+     "roll": 3.134222,
+     "deform": true
+    },
+    {
+     "name": "shin.L",
+     "parent": "thigh.L",
+     "head": [
+      0.125,
+      -0.047,
+      0.481
+     ],
+     "tail": [
+      0.127,
+      0.0,
+      0.076
+     ],
+     "roll": 3.136655,
+     "deform": true
+    },
+    {
+     "name": "foot.L",
+     "parent": "shin.L",
+     "head": [
+      0.127,
+      0.0,
+      0.076
+     ],
+     "tail": [
+      0.127,
+      -0.127,
+      0.028
+     ],
+     "roll": 3.141592,
+     "deform": true
+    },
+    {
+     "name": "toe.L",
+     "parent": "foot.L",
+     "head": [
+      0.127,
+      -0.127,
+      0.028
+     ],
+     "tail": [
+      0.127,
+      -0.172,
+      0.026
+     ],
+     "roll": 3.141593,
+     "deform": true
+    },
+    {
+     "name": "MCH-aim-apron.02.L",
+     "parent": "thigh.L",
+     "head": [
+      0.13977,
+      -0.1343,
+      0.481
+     ],
+     "tail": [
+      0.14052,
+      -0.13264,
+      0.44104
+     ],
+     "roll": 3.122901,
+     "deform": false
+    },
+    {
+     "name": "MCH-aim-apron.01.L",
+     "parent": "thigh.L",
+     "head": [
+      0.22615,
+      -0.0513,
+      0.481
+     ],
+     "tail": [
+      0.22736,
+      -0.04991,
+      0.44104
+     ],
+     "roll": 3.111355,
+     "deform": false
+    },
+    {
+     "name": "MCH-aim-apron.03.L",
+     "parent": "thigh.L",
+     "head": [
+      0.22048,
+      0.06218,
+      0.481
+     ],
+     "tail": [
+      0.22166,
+      0.06321,
+      0.44103
+     ],
+     "roll": 3.112114,
+     "deform": false
+    },
+    {
+     "name": "thigh.R",
+     "parent": "pelvis",
+     "head": [
+      -0.122,
+      0.0,
+      0.888
+     ],
+     "tail": [
+      -0.125,
+      -0.047,
+      0.481
+     ],
+     "roll": -3.134222,
+     "deform": true
+    },
+    {
+     "name": "shin.R",
+     "parent": "thigh.R",
+     "head": [
+      -0.125,
+      -0.047,
+      0.481
+     ],
+     "tail": [
+      -0.127,
+      0.0,
+      0.076
+     ],
+     "roll": -3.136655,
+     "deform": true
+    },
+    {
+     "name": "foot.R",
+     "parent": "shin.R",
+     "head": [
+      -0.127,
+      0.0,
+      0.076
+     ],
+     "tail": [
+      -0.127,
+      -0.127,
+      0.028
+     ],
+     "roll": 3.141592,
+     "deform": true
+    },
+    {
+     "name": "toe.R",
+     "parent": "foot.R",
+     "head": [
+      -0.127,
+      -0.127,
+      0.028
+     ],
+     "tail": [
+      -0.127,
+      -0.172,
+      0.026
+     ],
+     "roll": 3.141593,
+     "deform": true
+    },
+    {
+     "name": "MCH-aim-apron.03.R",
+     "parent": "thigh.R",
+     "head": [
+      -0.22048,
+      0.06218,
+      0.481
+     ],
+     "tail": [
+      -0.22166,
+      0.06321,
+      0.44103
+     ],
+     "roll": -3.112114,
+     "deform": false
+    },
+    {
+     "name": "MCH-aim-apron.01.R",
+     "parent": "thigh.R",
+     "head": [
+      -0.22615,
+      -0.0513,
+      0.481
+     ],
+     "tail": [
+      -0.22736,
+      -0.04991,
+      0.44104
+     ],
+     "roll": -3.111355,
+     "deform": false
+    },
+    {
+     "name": "MCH-aim-apron.02.R",
+     "parent": "thigh.R",
+     "head": [
+      -0.13977,
+      -0.1343,
+      0.481
+     ],
+     "tail": [
+      -0.14052,
+      -0.13264,
+      0.44104
+     ],
+     "roll": -3.122901,
+     "deform": false
+    },
+    {
+     "name": "MCH-apron.03.R",
+     "parent": "pelvis",
+     "head": [
+      -0.20783,
+      0.04964,
+      0.888
+     ],
+     "tail": [
+      -0.22222,
+      0.06218,
+      0.4
+     ],
+     "roll": -3.112114,
+     "deform": false
+    },
+    {
+     "name": "apron.03.R",
+     "parent": "MCH-apron.03.R",
+     "head": [
+      -0.20783,
+      0.04964,
+      0.888
+     ],
+     "tail": [
+      -0.22222,
+      0.06218,
+      0.4
+     ],
+     "roll": -3.112114,
+     "deform": true
+    },
+    {
+     "name": "apron_give.03.R",
+     "parent": "apron.03.R",
+     "head": [
+      -0.21985,
+      0.06218,
+      0.583
+     ],
+     "tail": [
+      -0.22222,
+      0.06218,
+      0.4
+     ],
+     "roll": -3.128657,
+     "deform": true
+    },
+    {
+     "name": "MCH-apron.01.R",
+     "parent": "pelvis",
+     "head": [
+      -0.21318,
+      -0.06829,
+      0.888
+     ],
+     "tail": [
+      -0.22794,
+      -0.0513,
+      0.4
+     ],
+     "roll": -3.111355,
+     "deform": false
+    },
+    {
+     "name": "apron.01.R",
+     "parent": "MCH-apron.01.R",
+     "head": [
+      -0.21318,
+      -0.06829,
+      0.888
+     ],
+     "tail": [
+      -0.22794,
+      -0.0513,
+      0.4
+     ],
+     "roll": -3.111355,
+     "deform": true
+    },
+    {
+     "name": "apron_give.01.R",
+     "parent": "apron.01.R",
+     "head": [
+      -0.22551,
+      -0.0513,
+      0.583
+     ],
+     "tail": [
+      -0.22794,
+      -0.0513,
+      0.4
+     ],
+     "roll": -3.128324,
+     "deform": true
+    },
+    {
+     "name": "MCH-apron.02.R",
+     "parent": "pelvis",
+     "head": [
+      -0.13175,
+      -0.15455,
+      0.888
+     ],
+     "tail": [
+      -0.14087,
+      -0.1343,
+      0.4
+     ],
+     "roll": -3.122901,
+     "deform": false
+    },
+    {
+     "name": "apron.02.R",
+     "parent": "MCH-apron.02.R",
+     "head": [
+      -0.13175,
+      -0.15455,
+      0.888
+     ],
+     "tail": [
+      -0.14087,
+      -0.1343,
+      0.4
+     ],
+     "roll": -3.122901,
+     "deform": true
+    },
+    {
+     "name": "apron_give.02.R",
+     "parent": "apron.02.R",
+     "head": [
+      -0.13937,
+      -0.1343,
+      0.583
+     ],
+     "tail": [
+      -0.14087,
+      -0.1343,
+      0.4
+     ],
+     "roll": -3.133392,
+     "deform": true
+    },
+    {
+     "name": "MCH-apron.00a",
+     "parent": "pelvis",
+     "head": [
+      0.0,
+      -0.18749,
+      0.888
+     ],
+     "tail": [
+      0.0,
+      -0.166,
+      0.4
+     ],
+     "roll": -3.141593,
+     "deform": false
+    },
+    {
+     "name": "MCH-apron.00",
+     "parent": "MCH-apron.00a",
+     "head": [
+      0.0,
+      -0.18749,
+      0.888
+     ],
+     "tail": [
+      0.0,
+      -0.166,
+      0.4
+     ],
+     "roll": -3.141593,
+     "deform": false
+    },
+    {
+     "name": "apron.00",
+     "parent": "MCH-apron.00",
+     "head": [
+      0.0,
+      -0.18749,
+      0.888
+     ],
+     "tail": [
+      0.0,
+      -0.166,
+      0.4
+     ],
+     "roll": -3.141593,
+     "deform": true
+    },
+    {
+     "name": "apron_give.00",
+     "parent": "apron.00",
+     "head": [
+      0.0,
+      -0.166,
+      0.583
+     ],
+     "tail": [
+      0.0,
+      -0.166,
+      0.4
+     ],
+     "roll": -3.141593,
+     "deform": true
+    },
+    {
+     "name": "MCH-apron.02.L",
+     "parent": "pelvis",
+     "head": [
+      0.13175,
+      -0.15455,
+      0.888
+     ],
+     "tail": [
+      0.14087,
+      -0.1343,
+      0.4
+     ],
+     "roll": 3.122901,
+     "deform": false
+    },
+    {
+     "name": "apron.02.L",
+     "parent": "MCH-apron.02.L",
+     "head": [
+      0.13175,
+      -0.15455,
+      0.888
+     ],
+     "tail": [
+      0.14087,
+      -0.1343,
+      0.4
+     ],
+     "roll": 3.122901,
+     "deform": true
+    },
+    {
+     "name": "apron_give.02.L",
+     "parent": "apron.02.L",
+     "head": [
+      0.13937,
+      -0.1343,
+      0.583
+     ],
+     "tail": [
+      0.14087,
+      -0.1343,
+      0.4
+     ],
+     "roll": 3.133392,
+     "deform": true
+    },
+    {
+     "name": "MCH-apron.01.L",
+     "parent": "pelvis",
+     "head": [
+      0.21318,
+      -0.06829,
+      0.888
+     ],
+     "tail": [
+      0.22794,
+      -0.0513,
+      0.4
+     ],
+     "roll": 3.111355,
+     "deform": false
+    },
+    {
+     "name": "apron.01.L",
+     "parent": "MCH-apron.01.L",
+     "head": [
+      0.21318,
+      -0.06829,
+      0.888
+     ],
+     "tail": [
+      0.22794,
+      -0.0513,
+      0.4
+     ],
+     "roll": 3.111355,
+     "deform": true
+    },
+    {
+     "name": "apron_give.01.L",
+     "parent": "apron.01.L",
+     "head": [
+      0.22551,
+      -0.0513,
+      0.583
+     ],
+     "tail": [
+      0.22794,
+      -0.0513,
+      0.4
+     ],
+     "roll": 3.128324,
+     "deform": true
+    },
+    {
+     "name": "MCH-apron.03.L",
+     "parent": "pelvis",
+     "head": [
+      0.20783,
+      0.04964,
+      0.888
+     ],
+     "tail": [
+      0.22222,
+      0.06218,
+      0.4
+     ],
+     "roll": 3.112114,
+     "deform": false
+    },
+    {
+     "name": "apron.03.L",
+     "parent": "MCH-apron.03.L",
+     "head": [
+      0.20783,
+      0.04964,
+      0.888
+     ],
+     "tail": [
+      0.22222,
+      0.06218,
+      0.4
+     ],
+     "roll": 3.112114,
+     "deform": true
+    },
+    {
+     "name": "apron_give.03.L",
+     "parent": "apron.03.L",
+     "head": [
+      0.21985,
+      0.06218,
+      0.583
+     ],
+     "tail": [
+      0.22222,
+      0.06218,
+      0.4
+     ],
+     "roll": 3.128657,
+     "deform": true
+    },
+    {
+     "name": "spine",
+     "parent": "hips",
+     "head": [
+      0.0,
+      0.0,
+      0.93
+     ],
+     "tail": [
+      0.0,
+      -0.006,
+      1.09
+     ],
+     "roll": 0.0,
+     "deform": true
+    },
+    {
+     "name": "chest",
+     "parent": "spine",
+     "head": [
+      0.0,
+      -0.006,
+      1.09
+     ],
+     "tail": [
+      0.0,
+      0.0,
+      1.3
+     ],
+     "roll": 0.0,
+     "deform": true
+    },
+    {
+     "name": "ribs",
+     "parent": "chest",
+     "head": [
+      0.0,
+      0.05,
+      1.17
+     ],
+     "tail": [
+      0.0,
+      0.05,
+      1.27
+     ],
+     "roll": -0.0,
+     "deform": true
+    },
+    {
+     "name": "neck",
+     "parent": "chest",
+     "head": [
+      0.0,
+      0.0,
+      1.3
+     ],
+     "tail": [
+      0.0,
+      -0.012,
+      1.45
+     ],
+     "roll": 0.0,
+     "deform": true
+    },
+    {
+     "name": "head",
+     "parent": "neck",
+     "head": [
+      0.0,
+      -0.012,
+      1.45
+     ],
+     "tail": [
+      0.0,
+      -0.012,
+      1.7
+     ],
+     "roll": -0.0,
+     "deform": true
+    },
+    {
+     "name": "jaw",
+     "parent": "head",
+     "head": [
+      0.0,
+      -0.00976,
+      1.5184
+     ],
+     "tail": [
+      0.0,
+      -0.09476,
+      1.4314
+     ],
+     "roll": 3.141593,
+     "deform": true
+    },
+    {
+     "name": "eyes_target",
+     "parent": "head",
+     "head": [
+      0.0,
+      -0.64152,
+      1.552
+     ],
+     "tail": [
+      0.0,
+      -0.59152,
+      1.552
+     ],
+     "roll": 0.0,
+     "deform": false
+    },
+    {
+     "name": "eye_target.L",
+     "parent": "eyes_target",
+     "head": [
+      0.04368,
+      -0.64152,
+      1.552
+     ],
+     "tail": [
+      0.04368,
+      -0.61152,
+      1.552
+     ],
+     "roll": 0.0,
+     "deform": false
+    },
+    {
+     "name": "eye_target.R",
+     "parent": "eyes_target",
+     "head": [
+      -0.04368,
+      -0.64152,
+      1.552
+     ],
+     "tail": [
+      -0.04368,
+      -0.61152,
+      1.552
+     ],
+     "roll": 0.0,
+     "deform": false
+    },
+    {
+     "name": "hair",
+     "parent": "head",
+     "head": [
+      0.0,
+      0.02384,
+      1.65056
+     ],
+     "tail": [
+      0.0,
+      0.02384,
+      1.74056
+     ],
+     "roll": -0.0,
+     "deform": true
+    },
+    {
+     "name": "hair_front",
+     "parent": "hair",
+     "head": [
+      0.0,
+      -0.09376,
+      1.67856
+     ],
+     "tail": [
+      0.0,
+      -0.13376,
+      1.68856
+     ],
+     "roll": 3.141592,
+     "deform": true
+    },
+    {
+     "name": "hair_back",
+     "parent": "hair",
+     "head": [
+      0.0,
+      0.13584,
+      1.60576
+     ],
+     "tail": [
+      0.0,
+      0.18584,
+      1.60576
+     ],
+     "roll": 0.0,
+     "deform": true
+    },
+    {
+     "name": "hair_side.L",
+     "parent": "hair",
+     "head": [
+      0.1568,
+      0.02384,
+      1.60576
+     ],
+     "tail": [
+      0.2068,
+      0.02384,
+      1.60576
+     ],
+     "roll": -0.0,
+     "deform": true
+    },
+    {
+     "name": "hair_side.R",
+     "parent": "hair",
+     "head": [
+      -0.1568,
+      0.02384,
+      1.60576
+     ],
+     "tail": [
+      -0.2068,
+      0.02384,
+      1.60576
+     ],
+     "roll": 0.0,
+     "deform": true
+    },
+    {
+     "name": "eye.L",
+     "parent": "head",
+     "head": [
+      0.04368,
+      -0.09152,
+      1.552
+     ],
+     "tail": [
+      0.04368,
+      -0.12152,
+      1.552
+     ],
+     "roll": -0.0,
+     "deform": false
+    },
+    {
+     "name": "lid_up.L",
+     "parent": "head",
+     "head": [
+      0.04368,
+      -0.09152,
+      1.552
+     ],
+     "tail": [
+      0.04368,
+      -0.11652,
+      1.552
+     ],
+     "roll": -3.141593,
+     "deform": false
+    },
+    {
+     "name": "lid_lo.L",
+     "parent": "head",
+     "head": [
+      0.04368,
+      -0.09152,
+      1.552
+     ],
+     "tail": [
+      0.04368,
+      -0.11652,
+      1.552
+     ],
+     "roll": -0.0,
+     "deform": false
+    },
+    {
+     "name": "ear.L",
+     "parent": "head",
+     "head": [
+      0.10528,
+      0.01488,
+      1.53856
+     ],
+     "tail": [
+      0.13528,
+      0.03288,
+      1.54656
+     ],
+     "roll": -0.127645,
+     "deform": true
+    },
+    {
+     "name": "brow_in.L",
+     "parent": "head",
+     "head": [
+      0.01568,
+      -0.12512,
+      1.59568
+     ],
+     "tail": [
+      0.01568,
+      -0.10512,
+      1.59568
+     ],
+     "roll": 0.0,
+     "deform": true
+    },
+    {
+     "name": "brow_mid.L",
+     "parent": "head",
+     "head": [
+      0.04256,
+      -0.12512,
+      1.59568
+     ],
+     "tail": [
+      0.04256,
+      -0.10512,
+      1.59568
+     ],
+     "roll": 0.0,
+     "deform": true
+    },
+    {
+     "name": "brow_out.L",
+     "parent": "head",
+     "head": [
+      0.0672,
+      -0.12512,
+      1.59568
+     ],
+     "tail": [
+      0.0672,
+      -0.10512,
+      1.59568
+     ],
+     "roll": 0.0,
+     "deform": true
+    },
+    {
+     "name": "eye.R",
+     "parent": "head",
+     "head": [
+      -0.04368,
+      -0.09152,
+      1.552
+     ],
+     "tail": [
+      -0.04368,
+      -0.12152,
+      1.552
+     ],
+     "roll": -0.0,
+     "deform": false
+    },
+    {
+     "name": "lid_up.R",
+     "parent": "head",
+     "head": [
+      -0.04368,
+      -0.09152,
+      1.552
+     ],
+     "tail": [
+      -0.04368,
+      -0.11652,
+      1.552
+     ],
+     "roll": -3.141593,
+     "deform": false
+    },
+    {
+     "name": "lid_lo.R",
+     "parent": "head",
+     "head": [
+      -0.04368,
+      -0.09152,
+      1.552
+     ],
+     "tail": [
+      -0.04368,
+      -0.11652,
+      1.552
+     ],
+     "roll": -0.0,
+     "deform": false
+    },
+    {
+     "name": "ear.R",
+     "parent": "head",
+     "head": [
+      -0.10528,
+      0.01488,
+      1.53856
+     ],
+     "tail": [
+      -0.13528,
+      0.03288,
+      1.54656
+     ],
+     "roll": 0.127645,
+     "deform": true
+    },
+    {
+     "name": "brow_in.R",
+     "parent": "head",
+     "head": [
+      -0.01568,
+      -0.12512,
+      1.59568
+     ],
+     "tail": [
+      -0.01568,
+      -0.10512,
+      1.59568
+     ],
+     "roll": 0.0,
+     "deform": true
+    },
+    {
+     "name": "brow_mid.R",
+     "parent": "head",
+     "head": [
+      -0.04256,
+      -0.12512,
+      1.59568
+     ],
+     "tail": [
+      -0.04256,
+      -0.10512,
+      1.59568
+     ],
+     "roll": 0.0,
+     "deform": true
+    },
+    {
+     "name": "brow_out.R",
+     "parent": "head",
+     "head": [
+      -0.0672,
+      -0.12512,
+      1.59568
+     ],
+     "tail": [
+      -0.0672,
+      -0.10512,
+      1.59568
+     ],
+     "roll": 0.0,
+     "deform": true
+    },
+    {
+     "name": "clavicle.L",
+     "parent": "chest",
+     "head": [
+      0.025,
+      -0.005,
+      1.295
+     ],
+     "tail": [
+      0.214,
+      0.0,
+      1.2965
+     ],
+     "roll": 1.56286,
+     "deform": true
+    },
+    {
+     "name": "upper_arm.L",
+     "parent": "clavicle.L",
+     "head": [
+      0.214,
+      0.0,
+      1.2965
+     ],
+     "tail": [
+      0.27934,
+      0.01257,
+      0.98912
+     ],
+     "roll": 2.932153,
+     "deform": true
+    },
+    {
+     "name": "forearm.L",
+     "parent": "upper_arm.L",
+     "head": [
+      0.27934,
+      0.01257,
+      0.98912
+     ],
+     "tail": [
+      0.33689,
+      -0.00681,
+      0.71834
+     ],
+     "roll": 2.932153,
+     "deform": true
+    },
+    {
+     "name": "forearm_twist.L",
+     "parent": "forearm.L",
+     "head": [
+      0.30524,
+      0.00385,
+      0.86727
+     ],
+     "tail": [
+      0.33689,
+      -0.00681,
+      0.71834
+     ],
+     "roll": -1.780236,
+     "deform": true
+    },
+    {
+     "name": "hand.L",
+     "parent": "forearm.L",
+     "head": [
+      0.33689,
+      -0.00681,
+      0.71834
+     ],
+     "tail": [
+      0.35257,
+      -0.01209,
+      0.64458
+     ],
+     "roll": -1.780236,
+     "deform": true
+    },
+    {
+     "name": "index.01.L",
+     "parent": "hand.L",
+     "head": [
+      0.34848,
+      -0.05153,
+      0.64868
+     ],
+     "tail": [
+      0.35401,
+      -0.05768,
+      0.62266
+     ],
+     "roll": -1.780236,
+     "deform": true
+    },
+    {
+     "name": "index.02.L",
+     "parent": "index.01.L",
+     "head": [
+      0.35401,
+      -0.05768,
+      0.62266
+     ],
+     "tail": [
+      0.35805,
+      -0.06217,
+      0.60365
+     ],
+     "roll": -1.780236,
+     "deform": true
+    },
+    {
+     "name": "index.03.L",
+     "parent": "index.02.L",
+     "head": [
+      0.35805,
+      -0.06217,
+      0.60365
+     ],
+     "tail": [
+      0.36124,
+      -0.06571,
+      0.58864
+     ],
+     "roll": -1.780237,
+     "deform": true
+    },
+    {
+     "name": "middle.01.L",
+     "parent": "hand.L",
+     "head": [
+      0.3493,
+      -0.02528,
+      0.64483
+     ],
+     "tail": [
+      0.35515,
+      -0.0285,
+      0.61727
+     ],
+     "roll": -1.780236,
+     "deform": true
+    },
+    {
+     "name": "middle.02.L",
+     "parent": "middle.01.L",
+     "head": [
+      0.35515,
+      -0.0285,
+      0.61727
+     ],
+     "tail": [
+      0.35938,
+      -0.03082,
+      0.59738
+     ],
+     "roll": -1.780237,
+     "deform": true
+    },
+    {
+     "name": "middle.03.L",
+     "parent": "middle.02.L",
+     "head": [
+      0.35938,
+      -0.03082,
+      0.59738
+     ],
+     "tail": [
+      0.36253,
+      -0.03254,
+      0.58258
+     ],
+     "roll": -1.780235,
+     "deform": true
+    },
+    {
+     "name": "ring.01.L",
+     "parent": "hand.L",
+     "head": [
+      0.34925,
+      0.00126,
+      0.64507
+     ],
+     "tail": [
+      0.35492,
+      0.00126,
+      0.61836
+     ],
+     "roll": -1.780236,
+     "deform": true
+    },
+    {
+     "name": "ring.02.L",
+     "parent": "ring.01.L",
+     "head": [
+      0.35492,
+      0.00126,
+      0.61836
+     ],
+     "tail": [
+      0.35907,
+      0.00125,
+      0.59885
+     ],
+     "roll": -1.780236,
+     "deform": true
+    },
+    {
+     "name": "ring.03.L",
+     "parent": "ring.02.L",
+     "head": [
+      0.35907,
+      0.00125,
+      0.59885
+     ],
+     "tail": [
+      0.36234,
+      0.00125,
+      0.58344
+     ],
+     "roll": -1.780236,
+     "deform": true
+    },
+    {
+     "name": "pinky.01.L",
+     "parent": "hand.L",
+     "head": [
+      0.3483,
+      0.02684,
+      0.64949
+     ],
+     "tail": [
+      0.35286,
+      0.02952,
+      0.62809
+     ],
+     "roll": -1.780235,
+     "deform": true
+    },
+    {
+     "name": "pinky.02.L",
+     "parent": "pinky.01.L",
+     "head": [
+      0.35286,
+      0.02952,
+      0.62809
+     ],
+     "tail": [
+      0.35621,
+      0.0315,
+      0.61229
+     ],
+     "roll": -1.780236,
+     "deform": true
+    },
+    {
+     "name": "pinky.03.L",
+     "parent": "pinky.02.L",
+     "head": [
+      0.35621,
+      0.0315,
+      0.61229
+     ],
+     "tail": [
+      0.35903,
+      0.03317,
+      0.59903
+     ],
+     "roll": -1.780235,
+     "deform": true
+    },
+    {
+     "name": "thumb.01.L",
+     "parent": "hand.L",
+     "head": [
+      0.33061,
+      -0.03341,
+      0.69739
+     ],
+     "tail": [
+      0.33845,
+      -0.03605,
+      0.66051
+     ],
+     "roll": -1.780236,
+     "deform": true
+    },
+    {
+     "name": "thumb.02.L",
+     "parent": "thumb.01.L",
+     "head": [
+      0.31995,
+      -0.05937,
+      0.67206
+     ],
+     "tail": [
+      0.32344,
+      -0.07637,
+      0.64833
+     ],
+     "roll": -1.280449,
+     "deform": true
+    },
+    {
+     "name": "thumb.03.L",
+     "parent": "thumb.02.L",
+     "head": [
+      0.32344,
+      -0.07637,
+      0.64833
+     ],
+     "tail": [
+      0.32281,
+      -0.0866,
+      0.62881
+     ],
+     "roll": -1.005007,
+     "deform": true
+    },
+    {
+     "name": "clavicle.R",
+     "parent": "chest",
+     "head": [
+      -0.025,
+      -0.005,
+      1.295
+     ],
+     "tail": [
+      -0.214,
+      0.0,
+      1.2965
+     ],
+     "roll": -1.56286,
+     "deform": true
+    },
+    {
+     "name": "upper_arm.R",
+     "parent": "clavicle.R",
+     "head": [
+      -0.214,
+      0.0,
+      1.2965
+     ],
+     "tail": [
+      -0.27934,
+      0.01257,
+      0.98912
+     ],
+     "roll": -2.932153,
+     "deform": true
+    },
+    {
+     "name": "forearm.R",
+     "parent": "upper_arm.R",
+     "head": [
+      -0.27934,
+      0.01257,
+      0.98912
+     ],
+     "tail": [
+      -0.33689,
+      -0.00681,
+      0.71834
+     ],
+     "roll": -2.932153,
+     "deform": true
+    },
+    {
+     "name": "forearm_twist.R",
+     "parent": "forearm.R",
+     "head": [
+      -0.30524,
+      0.00385,
+      0.86727
+     ],
+     "tail": [
+      -0.33689,
+      -0.00681,
+      0.71834
+     ],
+     "roll": 1.780236,
+     "deform": true
+    },
+    {
+     "name": "hand.R",
+     "parent": "forearm.R",
+     "head": [
+      -0.33689,
+      -0.00681,
+      0.71834
+     ],
+     "tail": [
+      -0.35257,
+      -0.01209,
+      0.64458
+     ],
+     "roll": 1.780236,
+     "deform": true
+    },
+    {
+     "name": "index.01.R",
+     "parent": "hand.R",
+     "head": [
+      -0.34848,
+      -0.05153,
+      0.64868
+     ],
+     "tail": [
+      -0.35401,
+      -0.05768,
+      0.62266
+     ],
+     "roll": 1.780236,
+     "deform": true
+    },
+    {
+     "name": "index.02.R",
+     "parent": "index.01.R",
+     "head": [
+      -0.35401,
+      -0.05768,
+      0.62266
+     ],
+     "tail": [
+      -0.35805,
+      -0.06217,
+      0.60365
+     ],
+     "roll": 1.780236,
+     "deform": true
+    },
+    {
+     "name": "index.03.R",
+     "parent": "index.02.R",
+     "head": [
+      -0.35805,
+      -0.06217,
+      0.60365
+     ],
+     "tail": [
+      -0.36124,
+      -0.06571,
+      0.58864
+     ],
+     "roll": 1.780237,
+     "deform": true
+    },
+    {
+     "name": "middle.01.R",
+     "parent": "hand.R",
+     "head": [
+      -0.3493,
+      -0.02528,
+      0.64483
+     ],
+     "tail": [
+      -0.35515,
+      -0.0285,
+      0.61727
+     ],
+     "roll": 1.780236,
+     "deform": true
+    },
+    {
+     "name": "middle.02.R",
+     "parent": "middle.01.R",
+     "head": [
+      -0.35515,
+      -0.0285,
+      0.61727
+     ],
+     "tail": [
+      -0.35938,
+      -0.03082,
+      0.59738
+     ],
+     "roll": 1.780237,
+     "deform": true
+    },
+    {
+     "name": "middle.03.R",
+     "parent": "middle.02.R",
+     "head": [
+      -0.35938,
+      -0.03082,
+      0.59738
+     ],
+     "tail": [
+      -0.36253,
+      -0.03254,
+      0.58258
+     ],
+     "roll": 1.780235,
+     "deform": true
+    },
+    {
+     "name": "ring.01.R",
+     "parent": "hand.R",
+     "head": [
+      -0.34925,
+      0.00126,
+      0.64507
+     ],
+     "tail": [
+      -0.35492,
+      0.00126,
+      0.61836
+     ],
+     "roll": 1.780236,
+     "deform": true
+    },
+    {
+     "name": "ring.02.R",
+     "parent": "ring.01.R",
+     "head": [
+      -0.35492,
+      0.00126,
+      0.61836
+     ],
+     "tail": [
+      -0.35907,
+      0.00125,
+      0.59885
+     ],
+     "roll": 1.780236,
+     "deform": true
+    },
+    {
+     "name": "ring.03.R",
+     "parent": "ring.02.R",
+     "head": [
+      -0.35907,
+      0.00125,
+      0.59885
+     ],
+     "tail": [
+      -0.36234,
+      0.00125,
+      0.58344
+     ],
+     "roll": 1.780236,
+     "deform": true
+    },
+    {
+     "name": "pinky.01.R",
+     "parent": "hand.R",
+     "head": [
+      -0.3483,
+      0.02684,
+      0.64949
+     ],
+     "tail": [
+      -0.35286,
+      0.02952,
+      0.62809
+     ],
+     "roll": 1.780235,
+     "deform": true
+    },
+    {
+     "name": "pinky.02.R",
+     "parent": "pinky.01.R",
+     "head": [
+      -0.35286,
+      0.02952,
+      0.62809
+     ],
+     "tail": [
+      -0.35621,
+      0.0315,
+      0.61229
+     ],
+     "roll": 1.780236,
+     "deform": true
+    },
+    {
+     "name": "pinky.03.R",
+     "parent": "pinky.02.R",
+     "head": [
+      -0.35621,
+      0.0315,
+      0.61229
+     ],
+     "tail": [
+      -0.35903,
+      0.03317,
+      0.59903
+     ],
+     "roll": 1.780235,
+     "deform": true
+    },
+    {
+     "name": "thumb.01.R",
+     "parent": "hand.R",
+     "head": [
+      -0.33061,
+      -0.03341,
+      0.69739
+     ],
+     "tail": [
+      -0.33845,
+      -0.03605,
+      0.66051
+     ],
+     "roll": 1.780236,
+     "deform": true
+    },
+    {
+     "name": "thumb.02.R",
+     "parent": "thumb.01.R",
+     "head": [
+      -0.31995,
+      -0.05937,
+      0.67206
+     ],
+     "tail": [
+      -0.32344,
+      -0.07637,
+      0.64833
+     ],
+     "roll": 1.280449,
+     "deform": true
+    },
+    {
+     "name": "thumb.03.R",
+     "parent": "thumb.02.R",
+     "head": [
+      -0.32344,
+      -0.07637,
+      0.64833
+     ],
+     "tail": [
+      -0.32281,
+      -0.0866,
+      0.62881
+     ],
+     "roll": 1.005007,
+     "deform": true
+    },
+    {
+     "name": "belly",
+     "parent": "spine",
+     "head": [
+      0.0,
+      0.04,
+      0.99
+     ],
+     "tail": [
+      0.0,
+      0.04,
+      1.07
+     ],
+     "roll": -0.0,
+     "deform": true
+    },
+    {
+     "name": "hand_ik.L",
+     "parent": "root",
+     "head": [
+      0.33689,
+      -0.00681,
+      0.71834
+     ],
+     "tail": [
+      0.35257,
+      -0.01209,
+      0.64458
+     ],
+     "roll": -1.780236,
+     "deform": false
+    },
+    {
+     "name": "elbow_pole.L",
+     "parent": "root",
+     "head": [
+      0.33934,
+      0.43257,
+      0.98912
+     ],
+     "tail": [
+      0.33934,
+      0.48257,
+      0.98912
+     ],
+     "roll": 0.0,
+     "deform": false
+    },
+    {
+     "name": "foot_ik.L",
+     "parent": "root",
+     "head": [
+      0.127,
+      0.062,
+      0.0
+     ],
+     "tail": [
+      0.127,
+      -0.078,
+      0.0
+     ],
+     "roll": 0.0,
+     "deform": false
+    },
+    {
+     "name": "heel.L",
+     "parent": "foot_ik.L",
+     "head": [
+      0.127,
+      0.062,
+      0.0
+     ],
+     "tail": [
+      0.127,
+      0.022,
+      0.0
+     ],
+     "roll": -3.141593,
+     "deform": false
+    },
+    {
+     "name": "toe_tip.L",
+     "parent": "heel.L",
+     "head": [
+      0.127,
+      -0.2,
+      0.0
+     ],
+     "tail": [
+      0.127,
+      -0.24,
+      0.0
+     ],
+     "roll": -3.141593,
+     "deform": false
+    },
+    {
+     "name": "ball.L",
+     "parent": "toe_tip.L",
+     "head": [
+      0.127,
+      -0.127,
+      0.028
+     ],
+     "tail": [
+      0.127,
+      -0.167,
+      0.028
+     ],
+     "roll": -3.141593,
+     "deform": false
+    },
+    {
+     "name": "ankle_ik.L",
+     "parent": "ball.L",
+     "head": [
+      0.127,
+      0.0,
+      0.076
+     ],
+     "tail": [
+      0.127,
+      -0.04,
+      0.076
+     ],
+     "roll": -0.0,
+     "deform": false
+    },
+    {
+     "name": "foot_mch.L",
+     "parent": "ball.L",
+     "head": [
+      0.127,
+      0.0,
+      0.076
+     ],
+     "tail": [
+      0.127,
+      -0.127,
+      0.028
+     ],
+     "roll": 3.141592,
+     "deform": false
+    },
+    {
+     "name": "toe_ctrl.L",
+     "parent": "toe_tip.L",
+     "head": [
+      0.127,
+      -0.127,
+      0.028
+     ],
+     "tail": [
+      0.127,
+      -0.172,
+      0.026
+     ],
+     "roll": 3.141593,
+     "deform": false
+    },
+    {
+     "name": "knee_pole.L",
+     "parent": "foot_ik.L",
+     "head": [
+      0.125,
+      -0.597,
+      0.481
+     ],
+     "tail": [
+      0.125,
+      -0.647,
+      0.481
+     ],
+     "roll": 0.0,
+     "deform": false
+    },
+    {
+     "name": "hand_ik.R",
+     "parent": "root",
+     "head": [
+      -0.33689,
+      -0.00681,
+      0.71834
+     ],
+     "tail": [
+      -0.35257,
+      -0.01209,
+      0.64458
+     ],
+     "roll": 1.780236,
+     "deform": false
+    },
+    {
+     "name": "elbow_pole.R",
+     "parent": "root",
+     "head": [
+      -0.33934,
+      0.43257,
+      0.98912
+     ],
+     "tail": [
+      -0.33934,
+      0.48257,
+      0.98912
+     ],
+     "roll": 0.0,
+     "deform": false
+    },
+    {
+     "name": "foot_ik.R",
+     "parent": "root",
+     "head": [
+      -0.127,
+      0.062,
+      0.0
+     ],
+     "tail": [
+      -0.127,
+      -0.078,
+      0.0
+     ],
+     "roll": 0.0,
+     "deform": false
+    },
+    {
+     "name": "heel.R",
+     "parent": "foot_ik.R",
+     "head": [
+      -0.127,
+      0.062,
+      0.0
+     ],
+     "tail": [
+      -0.127,
+      0.022,
+      0.0
+     ],
+     "roll": -3.141593,
+     "deform": false
+    },
+    {
+     "name": "toe_tip.R",
+     "parent": "heel.R",
+     "head": [
+      -0.127,
+      -0.2,
+      0.0
+     ],
+     "tail": [
+      -0.127,
+      -0.24,
+      0.0
+     ],
+     "roll": -3.141593,
+     "deform": false
+    },
+    {
+     "name": "ball.R",
+     "parent": "toe_tip.R",
+     "head": [
+      -0.127,
+      -0.127,
+      0.028
+     ],
+     "tail": [
+      -0.127,
+      -0.167,
+      0.028
+     ],
+     "roll": -3.141593,
+     "deform": false
+    },
+    {
+     "name": "ankle_ik.R",
+     "parent": "ball.R",
+     "head": [
+      -0.127,
+      0.0,
+      0.076
+     ],
+     "tail": [
+      -0.127,
+      -0.04,
+      0.076
+     ],
+     "roll": -0.0,
+     "deform": false
+    },
+    {
+     "name": "foot_mch.R",
+     "parent": "ball.R",
+     "head": [
+      -0.127,
+      0.0,
+      0.076
+     ],
+     "tail": [
+      -0.127,
+      -0.127,
+      0.028
+     ],
+     "roll": 3.141592,
+     "deform": false
+    },
+    {
+     "name": "toe_ctrl.R",
+     "parent": "toe_tip.R",
+     "head": [
+      -0.127,
+      -0.127,
+      0.028
+     ],
+     "tail": [
+      -0.127,
+      -0.172,
+      0.026
+     ],
+     "roll": 3.141593,
+     "deform": false
+    },
+    {
+     "name": "knee_pole.R",
+     "parent": "foot_ik.R",
+     "head": [
+      -0.125,
+      -0.597,
+      0.481
+     ],
+     "tail": [
+      -0.125,
+      -0.647,
+      0.481
+     ],
+     "roll": 0.0,
+     "deform": false
+    }
+   ]
+  },
+  "CARP-apron-bib": {
+   "type": "MESH",
+   "parent": "RIG-carp",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 2696,
+   "islands": 1,
+   "area_m2": 0.22049,
+   "camera_distance_m": 0.544,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-carpenter",
+   "want_px": 648,
+   "materials_x5": [
+    "CARP-leather"
+   ],
+   "atlas": "carpenter-a01",
+   "tris_export": 2696,
+   "vertex_groups": 7
+  },
+  "CARP-apron-skirt": {
+   "type": "MESH",
+   "parent": "RIG-carp",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 10740,
+   "islands": 1,
+   "area_m2": 0.93641,
+   "camera_distance_m": 0.433,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-carpenter",
+   "want_px": 1336,
+   "materials_x5": [
+    "CARP-leather"
+   ],
+   "atlas": "carpenter-a01",
+   "tris_export": 10740,
+   "vertex_groups": 15
+  },
+  "CARP-arm.L": {
+   "type": "MESH",
+   "parent": "RIG-carp",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 27070,
+   "islands": 1,
+   "area_m2": 0.14959,
+   "camera_distance_m": 0.366,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-carpenter",
+   "want_px": 534,
+   "materials_x5": [
+    "CARP-skin"
+   ],
+   "atlas": "carpenter-a01",
+   "tris_export": 27070,
+   "vertex_groups": 19
+  },
+  "CARP-arm.R": {
+   "type": "MESH",
+   "parent": "RIG-carp",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 27102,
+   "islands": 1,
+   "area_m2": 0.14959,
+   "camera_distance_m": 0.597,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-carpenter",
+   "want_px": 534,
+   "materials_x5": [
+    "CARP-skin"
+   ],
+   "atlas": "carpenter-a01",
+   "tris_export": 27102,
+   "vertex_groups": 19
+  },
+  "CARP-belt": {
+   "type": "MESH",
+   "parent": "RIG-carp",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 864,
+   "islands": 1,
+   "area_m2": 0.11741,
+   "camera_distance_m": 0.386,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-carpenter",
+   "want_px": 473,
+   "materials_x5": [
+    "CARP-leather"
+   ],
+   "atlas": "carpenter-a01",
+   "tris_export": 864,
+   "vertex_groups": 1
+  },
+  "CARP-belt-knot": {
+   "type": "MESH",
+   "parent": "RIG-carp",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 2000,
+   "islands": 1,
+   "area_m2": 0.00853,
+   "camera_distance_m": 0.48,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-carpenter",
+   "want_px": 128,
+   "materials_x5": [
+    "CARP-leather"
+   ],
+   "atlas": "carpenter-a01",
+   "tris_export": 2000,
+   "vertex_groups": 1
+  },
+  "CARP-boot.L": {
+   "type": "MESH",
+   "parent": "RIG-carp",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 9000,
+   "islands": 1,
+   "area_m2": 0.10314,
+   "camera_distance_m": 0.921,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-carpenter",
+   "want_px": 443,
+   "materials_x5": [
+    "CARP-boot"
+   ],
+   "atlas": "carpenter-a01",
+   "tris_export": 9000,
+   "vertex_groups": 3
+  },
+  "CARP-boot.R": {
+   "type": "MESH",
+   "parent": "RIG-carp",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 9000,
+   "islands": 1,
+   "area_m2": 0.10314,
+   "camera_distance_m": 0.905,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-carpenter",
+   "want_px": 443,
+   "materials_x5": [
+    "CARP-boot"
+   ],
+   "atlas": "carpenter-a01",
+   "tris_export": 9000,
+   "vertex_groups": 3
+  },
+  "CARP-brow.L": {
+   "type": "MESH",
+   "parent": "RIG-carp",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 9632,
+   "islands": 1,
+   "area_m2": 0.00192,
+   "camera_distance_m": 0.622,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-carpenter",
+   "want_px": 61,
+   "materials_x5": [
+    "CARP-brow"
+   ],
+   "atlas": "carpenter-a01",
+   "tris_export": 9632,
+   "vertex_groups": 3
+  },
+  "CARP-brow.R": {
+   "type": "MESH",
+   "parent": "RIG-carp",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 9632,
+   "islands": 1,
+   "area_m2": 0.00193,
+   "camera_distance_m": 0.569,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-carpenter",
+   "want_px": 61,
+   "materials_x5": [
+    "CARP-brow"
+   ],
+   "atlas": "carpenter-a01",
+   "tris_export": 9632,
+   "vertex_groups": 3
+  },
+  "CARP-buckle": {
+   "type": "MESH",
+   "parent": "RIG-carp",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 1600,
+   "islands": 2,
+   "area_m2": 0.00427,
+   "camera_distance_m": 0.719,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-carpenter",
+   "want_px": 90,
+   "materials_x5": [
+    "CARP-iron"
+   ],
+   "atlas": "carpenter-a01",
+   "tris_export": 1600,
+   "vertex_groups": 1
+  },
+  "CARP-buttons": {
+   "type": "MESH",
+   "parent": "RIG-carp",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 180,
+   "islands": 1,
+   "area_m2": 0.00113,
+   "camera_distance_m": 0.625,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-carpenter",
+   "want_px": 46,
+   "materials_x5": [
+    "CARP-bone"
+   ],
+   "atlas": "carpenter-a01",
+   "tris_export": 180,
+   "vertex_groups": 3
+  },
+  "CARP-collar": {
+   "type": "MESH",
+   "parent": "RIG-carp",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 2048,
+   "islands": 1,
+   "area_m2": 0.06203,
+   "camera_distance_m": 0.465,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-carpenter",
+   "want_px": 344,
+   "materials_x5": [
+    "CARP-linen"
+   ],
+   "atlas": "carpenter-a01",
+   "tris_export": 2048,
+   "vertex_groups": 4
+  },
+  "CARP-cuff.L": {
+   "type": "MESH",
+   "parent": "RIG-carp",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 7516,
+   "islands": 1,
+   "area_m2": 0.05852,
+   "camera_distance_m": 0.343,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-carpenter",
+   "want_px": 334,
+   "materials_x5": [
+    "CARP-knit"
+   ],
+   "atlas": "carpenter-a01",
+   "tris_export": 7516,
+   "vertex_groups": 1
+  },
+  "CARP-cuff.R": {
+   "type": "MESH",
+   "parent": "RIG-carp",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 7516,
+   "islands": 1,
+   "area_m2": 0.05853,
+   "camera_distance_m": 0.588,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-carpenter",
+   "want_px": 334,
+   "materials_x5": [
+    "CARP-knit"
+   ],
+   "atlas": "carpenter-a01",
+   "tris_export": 7516,
+   "vertex_groups": 1
+  },
+  "CARP-eye.L": {
+   "type": "MESH",
+   "parent": "RIG-carp",
+   "parent_type": "BONE",
+   "parent_bone": "eye.L",
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.04368,
+    -0.09152,
+    1.552
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.04368
+    ],
+    [
+     -0.0,
+     1.0,
+     0.0,
+     -0.09152
+    ],
+    [
+     -0.0,
+     0.0,
+     1.0,
+     1.552
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 2976,
+   "islands": 1,
+   "area_m2": 0.01146,
+   "camera_distance_m": 0.632,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-carpenter",
+   "want_px": 148,
+   "materials_x5": [
+    "CARP-eye"
+   ],
+   "atlas": "carpenter-a01",
+   "tris_export": 2976,
+   "vertex_groups": 0
+  },
+  "CARP-eye.R": {
+   "type": "MESH",
+   "parent": "RIG-carp",
+   "parent_type": "BONE",
+   "parent_bone": "eye.R",
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.04368,
+    -0.09152,
+    1.552
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.04368
+    ],
+    [
+     -0.0,
+     1.0,
+     0.0,
+     -0.09152
+    ],
+    [
+     -0.0,
+     0.0,
+     1.0,
+     1.552
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 2976,
+   "islands": 1,
+   "area_m2": 0.01146,
+   "camera_distance_m": 0.579,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-carpenter",
+   "want_px": 148,
+   "materials_x5": [
+    "CARP-eye"
+   ],
+   "atlas": "carpenter-a01",
+   "tris_export": 2976,
+   "vertex_groups": 0
+  },
+  "CARP-fuzz": {
+   "type": "MESH",
+   "parent": "RIG-carp",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 5000,
+   "islands": 2500,
+   "area_m2": 0.00159,
+   "materials_x5": [
+    "CARP-fuzz"
+   ],
+   "atlas": null,
+   "vertex_colour": {
+    "base": "X6base",
+    "base_mean_linear": [
+     0.6938498020172119,
+     0.5906595587730408,
+     0.39159756898880005
+    ],
+    "rough": 0.8500000238418579,
+    "metal": 0.0,
+    "alpha_const": 0.44999998807907104
+   },
+   "tris_export": 5000,
+   "vertex_groups": 10
+  },
+  "CARP-hair": {
+   "type": "MESH",
+   "parent": "RIG-carp",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 55140,
+   "islands": 6,
+   "area_m2": 0.28825,
+   "camera_distance_m": 0.424,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-carpenter",
+   "want_px": 741,
+   "materials_x5": [
+    "CARP-hair",
+    "CARP-hair-shell"
+   ],
+   "atlas": "carpenter-a02",
+   "tris_export": 55140,
+   "vertex_groups": 5
+  },
+  "CARP-head": {
+   "type": "MESH",
+   "parent": "RIG-carp",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 148170,
+   "islands": 9,
+   "area_m2": 0.29012,
+   "camera_distance_m": 0.392,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-carpenter",
+   "want_px": 744,
+   "materials_x5": [
+    "CARP-beard",
+    "CARP-beard-shell",
+    "CARP-skin"
+   ],
+   "atlas": "carpenter-a00",
+   "tris_export": 148170,
+   "shape_keys": [
+    "Basis",
+    "smile.L",
+    "smile.R",
+    "frown.L",
+    "frown.R",
+    "corner_in.L",
+    "corner_in.R",
+    "lip_press.L",
+    "lip_press.R",
+    "cheek_lift.L",
+    "cheek_lift.R",
+    "cheek_puff.L",
+    "cheek_puff.R",
+    "jaw_clench.L",
+    "jaw_clench.R",
+    "nose_scrunch",
+    "nostril_flare",
+    "brow_knit",
+    "swallow"
+   ],
+   "vertex_groups": 12
+  },
+  "CARP-laces.L": {
+   "type": "MESH",
+   "parent": "RIG-carp",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 720,
+   "islands": 13,
+   "area_m2": 0.0019,
+   "camera_distance_m": 1.034,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-carpenter",
+   "want_px": 60,
+   "materials_x5": [
+    "CARP-eyelet",
+    "CARP-lace"
+   ],
+   "atlas": "carpenter-a02",
+   "tris_export": 720,
+   "vertex_groups": 2
+  },
+  "CARP-laces.R": {
+   "type": "MESH",
+   "parent": "RIG-carp",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 720,
+   "islands": 13,
+   "area_m2": 0.00191,
+   "camera_distance_m": 1.013,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-carpenter",
+   "want_px": 60,
+   "materials_x5": [
+    "CARP-eyelet",
+    "CARP-lace"
+   ],
+   "atlas": "carpenter-a02",
+   "tris_export": 720,
+   "vertex_groups": 2
+  },
+  "CARP-lid_lo.L": {
+   "type": "MESH",
+   "parent": "RIG-carp",
+   "parent_type": "BONE",
+   "parent_bone": "lid_lo.L",
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.0
+    ],
+    [
+     -0.0,
+     1.0,
+     -0.0,
+     0.0
+    ],
+    [
+     -0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 2276,
+   "islands": 1,
+   "area_m2": 0.01149,
+   "camera_distance_m": 0.635,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-carpenter",
+   "want_px": 148,
+   "materials_x5": [
+    "CARP-lid"
+   ],
+   "atlas": "carpenter-a02",
+   "tris_export": 2276,
+   "vertex_groups": 0
+  },
+  "CARP-lid_lo.R": {
+   "type": "MESH",
+   "parent": "RIG-carp",
+   "parent_type": "BONE",
+   "parent_bone": "lid_lo.R",
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.0
+    ],
+    [
+     -0.0,
+     1.0,
+     -0.0,
+     0.0
+    ],
+    [
+     -0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 2276,
+   "islands": 1,
+   "area_m2": 0.01149,
+   "camera_distance_m": 0.582,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-carpenter",
+   "want_px": 148,
+   "materials_x5": [
+    "CARP-lid"
+   ],
+   "atlas": "carpenter-a02",
+   "tris_export": 2276,
+   "vertex_groups": 0
+  },
+  "CARP-lid_up.L": {
+   "type": "MESH",
+   "parent": "RIG-carp",
+   "parent_type": "BONE",
+   "parent_bone": "lid_up.L",
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     -0.0,
+     0.0
+    ],
+    [
+     -0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 2276,
+   "islands": 1,
+   "area_m2": 0.01262,
+   "camera_distance_m": 0.626,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-carpenter",
+   "want_px": 155,
+   "materials_x5": [
+    "CARP-lid"
+   ],
+   "atlas": "carpenter-a02",
+   "tris_export": 2276,
+   "vertex_groups": 0
+  },
+  "CARP-lid_up.R": {
+   "type": "MESH",
+   "parent": "RIG-carp",
+   "parent_type": "BONE",
+   "parent_bone": "lid_up.R",
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     -0.0,
+     0.0
+    ],
+    [
+     -0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 2276,
+   "islands": 1,
+   "area_m2": 0.01262,
+   "camera_distance_m": 0.573,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-carpenter",
+   "want_px": 155,
+   "materials_x5": [
+    "CARP-lid"
+   ],
+   "atlas": "carpenter-a02",
+   "tris_export": 2276,
+   "vertex_groups": 0
+  },
+  "CARP-rivets": {
+   "type": "MESH",
+   "parent": "RIG-carp",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 1420,
+   "islands": 10,
+   "area_m2": 0.00431,
+   "camera_distance_m": 0.342,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-carpenter",
+   "want_px": 91,
+   "materials_x5": [
+    "CARP-iron"
+   ],
+   "atlas": "carpenter-a02",
+   "tris_export": 1420,
+   "vertex_groups": 6
+  },
+  "CARP-shirt": {
+   "type": "MESH",
+   "parent": "RIG-carp",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 30000,
+   "islands": 1,
+   "area_m2": 0.8226,
+   "camera_distance_m": 0.261,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-carpenter",
+   "want_px": 1252,
+   "materials_x5": [
+    "CARP-linen"
+   ],
+   "atlas": "carpenter-a02",
+   "tris_export": 30000,
+   "vertex_groups": 10
+  },
+  "CARP-sleeve.L": {
+   "type": "MESH",
+   "parent": "RIG-carp",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 6000,
+   "islands": 1,
+   "area_m2": 0.12078,
+   "camera_distance_m": 0.329,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-carpenter",
+   "want_px": 480,
+   "materials_x5": [
+    "CARP-linen"
+   ],
+   "atlas": "carpenter-a02",
+   "tris_export": 6000,
+   "vertex_groups": 2
+  },
+  "CARP-sleeve.R": {
+   "type": "MESH",
+   "parent": "RIG-carp",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 6000,
+   "islands": 1,
+   "area_m2": 0.121,
+   "camera_distance_m": 0.596,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-carpenter",
+   "want_px": 480,
+   "materials_x5": [
+    "CARP-linen"
+   ],
+   "atlas": "carpenter-a02",
+   "tris_export": 6000,
+   "vertex_groups": 2
+  },
+  "CARP-sole.L": {
+   "type": "MESH",
+   "parent": "RIG-carp",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 1436,
+   "islands": 1,
+   "area_m2": 0.06779,
+   "camera_distance_m": 1.031,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-carpenter",
+   "want_px": 360,
+   "materials_x5": [
+    "CARP-sole"
+   ],
+   "atlas": "carpenter-a02",
+   "tris_export": 1436,
+   "vertex_groups": 3
+  },
+  "CARP-sole.R": {
+   "type": "MESH",
+   "parent": "RIG-carp",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 1436,
+   "islands": 1,
+   "area_m2": 0.06776,
+   "camera_distance_m": 1.017,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-carpenter",
+   "want_px": 359,
+   "materials_x5": [
+    "CARP-sole"
+   ],
+   "atlas": "carpenter-a02",
+   "tris_export": 1436,
+   "vertex_groups": 3
+  },
+  "CARP-straps": {
+   "type": "MESH",
+   "parent": "RIG-carp",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 2592,
+   "islands": 2,
+   "area_m2": 0.09806,
+   "camera_distance_m": 0.341,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-carpenter",
+   "want_px": 432,
+   "materials_x5": [
+    "CARP-leather"
+   ],
+   "atlas": "carpenter-a02",
+   "tris_export": 2592,
+   "vertex_groups": 7
+  },
+  "CARP-trousers": {
+   "type": "MESH",
+   "parent": "RIG-carp",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 30000,
+   "islands": 1,
+   "area_m2": 1.01573,
+   "camera_distance_m": 0.362,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-carpenter",
+   "want_px": 1392,
+   "materials_x5": [
+    "CARP-wool"
+   ],
+   "atlas": "carpenter-a03",
+   "tris_export": 30000,
+   "vertex_groups": 8
+  },
+  "CARP-hair-curls": {
+   "type": "MESH",
+   "parent": "RIG-carp",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 282498,
+   "islands": 3266,
+   "area_m2": 1.18143,
+   "materials_x5": [
+    "CARP-hair"
+   ],
+   "atlas": null,
+   "vertex_colour": {
+    "base": "X6base",
+    "base_mean_linear": [
+     0.16579411923885345,
+     0.06958524882793427,
+     0.022932620719075203
+    ],
+    "rough": 0.5,
+    "metal": 0.0
+   },
+   "tris_export": 282498,
+   "vertex_groups": 5
+  },
+  "CARP-head-curls": {
+   "type": "MESH",
+   "parent": "RIG-carp",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 107640,
+   "islands": 2465,
+   "area_m2": 0.19564,
+   "materials_x5": [
+    "CARP-beard"
+   ],
+   "atlas": null,
+   "vertex_colour": {
+    "base": "X6base",
+    "base_mean_linear": [
+     0.15890833735466003,
+     0.07126190513372421,
+     0.023787807673215866
+    ],
+    "rough": 0.699999988079071,
+    "metal": 0.0
+   },
+   "tris_export": 107640,
+   "vertex_groups": 5
+  }
+ },
+ "atlases": [
+  {
+   "id": "carpenter-a00",
+   "size": 2048,
+   "class": "opaque",
+   "feature": "ASSET-carpenter",
+   "objects": [
+    "CARP-head"
+   ],
+   "plan": {
+    "rough": [
+     "bake",
+     null
+    ],
+    "metal": [
+     "const",
+     0.0
+    ],
+    "alpha": [
+     "none",
+     1.0
+    ],
+    "emit": [
+     "none",
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "normal": [
+     "bake",
+     null
+    ]
+   },
+   "emit_strength": 0.0
+  },
+  {
+   "id": "carpenter-a01",
+   "size": 2048,
+   "class": "opaque",
+   "feature": "ASSET-carpenter",
+   "objects": [
+    "CARP-apron-bib",
+    "CARP-apron-skirt",
+    "CARP-arm.L",
+    "CARP-arm.R",
+    "CARP-belt",
+    "CARP-belt-knot",
+    "CARP-boot.L",
+    "CARP-boot.R",
+    "CARP-brow.L",
+    "CARP-brow.R",
+    "CARP-buckle",
+    "CARP-buttons",
+    "CARP-collar",
+    "CARP-cuff.L",
+    "CARP-cuff.R",
+    "CARP-eye.L",
+    "CARP-eye.R"
+   ],
+   "plan": {
+    "rough": [
+     "bake",
+     null
+    ],
+    "metal": [
+     "bake",
+     null
+    ],
+    "alpha": [
+     "none",
+     1.0
+    ],
+    "emit": [
+     "none",
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "normal": [
+     "bake",
+     null
+    ]
+   },
+   "emit_strength": 0.0
+  },
+  {
+   "id": "carpenter-a02",
+   "size": 2048,
+   "class": "opaque",
+   "feature": "ASSET-carpenter",
+   "objects": [
+    "CARP-hair",
+    "CARP-laces.L",
+    "CARP-laces.R",
+    "CARP-lid_lo.L",
+    "CARP-lid_lo.R",
+    "CARP-lid_up.L",
+    "CARP-lid_up.R",
+    "CARP-rivets",
+    "CARP-shirt",
+    "CARP-sleeve.L",
+    "CARP-sleeve.R",
+    "CARP-sole.L",
+    "CARP-sole.R",
+    "CARP-straps"
+   ],
+   "plan": {
+    "rough": [
+     "bake",
+     null
+    ],
+    "metal": [
+     "bake",
+     null
+    ],
+    "alpha": [
+     "none",
+     1.0
+    ],
+    "emit": [
+     "none",
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "normal": [
+     "bake",
+     null
+    ]
+   },
+   "emit_strength": 0.0
+  },
+  {
+   "id": "carpenter-a03",
+   "size": 2048,
+   "class": "opaque",
+   "feature": "ASSET-carpenter",
+   "objects": [
+    "CARP-trousers"
+   ],
+   "plan": {
+    "rough": [
+     "const",
+     0.9300000071525574
+    ],
+    "metal": [
+     "const",
+     0.0
+    ],
+    "alpha": [
+     "none",
+     1.0
+    ],
+    "emit": [
+     "none",
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "normal": [
+     "bake",
+     null
+    ]
+   },
+   "emit_strength": 0.0
+  }
+ ],
+ "textures": [
+  {
+   "atlas": "carpenter-a00",
+   "channel": "base",
+   "file": "textures/carpenter/carpenter-a00-base.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "gpu_bytes_rgba8_mips": 22369621
+  },
+  {
+   "atlas": "carpenter-a00",
+   "channel": "orm",
+   "file": "textures/carpenter/carpenter-a00-orm.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "gpu_bytes_rgba8_mips": 22369621
+  },
+  {
+   "atlas": "carpenter-a00",
+   "channel": "normal",
+   "file": "textures/carpenter/carpenter-a00-normal.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "gpu_bytes_rgba8_mips": 22369621
+  },
+  {
+   "atlas": "carpenter-a01",
+   "channel": "base",
+   "file": "textures/carpenter/carpenter-a01-base.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "gpu_bytes_rgba8_mips": 22369621
+  },
+  {
+   "atlas": "carpenter-a01",
+   "channel": "orm",
+   "file": "textures/carpenter/carpenter-a01-orm.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "gpu_bytes_rgba8_mips": 5592405
+  },
+  {
+   "atlas": "carpenter-a01",
+   "channel": "normal",
+   "file": "textures/carpenter/carpenter-a01-normal.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "gpu_bytes_rgba8_mips": 5592405
+  },
+  {
+   "atlas": "carpenter-a02",
+   "channel": "base",
+   "file": "textures/carpenter/carpenter-a02-base.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "gpu_bytes_rgba8_mips": 22369621
+  },
+  {
+   "atlas": "carpenter-a02",
+   "channel": "orm",
+   "file": "textures/carpenter/carpenter-a02-orm.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "gpu_bytes_rgba8_mips": 5592405
+  },
+  {
+   "atlas": "carpenter-a02",
+   "channel": "normal",
+   "file": "textures/carpenter/carpenter-a02-normal.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "gpu_bytes_rgba8_mips": 5592405
+  },
+  {
+   "atlas": "carpenter-a03",
+   "channel": "base",
+   "file": "textures/carpenter/carpenter-a03-base.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "gpu_bytes_rgba8_mips": 22369621
+  },
+  {
+   "atlas": "carpenter-a03",
+   "channel": "normal",
+   "file": "textures/carpenter/carpenter-a03-normal.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "gpu_bytes_rgba8_mips": 5592405
+  }
+ ],
+ "instances": [],
+ "warnings": [],
+ "vertex_colour_objects": {
+  "CARP-fuzz": {
+   "base": "X6base",
+   "base_mean_linear": [
+    0.6938498020172119,
+    0.5906595587730408,
+    0.39159756898880005
+   ],
+   "rough": 0.8500000238418579,
+   "metal": 0.0,
+   "alpha_const": 0.44999998807907104
+  },
+  "CARP-hair-curls": {
+   "base": "X6base",
+   "base_mean_linear": [
+    0.16579411923885345,
+    0.06958524882793427,
+    0.022932620719075203
+   ],
+   "rough": 0.5,
+   "metal": 0.0
+  },
+  "CARP-head-curls": {
+   "base": "X6base",
+   "base_mean_linear": [
+    0.15890833735466003,
+    0.07126190513372421,
+    0.023787807673215866
+   ],
+   "rough": 0.699999988079071,
+   "metal": 0.0
+  }
+ },
+ "stats": {
+  "objects_exported": 37,
+  "tris": 820424,
+  "instance_tris": 0,
+  "textures": 11,
+  "texture_gpu_MB": 154.7,
+  "glb_MB": 53.64,
+  "seconds": 161.3
+ },
+ "unknown_shaders": []
+}

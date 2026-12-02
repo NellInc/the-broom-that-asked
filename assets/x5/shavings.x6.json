@@ -1,0 +1,952 @@
+{
+ "asset": "shavings",
+ "schema": "x6-x5-export/1",
+ "blender": "5.2.0 LTS",
+ "input": {
+  "blend": "/Users/nellwatson/Documents/GitHub/AIFables/output/fable-films/X5-broom-showcase/blender/assets/shavings.blend",
+  "sha256": "f0041b9f17912b2316254ba263a8c7320bd948829f38e63e7e4f74d5f1a484c7",
+  "bytes": 263259,
+  "collections": [
+   "ASSET-shavings"
+  ]
+ },
+ "settings": {
+  "density_px_per_m": 2048,
+  "atlas_max": 2048,
+  "bake_samples": 8,
+  "margin_px": 8
+ },
+ "axis": "glTF Y up: Blender (x, y, z) -> glTF (x, z, -y). At the three.js scene root the glb sits where X6's WORLD group (rotation.x = -PI/2) puts Blender coordinates; inside WORLD wrap it in a group with rotation.x = +PI/2.",
+ "exclusions": [
+  {
+   "name": "COL-shav-curl-00",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-shav-curl-01",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-shav-curl-02",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-shav-curl-03",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-shav-curl-04",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-shav-curl-05",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-shav-curl-06",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-shav-curl-07",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-shav-curl-08",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-shav-curl-09",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-shav-curl-10",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-shav-curl-11",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-shav-heap",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  }
+ ],
+ "lights": [],
+ "nodes": {
+  "SHAV-curl-00": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.047788,
+    0.0,
+    0.015406
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.047788
+    ],
+    [
+     0.0,
+     0.573576,
+     0.819152,
+     0.0
+    ],
+    [
+     0.0,
+     -0.819152,
+     0.573576,
+     0.015406
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 896,
+   "islands": 1,
+   "area_m2": 0.00416,
+   "camera_distance_m": 1.033,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-shavings",
+   "want_px": 178,
+   "materials_x5": [
+    "SHAV-mat-wood"
+   ],
+   "atlas": "shavings-a00",
+   "tris_export": 896,
+   "vertex_groups": 0
+  },
+  "SHAV-curl-01": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.120394,
+    0.0,
+    0.020378
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.120394
+    ],
+    [
+     0.0,
+     -0.34202,
+     0.939693,
+     0.0
+    ],
+    [
+     0.0,
+     -0.939693,
+     -0.34202,
+     0.020378
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 1136,
+   "islands": 1,
+   "area_m2": 0.00648,
+   "camera_distance_m": 1.039,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-shavings",
+   "want_px": 222,
+   "materials_x5": [
+    "SHAV-mat-wood"
+   ],
+   "atlas": "shavings-a00",
+   "tris_export": 1136,
+   "vertex_groups": 0
+  },
+  "SHAV-curl-02": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.188276,
+    0.0,
+    0.012478
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.188276
+    ],
+    [
+     0.0,
+     -0.5,
+     0.866025,
+     0.0
+    ],
+    [
+     0.0,
+     -0.866025,
+     -0.5,
+     0.012478
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 656,
+   "islands": 1,
+   "area_m2": 0.0024,
+   "camera_distance_m": 1.073,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-shavings",
+   "want_px": 135,
+   "materials_x5": [
+    "SHAV-mat-wood"
+   ],
+   "atlas": "shavings-a00",
+   "tris_export": 656,
+   "vertex_groups": 0
+  },
+  "SHAV-curl-03": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.261847,
+    0.0,
+    0.02326
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.261847
+    ],
+    [
+     0.0,
+     -0.766044,
+     0.642788,
+     0.0
+    ],
+    [
+     0.0,
+     -0.642788,
+     -0.766044,
+     0.02326
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 1376,
+   "islands": 1,
+   "area_m2": 0.00725,
+   "camera_distance_m": 1.068,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-shavings",
+   "want_px": 235,
+   "materials_x5": [
+    "SHAV-mat-wood"
+   ],
+   "atlas": "shavings-a00",
+   "tris_export": 1376,
+   "vertex_groups": 0
+  },
+  "SHAV-curl-04": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.354154,
+    0.0,
+    0.016759
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.354154
+    ],
+    [
+     0.0,
+     0.984808,
+     -0.173648,
+     0.0
+    ],
+    [
+     0.0,
+     0.173648,
+     0.984808,
+     0.016759
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 1536,
+   "islands": 1,
+   "area_m2": 0.00658,
+   "camera_distance_m": 1.107,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-shavings",
+   "want_px": 224,
+   "materials_x5": [
+    "SHAV-mat-wood"
+   ],
+   "atlas": "shavings-a00",
+   "tris_export": 1536,
+   "vertex_groups": 0
+  },
+  "SHAV-curl-05": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.44987,
+    0.0,
+    0.020521
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.44987
+    ],
+    [
+     0.0,
+     -0.422618,
+     0.906308,
+     0.0
+    ],
+    [
+     0.0,
+     -0.906308,
+     -0.422618,
+     0.020521
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 616,
+   "islands": 1,
+   "area_m2": 0.00376,
+   "camera_distance_m": 1.151,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-shavings",
+   "want_px": 169,
+   "materials_x5": [
+    "SHAV-mat-wood"
+   ],
+   "atlas": "shavings-a00",
+   "tris_export": 616,
+   "vertex_groups": 0
+  },
+  "SHAV-curl-06": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.5534,
+    0.0,
+    0.017003
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.5534
+    ],
+    [
+     0.0,
+     -0.087156,
+     0.996195,
+     0.0
+    ],
+    [
+     0.0,
+     -0.996195,
+     -0.087156,
+     0.017003
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 776,
+   "islands": 1,
+   "area_m2": 0.00381,
+   "camera_distance_m": 1.215,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-shavings",
+   "want_px": 170,
+   "materials_x5": [
+    "SHAV-mat-wood"
+   ],
+   "atlas": "shavings-a00",
+   "tris_export": 776,
+   "vertex_groups": 0
+  },
+  "SHAV-curl-07": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.641594,
+    0.0,
+    0.015221
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.641594
+    ],
+    [
+     0.0,
+     -0.939693,
+     0.34202,
+     0.0
+    ],
+    [
+     0.0,
+     -0.34202,
+     -0.939693,
+     0.015221
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 976,
+   "islands": 1,
+   "area_m2": 0.00317,
+   "camera_distance_m": 1.247,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-shavings",
+   "want_px": 155,
+   "materials_x5": [
+    "SHAV-mat-wood"
+   ],
+   "atlas": "shavings-a00",
+   "tris_export": 976,
+   "vertex_groups": 0
+  },
+  "SHAV-curl-08": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.715508,
+    0.0,
+    0.017842
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.715508
+    ],
+    [
+     0.0,
+     -0.965926,
+     -0.258819,
+     0.0
+    ],
+    [
+     0.0,
+     0.258819,
+     -0.965926,
+     0.017842
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 1216,
+   "islands": 1,
+   "area_m2": 0.00738,
+   "camera_distance_m": 1.235,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-shavings",
+   "want_px": 237,
+   "materials_x5": [
+    "SHAV-mat-wood"
+   ],
+   "atlas": "shavings-a00",
+   "tris_export": 1216,
+   "vertex_groups": 0
+  },
+  "SHAV-curl-09": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.804538,
+    0.0,
+    0.013758
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.804538
+    ],
+    [
+     0.0,
+     -0.087156,
+     0.996195,
+     0.0
+    ],
+    [
+     0.0,
+     -0.996195,
+     -0.087156,
+     0.013758
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 616,
+   "islands": 1,
+   "area_m2": 0.00263,
+   "camera_distance_m": 1.235,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-shavings",
+   "want_px": 142,
+   "materials_x5": [
+    "SHAV-mat-wood"
+   ],
+   "atlas": "shavings-a00",
+   "tris_export": 616,
+   "vertex_groups": 0
+  },
+  "SHAV-curl-10": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.888903,
+    0.0,
+    0.014815
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.888903
+    ],
+    [
+     0.0,
+     -0.258819,
+     0.965926,
+     0.0
+    ],
+    [
+     0.0,
+     -0.965926,
+     -0.258819,
+     0.014815
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 816,
+   "islands": 1,
+   "area_m2": 0.0043,
+   "camera_distance_m": 1.239,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-shavings",
+   "want_px": 181,
+   "materials_x5": [
+    "SHAV-mat-wood"
+   ],
+   "atlas": "shavings-a00",
+   "tris_export": 816,
+   "vertex_groups": 0
+  },
+  "SHAV-curl-11": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.964333,
+    0.0,
+    0.019015
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.964333
+    ],
+    [
+     0.0,
+     -0.819152,
+     0.573576,
+     0.0
+    ],
+    [
+     0.0,
+     -0.573576,
+     -0.819152,
+     0.019015
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 1056,
+   "islands": 1,
+   "area_m2": 0.00397,
+   "camera_distance_m": 1.21,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-shavings",
+   "want_px": 174,
+   "materials_x5": [
+    "SHAV-mat-wood"
+   ],
+   "atlas": "shavings-a00",
+   "tris_export": 1056,
+   "vertex_groups": 0
+  },
+  "SHAV-heap": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    1.139094,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.139094
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 456,
+   "islands": 1,
+   "area_m2": 0.03102,
+   "camera_distance_m": 1.049,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-shavings",
+   "want_px": 486,
+   "materials_x5": [
+    "SHAV-mat-sawdust"
+   ],
+   "atlas": "shavings-a00",
+   "tris_export": 456,
+   "vertex_groups": 0
+  }
+ },
+ "atlases": [
+  {
+   "id": "shavings-a00",
+   "size": 1024,
+   "class": "opaque",
+   "feature": "ASSET-shavings",
+   "objects": [
+    "SHAV-curl-00",
+    "SHAV-curl-01",
+    "SHAV-curl-02",
+    "SHAV-curl-03",
+    "SHAV-curl-04",
+    "SHAV-curl-05",
+    "SHAV-curl-06",
+    "SHAV-curl-07",
+    "SHAV-curl-08",
+    "SHAV-curl-09",
+    "SHAV-curl-10",
+    "SHAV-curl-11",
+    "SHAV-heap"
+   ],
+   "plan": {
+    "rough": [
+     "bake",
+     null
+    ],
+    "metal": [
+     "const",
+     0.0
+    ],
+    "alpha": [
+     "none",
+     1.0
+    ],
+    "emit": [
+     "none",
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "normal": [
+     "bake",
+     null
+    ]
+   },
+   "emit_strength": 0.0
+  }
+ ],
+ "textures": [
+  {
+   "atlas": "shavings-a00",
+   "channel": "base",
+   "file": "textures/shavings/shavings-a00-base.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "gpu_bytes_rgba8_mips": 5592405
+  },
+  {
+   "atlas": "shavings-a00",
+   "channel": "orm",
+   "file": "textures/shavings/shavings-a00-orm.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "gpu_bytes_rgba8_mips": 5592405
+  },
+  {
+   "atlas": "shavings-a00",
+   "channel": "normal",
+   "file": "textures/shavings/shavings-a00-normal.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "gpu_bytes_rgba8_mips": 5592405
+  }
+ ],
+ "instances": [],
+ "warnings": [],
+ "vertex_colour_objects": {},
+ "stats": {
+  "objects_exported": 13,
+  "tris": 12128,
+  "instance_tris": 0,
+  "textures": 3,
+  "texture_gpu_MB": 16.0,
+  "glb_MB": 1.21,
+  "seconds": 12.7
+ },
+ "unknown_shaders": []
+}

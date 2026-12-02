@@ -1,0 +1,5168 @@
+{
+ "asset": "street-lane",
+ "schema": "x6-x5-export/1",
+ "blender": "5.2.0 LTS",
+ "input": {
+  "blend": "/Users/nellwatson/Documents/GitHub/AIFables/output/fable-films/X5-broom-showcase/blender/assets/street.blend",
+  "sha256": "553d68b347835cb6c9704b109123cfe4d85107f92fe267e1fb1f18b533f2c1b2",
+  "bytes": 23117244,
+  "collections": [
+   "STREET2-lane",
+   "STREET2-spring"
+  ]
+ },
+ "settings": {
+  "density_px_per_m": 160,
+  "atlas_max": 2048,
+  "bake_samples": 8,
+  "margin_px": 8,
+  "density_used_px_per_m": 78.1
+ },
+ "axis": "glTF Y up: Blender (x, y, z) -> glTF (x, z, -y). At the three.js scene root the glb sits where X6's WORLD group (rotation.x = -PI/2) puts Blender coordinates; inside WORLD wrap it in a group with rotation.x = +PI/2.",
+ "exclusions": [
+  {
+   "name": "COL-STREET-house-lane2-B1-ground",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-B1-upper",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-E1-ground",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-E1-upper",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-E2-ground",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-E2-upper",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-E3-ground",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-E3-upper",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-E4-ground",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-E4-upper",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-G1-ground",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-G1-upper",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-G2-ground",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-G2-upper",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-N0-ground",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-N0-upper",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-N1-ground",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-N1-upper",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-N2-ground",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-N2-upper",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-N3-ground",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-N3-upper",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-S0-ground",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-S0-upper",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-S1-ground",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-S1-upper",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-S2-ground",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-S2-upper",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-S3-ground",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-S3-upper",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-T1-ground",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-T1-upper",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-T3-ground",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-T3-upper",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-Y1-ground",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-Y1-upper",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-Y2-ground",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-Y2-upper",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-Y3-ground",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-Y3-upper",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-Y4-ground",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-Y4-upper",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-Y5-ground",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-house-lane2-Y5-upper",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-lane2-parapet-0",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-lane2-parapet-1",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-lane2-tree-a1-00",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-lane2-tree-a1-01",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-lane2-tree-a1-02",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-lane2-tree-a1-03",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-lane2-tree-a1-04",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-lane2-tree-a1-05",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-lane2-tree-a1-06",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-lane2-tree-a1-07",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-lane2-tree-a1-08",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-lane2-tree-a1-16",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-lane2-tree-a1-17",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-lane2-tree-a1-20",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-lane2-tree-far-a",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-lane2-tree-far-b",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-lane2-tree-sl1-a",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-lane2-tree-sl1-b",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-lane2-tree-terrace-a",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-lane2-tree-terrace-b",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-lane2-tree-terrace-c",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-lane2-tree-terrace-d",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-lane2-tree-terrace-e",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-lane2-tree-terrace-f",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-lane2-tree-yard-s",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-lane2-yard-0",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-lane2-yard-1",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-lane2-yard-2",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-lane2-yard-3",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-spring-tree-court",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-spring-tree-garden",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-spring-tree-lane",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-STREET-spring-tree-wedge",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "STREET-lane2-proto-clump",
+   "type": "MESH",
+   "reason": "instance prototype (hidden from render in X5): exported as the mesh of its X6I| instancing nodes"
+  },
+  {
+   "name": "STREET-lane2-proto-flower",
+   "type": "MESH",
+   "reason": "instance prototype (hidden from render in X5): exported as the mesh of its X6I| instancing nodes"
+  },
+  {
+   "name": "STREET-lane2-proto-ivy",
+   "type": "MESH",
+   "reason": "instance prototype (hidden from render in X5): exported as the mesh of its X6I| instancing nodes"
+  },
+  {
+   "name": "STREET-lane2-proto-leaf",
+   "type": "MESH",
+   "reason": "instance prototype (hidden from render in X5): exported as the mesh of its X6I| instancing nodes"
+  },
+  {
+   "name": "STREET-lane2-proto-leaf1",
+   "type": "MESH",
+   "reason": "instance prototype (hidden from render in X5): exported as the mesh of its X6I| instancing nodes"
+  },
+  {
+   "name": "STREET-lane2-proto-ridge",
+   "type": "MESH",
+   "reason": "instance prototype (hidden from render in X5): exported as the mesh of its X6I| instancing nodes"
+  },
+  {
+   "name": "STREET-lane2-proto-ridge1",
+   "type": "MESH",
+   "reason": "instance prototype (hidden from render in X5): exported as the mesh of its X6I| instancing nodes"
+  },
+  {
+   "name": "STREET-lane2-proto-ridgef",
+   "type": "MESH",
+   "reason": "instance prototype (hidden from render in X5): exported as the mesh of its X6I| instancing nodes"
+  },
+  {
+   "name": "STREET-lane2-proto-sett0",
+   "type": "MESH",
+   "reason": "instance prototype (hidden from render in X5): exported as the mesh of its X6I| instancing nodes"
+  },
+  {
+   "name": "STREET-lane2-proto-sett1",
+   "type": "MESH",
+   "reason": "instance prototype (hidden from render in X5): exported as the mesh of its X6I| instancing nodes"
+  },
+  {
+   "name": "STREET-lane2-proto-sett2",
+   "type": "MESH",
+   "reason": "instance prototype (hidden from render in X5): exported as the mesh of its X6I| instancing nodes"
+  },
+  {
+   "name": "STREET-lane2-proto-sett3",
+   "type": "MESH",
+   "reason": "instance prototype (hidden from render in X5): exported as the mesh of its X6I| instancing nodes"
+  },
+  {
+   "name": "STREET-lane2-proto-shingle0",
+   "type": "MESH",
+   "reason": "instance prototype (hidden from render in X5): exported as the mesh of its X6I| instancing nodes"
+  },
+  {
+   "name": "STREET-lane2-proto-shingle1",
+   "type": "MESH",
+   "reason": "instance prototype (hidden from render in X5): exported as the mesh of its X6I| instancing nodes"
+  },
+  {
+   "name": "STREET-lane2-proto-shingle2",
+   "type": "MESH",
+   "reason": "instance prototype (hidden from render in X5): exported as the mesh of its X6I| instancing nodes"
+  },
+  {
+   "name": "STREET-lane2-proto-shingle3",
+   "type": "MESH",
+   "reason": "instance prototype (hidden from render in X5): exported as the mesh of its X6I| instancing nodes"
+  },
+  {
+   "name": "STREET-lane2-proto-shinglef0",
+   "type": "MESH",
+   "reason": "instance prototype (hidden from render in X5): exported as the mesh of its X6I| instancing nodes"
+  },
+  {
+   "name": "STREET-lane2-proto-shinglef1",
+   "type": "MESH",
+   "reason": "instance prototype (hidden from render in X5): exported as the mesh of its X6I| instancing nodes"
+  },
+  {
+   "name": "STREET-trees-lane2",
+   "type": "MESH",
+   "reason": "no faces after evaluation"
+  },
+  {
+   "name": "STREET-lane2-clump",
+   "type": "MESH",
+   "reason": "geometry-node instancer with no mesh of its own: its instances are the X6I| nodes"
+  },
+  {
+   "name": "STREET-lane2-flower",
+   "type": "MESH",
+   "reason": "geometry-node instancer with no mesh of its own: its instances are the X6I| nodes"
+  },
+  {
+   "name": "STREET-lane2-ivy",
+   "type": "MESH",
+   "reason": "geometry-node instancer with no mesh of its own: its instances are the X6I| nodes"
+  },
+  {
+   "name": "STREET-lane2-leaf",
+   "type": "MESH",
+   "reason": "geometry-node instancer with no mesh of its own: its instances are the X6I| nodes"
+  },
+  {
+   "name": "STREET-lane2-leaf1",
+   "type": "MESH",
+   "reason": "geometry-node instancer with no mesh of its own: its instances are the X6I| nodes"
+  },
+  {
+   "name": "STREET-lane2-ridge",
+   "type": "MESH",
+   "reason": "geometry-node instancer with no mesh of its own: its instances are the X6I| nodes"
+  },
+  {
+   "name": "STREET-lane2-ridge1",
+   "type": "MESH",
+   "reason": "geometry-node instancer with no mesh of its own: its instances are the X6I| nodes"
+  },
+  {
+   "name": "STREET-lane2-ridgef",
+   "type": "MESH",
+   "reason": "geometry-node instancer with no mesh of its own: its instances are the X6I| nodes"
+  },
+  {
+   "name": "STREET-lane2-sett0",
+   "type": "MESH",
+   "reason": "geometry-node instancer with no mesh of its own: its instances are the X6I| nodes"
+  },
+  {
+   "name": "STREET-lane2-sett1",
+   "type": "MESH",
+   "reason": "geometry-node instancer with no mesh of its own: its instances are the X6I| nodes"
+  },
+  {
+   "name": "STREET-lane2-sett2",
+   "type": "MESH",
+   "reason": "geometry-node instancer with no mesh of its own: its instances are the X6I| nodes"
+  },
+  {
+   "name": "STREET-lane2-sett3",
+   "type": "MESH",
+   "reason": "geometry-node instancer with no mesh of its own: its instances are the X6I| nodes"
+  },
+  {
+   "name": "STREET-lane2-shingle0",
+   "type": "MESH",
+   "reason": "geometry-node instancer with no mesh of its own: its instances are the X6I| nodes"
+  },
+  {
+   "name": "STREET-lane2-shingle1",
+   "type": "MESH",
+   "reason": "geometry-node instancer with no mesh of its own: its instances are the X6I| nodes"
+  },
+  {
+   "name": "STREET-lane2-shingle2",
+   "type": "MESH",
+   "reason": "geometry-node instancer with no mesh of its own: its instances are the X6I| nodes"
+  },
+  {
+   "name": "STREET-lane2-shingle3",
+   "type": "MESH",
+   "reason": "geometry-node instancer with no mesh of its own: its instances are the X6I| nodes"
+  },
+  {
+   "name": "STREET-lane2-shinglef0",
+   "type": "MESH",
+   "reason": "geometry-node instancer with no mesh of its own: its instances are the X6I| nodes"
+  },
+  {
+   "name": "STREET-lane2-shinglef1",
+   "type": "MESH",
+   "reason": "geometry-node instancer with no mesh of its own: its instances are the X6I| nodes"
+  }
+ ],
+ "lights": [],
+ "nodes": {
+  "STREET-ground-lane2": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 22218,
+   "islands": 1,
+   "area_m2": 2870.0884,
+   "camera_distance_m": 0.0,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "STREET2-lane",
+   "want_px": 5640,
+   "materials_x5": [
+    "MAT-STREET2-lane-a1-grass"
+   ],
+   "atlas": "street-lane-a00",
+   "tris_export": 22218,
+   "vertex_groups": 0
+  },
+  "STREET-house-lane2-B1": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    0.74,
+    0.6,
+    0.37,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    5.900179,
+    11.662058,
+    -0.851678
+   ],
+   "matrix_world_blender": [
+    [
+     0.707071,
+     0.70709,
+     -0.008639,
+     5.900179
+    ],
+    [
+     -0.707123,
+     0.707089,
+     -0.001234,
+     11.662058
+    ],
+    [
+     0.005236,
+     0.006981,
+     0.999962,
+     -0.851678
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 14648,
+   "islands": 1067,
+   "area_m2": 237.29835,
+   "camera_distance_m": 5.676,
+   "density_weight": 0.44,
+   "starved_to_vertex_colour_px": 11.3,
+   "materials_x5": [
+    "MAT-STREET2-lane-ashlar",
+    "MAT-STREET2-lane-door",
+    "MAT-STREET2-lane-flag",
+    "MAT-STREET2-lane-glass",
+    "MAT-STREET2-lane-iron",
+    "MAT-STREET2-lane-mortar",
+    "MAT-STREET2-lane-oak",
+    "MAT-STREET2-lane-plaster",
+    "MAT-STREET2-lane-roof-under",
+    "MAT-STREET2-lane-soil",
+    "MAT-STREET2-lane-terracotta"
+   ],
+   "atlas": null,
+   "vertex_colour": {
+    "base": "X6base",
+    "base_mean_linear": [
+     0.35843324661254883,
+     0.24927042424678802,
+     0.12790873646736145
+    ],
+    "rough": 0.8846951723098755,
+    "metal": 0.01958041451871395
+   },
+   "tris_export": 14648,
+   "vertex_groups": 0
+  },
+  "STREET-house-lane2-E1": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    0.77,
+    0.58,
+    0.31,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    3.814214,
+    18.839191,
+    -2.555855
+   ],
+   "matrix_world_blender": [
+    [
+     0.707093,
+     0.707106,
+     -0.004437,
+     3.814214
+    ],
+    [
+     -0.707079,
+     0.707106,
+     0.006345,
+     18.839191
+    ],
+    [
+     0.007624,
+     -0.001349,
+     0.99997,
+     -2.555855
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 8028,
+   "islands": 439,
+   "area_m2": 291.10917,
+   "camera_distance_m": 12.463,
+   "density_weight": 0.201,
+   "starved_to_vertex_colour_px": 8.9,
+   "materials_x5": [
+    "MAT-STREET2-lane-ashlar",
+    "MAT-STREET2-lane-door",
+    "MAT-STREET2-lane-flag",
+    "MAT-STREET2-lane-glass",
+    "MAT-STREET2-lane-iron",
+    "MAT-STREET2-lane-mortar",
+    "MAT-STREET2-lane-oak",
+    "MAT-STREET2-lane-plaster",
+    "MAT-STREET2-lane-roof-under",
+    "MAT-STREET2-lane-rubble",
+    "MAT-STREET2-lane-terracotta"
+   ],
+   "atlas": null,
+   "vertex_colour": {
+    "base": "X6base",
+    "base_mean_linear": [
+     0.30793309211730957,
+     0.20346185564994812,
+     0.10205843299627304
+    ],
+    "rough": 0.8614405393600464,
+    "metal": 0.03898606821894646
+   },
+   "tris_export": 8028,
+   "vertex_groups": 0
+  },
+  "STREET-house-lane2-E2": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    0.72,
+    0.56,
+    0.32,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    6.71335,
+    16.222897,
+    -3.247785
+   ],
+   "matrix_world_blender": [
+    [
+     0.707124,
+     0.707085,
+     -0.0026,
+     6.71335
+    ],
+    [
+     -0.707078,
+     0.707085,
+     -0.008485,
+     16.222897
+    ],
+    [
+     -0.004161,
+     0.007839,
+     0.999961,
+     -3.247785
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 6510,
+   "islands": 374,
+   "area_m2": 252.66324,
+   "camera_distance_m": 10.137,
+   "density_weight": 0.247,
+   "starved_to_vertex_colour_px": 11.1,
+   "materials_x5": [
+    "MAT-STREET2-lane-ashlar",
+    "MAT-STREET2-lane-door",
+    "MAT-STREET2-lane-flag",
+    "MAT-STREET2-lane-glass",
+    "MAT-STREET2-lane-iron",
+    "MAT-STREET2-lane-mortar",
+    "MAT-STREET2-lane-oak",
+    "MAT-STREET2-lane-plaster",
+    "MAT-STREET2-lane-roof-under",
+    "MAT-STREET2-lane-rubble",
+    "MAT-STREET2-lane-terracotta"
+   ],
+   "atlas": null,
+   "vertex_colour": {
+    "base": "X6base",
+    "base_mean_linear": [
+     0.29217809438705444,
+     0.1926717460155487,
+     0.0978383794426918
+    ],
+    "rough": 0.8567678332328796,
+    "metal": 0.04751957580447197
+   },
+   "tris_export": 6510,
+   "vertex_groups": 0
+  },
+  "STREET-house-lane2-E3": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    0.73,
+    0.55,
+    0.3,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    16.11787,
+    4.555634,
+    -4.05074
+   ],
+   "matrix_world_blender": [
+    [
+     0.707068,
+     0.707096,
+     -0.00837,
+     16.11787
+    ],
+    [
+     -0.707118,
+     0.707095,
+     0.000388,
+     4.555634
+    ],
+    [
+     0.006192,
+     0.005644,
+     0.999965,
+     -4.05074
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 9508,
+   "islands": 475,
+   "area_m2": 330.25286,
+   "camera_distance_m": 9.566,
+   "density_weight": 0.261,
+   "starved_to_vertex_colour_px": 11.9,
+   "materials_x5": [
+    "MAT-STREET2-lane-ashlar",
+    "MAT-STREET2-lane-door",
+    "MAT-STREET2-lane-flag",
+    "MAT-STREET2-lane-glass",
+    "MAT-STREET2-lane-iron",
+    "MAT-STREET2-lane-mortar",
+    "MAT-STREET2-lane-oak",
+    "MAT-STREET2-lane-plaster",
+    "MAT-STREET2-lane-roof-under",
+    "MAT-STREET2-lane-rubble",
+    "MAT-STREET2-lane-terracotta"
+   ],
+   "atlas": null,
+   "vertex_colour": {
+    "base": "X6base",
+    "base_mean_linear": [
+     0.3061010241508484,
+     0.20789968967437744,
+     0.10682623088359833
+    ],
+    "rough": 0.8609479665756226,
+    "metal": 0.03326225280761719
+   },
+   "tris_export": 9508,
+   "vertex_groups": 0
+  },
+  "STREET-house-lane2-E4": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    0.79,
+    0.64,
+    0.38,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    12.016653,
+    7.808326,
+    -2.888468
+   ],
+   "matrix_world_blender": [
+    [
+     0.707102,
+     0.707106,
+     0.00287,
+     12.016653
+    ],
+    [
+     -0.707087,
+     0.707106,
+     -0.005411,
+     7.808326
+    ],
+    [
+     -0.005856,
+     0.001797,
+     0.999981,
+     -2.888468
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 9170,
+   "islands": 453,
+   "area_m2": 315.19017,
+   "camera_distance_m": 6.063,
+   "density_weight": 0.412,
+   "starved_to_vertex_colour_px": 18.7,
+   "materials_x5": [
+    "MAT-STREET2-lane-ashlar",
+    "MAT-STREET2-lane-door",
+    "MAT-STREET2-lane-flag",
+    "MAT-STREET2-lane-glass",
+    "MAT-STREET2-lane-iron",
+    "MAT-STREET2-lane-mortar",
+    "MAT-STREET2-lane-oak",
+    "MAT-STREET2-lane-plaster",
+    "MAT-STREET2-lane-roof-under",
+    "MAT-STREET2-lane-rubble",
+    "MAT-STREET2-lane-terracotta"
+   ],
+   "atlas": null,
+   "vertex_colour": {
+    "base": "X6base",
+    "base_mean_linear": [
+     0.30603769421577454,
+     0.2063383311033249,
+     0.10568816214799881
+    ],
+    "rough": 0.8570967316627502,
+    "metal": 0.03481031954288483
+   },
+   "tris_export": 9170,
+   "vertex_groups": 0
+  },
+  "STREET-house-lane2-G1": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    0.74,
+    0.6,
+    0.37,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    20.219091,
+    17.707821,
+    -4.138941
+   ],
+   "matrix_world_blender": [
+    [
+     0.707116,
+     0.707072,
+     0.005994,
+     20.219091
+    ],
+    [
+     -0.707096,
+     0.707072,
+     0.008052,
+     17.707821
+    ],
+    [
+     0.001455,
+     -0.009932,
+     0.99995,
+     -4.138941
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 12192,
+   "islands": 809,
+   "area_m2": 307.88234,
+   "camera_distance_m": 18.343,
+   "density_weight": 0.136,
+   "starved_to_vertex_colour_px": 4.6,
+   "materials_x5": [
+    "MAT-STREET2-lane-ashlar",
+    "MAT-STREET2-lane-door",
+    "MAT-STREET2-lane-flag",
+    "MAT-STREET2-lane-glass",
+    "MAT-STREET2-lane-iron",
+    "MAT-STREET2-lane-oak",
+    "MAT-STREET2-lane-plaster",
+    "MAT-STREET2-lane-roof-under",
+    "MAT-STREET2-lane-rubble",
+    "MAT-STREET2-lane-terracotta"
+   ],
+   "atlas": null,
+   "vertex_colour": {
+    "base": "X6base",
+    "base_mean_linear": [
+     0.3400353789329529,
+     0.23639735579490662,
+     0.12206600606441498
+    ],
+    "rough": 0.8761609792709351,
+    "metal": 0.024079376831650734
+   },
+   "tris_export": 12192,
+   "vertex_groups": 0
+  },
+  "STREET-house-lane2-G2": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    0.77,
+    0.58,
+    0.31,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    16.824978,
+    21.101934,
+    -3.60486
+   ],
+   "matrix_world_blender": [
+    [
+     0.707089,
+     0.707071,
+     0.008695,
+     16.824978
+    ],
+    [
+     -0.707121,
+     0.707071,
+     0.005486,
+     21.101934
+    ],
+    [
+     -0.002269,
+     -0.010027,
+     0.999947,
+     -3.60486
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 18448,
+   "islands": 700,
+   "area_m2": 340.05158,
+   "camera_distance_m": 18.203,
+   "density_weight": 0.137,
+   "starved_to_vertex_colour_px": 5.2,
+   "materials_x5": [
+    "MAT-STREET2-lane-ashlar",
+    "MAT-STREET2-lane-door",
+    "MAT-STREET2-lane-flag",
+    "MAT-STREET2-lane-glass",
+    "MAT-STREET2-lane-iron",
+    "MAT-STREET2-lane-mortar",
+    "MAT-STREET2-lane-oak",
+    "MAT-STREET2-lane-plaster",
+    "MAT-STREET2-lane-roof-under",
+    "MAT-STREET2-lane-rubble",
+    "MAT-STREET2-lane-terracotta"
+   ],
+   "atlas": null,
+   "vertex_colour": {
+    "base": "X6base",
+    "base_mean_linear": [
+     0.3065975606441498,
+     0.21412871778011322,
+     0.1134798526763916
+    ],
+    "rough": 0.8777299523353577,
+    "metal": 0.017782116308808327
+   },
+   "tris_export": 18448,
+   "vertex_groups": 0
+  },
+  "STREET-house-lane2-N0": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    0.76,
+    0.6,
+    0.34,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -11.742136,
+    10.495333,
+    2.080004
+   ],
+   "matrix_world_blender": [
+    [
+     0.707082,
+     -0.707084,
+     0.008125,
+     -11.742136
+    ],
+    [
+     0.707122,
+     0.707084,
+     -0.003137,
+     10.495333
+    ],
+    [
+     -0.003527,
+     0.007964,
+     0.999962,
+     2.080004
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 11890,
+   "islands": 485,
+   "area_m2": 285.34906,
+   "camera_distance_m": 9.593,
+   "density_weight": 0.261,
+   "starved_to_vertex_colour_px": 10.9,
+   "materials_x5": [
+    "MAT-STREET2-lane-ashlar",
+    "MAT-STREET2-lane-door",
+    "MAT-STREET2-lane-flag",
+    "MAT-STREET2-lane-glass",
+    "MAT-STREET2-lane-iron",
+    "MAT-STREET2-lane-mortar",
+    "MAT-STREET2-lane-oak",
+    "MAT-STREET2-lane-plaster",
+    "MAT-STREET2-lane-roof-under",
+    "MAT-STREET2-lane-rubble",
+    "MAT-STREET2-lane-terracotta"
+   ],
+   "atlas": null,
+   "vertex_colour": {
+    "base": "X6base",
+    "base_mean_linear": [
+     0.29896724224090576,
+     0.2041957974433899,
+     0.10670825093984604
+    ],
+    "rough": 0.8671805262565613,
+    "metal": 0.027464784681797028
+   },
+   "tris_export": 11890,
+   "vertex_groups": 0
+  },
+  "STREET-house-lane2-N1": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    0.8,
+    0.66,
+    0.42,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -6.580256,
+    13.818734,
+    1.897301
+   ],
+   "matrix_world_blender": [
+    [
+     0.707083,
+     -0.707106,
+     -0.005922,
+     -6.580256
+    ],
+    [
+     0.707097,
+     0.707106,
+     -0.003823,
+     13.818734
+    ],
+    [
+     0.00689,
+     -0.001484,
+     0.999975,
+     1.897301
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 17924,
+   "islands": 709,
+   "area_m2": 316.39442,
+   "camera_distance_m": 8.96,
+   "density_weight": 0.279,
+   "starved_to_vertex_colour_px": 10.2,
+   "materials_x5": [
+    "MAT-STREET2-lane-ashlar",
+    "MAT-STREET2-lane-door",
+    "MAT-STREET2-lane-flag",
+    "MAT-STREET2-lane-glass",
+    "MAT-STREET2-lane-iron",
+    "MAT-STREET2-lane-mortar",
+    "MAT-STREET2-lane-oak",
+    "MAT-STREET2-lane-plaster",
+    "MAT-STREET2-lane-roof-under",
+    "MAT-STREET2-lane-rubble",
+    "MAT-STREET2-lane-soil",
+    "MAT-STREET2-lane-terracotta"
+   ],
+   "atlas": null,
+   "vertex_colour": {
+    "base": "X6base",
+    "base_mean_linear": [
+     0.2961379289627075,
+     0.2015993446111679,
+     0.10557836294174194
+    ],
+    "rough": 0.8745064735412598,
+    "metal": 0.018328294157981873
+   },
+   "tris_export": 17924,
+   "vertex_groups": 0
+  },
+  "STREET-house-lane2-N2": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    0.7,
+    0.57,
+    0.36,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -2.514392,
+    17.318913,
+    1.739812
+   ],
+   "matrix_world_blender": [
+    [
+     0.707073,
+     -0.707105,
+     -0.006995,
+     -2.514392
+    ],
+    [
+     0.707096,
+     0.707105,
+     -0.004225,
+     17.318913
+    ],
+    [
+     0.007934,
+     -0.001959,
+     0.999967,
+     1.739812
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 9874,
+   "islands": 682,
+   "area_m2": 298.72567,
+   "camera_distance_m": 11.504,
+   "density_weight": 0.217,
+   "starved_to_vertex_colour_px": 7.8,
+   "materials_x5": [
+    "MAT-STREET2-lane-ashlar",
+    "MAT-STREET2-lane-door",
+    "MAT-STREET2-lane-flag",
+    "MAT-STREET2-lane-glass",
+    "MAT-STREET2-lane-iron",
+    "MAT-STREET2-lane-oak",
+    "MAT-STREET2-lane-plaster",
+    "MAT-STREET2-lane-roof-under",
+    "MAT-STREET2-lane-rubble",
+    "MAT-STREET2-lane-terracotta"
+   ],
+   "atlas": null,
+   "vertex_colour": {
+    "base": "X6base",
+    "base_mean_linear": [
+     0.3393009901046753,
+     0.23344171047210693,
+     0.11936154216527939
+    ],
+    "rough": 0.8682921528816223,
+    "metal": 0.029649734497070312
+   },
+   "tris_export": 9874,
+   "vertex_groups": 0
+  },
+  "STREET-house-lane2-N3": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    0.76,
+    0.6,
+    0.34,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.34939,
+    20.182693,
+    -0.999364
+   ],
+   "matrix_world_blender": [
+    [
+     0.999983,
+     0.0,
+     -0.0058,
+     0.34939
+    ],
+    [
+     4.8e-05,
+     0.999965,
+     0.008337,
+     20.182693
+    ],
+    [
+     0.0058,
+     -0.008337,
+     0.999948,
+     -0.999364
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 6406,
+   "islands": 537,
+   "area_m2": 243.45128,
+   "camera_distance_m": 15.472,
+   "density_weight": 0.162,
+   "starved_to_vertex_colour_px": 5.9,
+   "materials_x5": [
+    "MAT-STREET2-lane-ashlar",
+    "MAT-STREET2-lane-door",
+    "MAT-STREET2-lane-flag",
+    "MAT-STREET2-lane-glass",
+    "MAT-STREET2-lane-iron",
+    "MAT-STREET2-lane-oak",
+    "MAT-STREET2-lane-plaster",
+    "MAT-STREET2-lane-roof-under",
+    "MAT-STREET2-lane-rubble",
+    "MAT-STREET2-lane-terracotta"
+   ],
+   "atlas": null,
+   "vertex_colour": {
+    "base": "X6base",
+    "base_mean_linear": [
+     0.3542013168334961,
+     0.24504120647907257,
+     0.12263129651546478
+    ],
+    "rough": 0.8684735298156738,
+    "metal": 0.04335052892565727
+   },
+   "tris_export": 6406,
+   "vertex_groups": 0
+  },
+  "STREET-house-lane2-S0": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    0.79,
+    0.64,
+    0.38,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    13.289445,
+    -6.192389,
+    -1.925409
+   ],
+   "matrix_world_blender": [
+    [
+     -0.707064,
+     0.707101,
+     -0.008301,
+     13.289445
+    ],
+    [
+     -0.707109,
+     -0.707101,
+     -0.00245,
+     -6.192389
+    ],
+    [
+     -0.007602,
+     0.004137,
+     0.999963,
+     -1.925409
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 11950,
+   "islands": 810,
+   "area_m2": 339.7978,
+   "camera_distance_m": 8.668,
+   "density_weight": 0.288,
+   "starved_to_vertex_colour_px": 10.2,
+   "materials_x5": [
+    "MAT-STREET2-lane-ashlar",
+    "MAT-STREET2-lane-door",
+    "MAT-STREET2-lane-flag",
+    "MAT-STREET2-lane-glass",
+    "MAT-STREET2-lane-iron",
+    "MAT-STREET2-lane-mortar",
+    "MAT-STREET2-lane-oak",
+    "MAT-STREET2-lane-plaster",
+    "MAT-STREET2-lane-roof-under",
+    "MAT-STREET2-lane-soil",
+    "MAT-STREET2-lane-terracotta"
+   ],
+   "atlas": null,
+   "vertex_colour": {
+    "base": "X6base",
+    "base_mean_linear": [
+     0.33480435609817505,
+     0.22301334142684937,
+     0.1108979731798172
+    ],
+    "rough": 0.8675148487091064,
+    "metal": 0.024846412241458893
+   },
+   "tris_export": 11950,
+   "vertex_groups": 0
+  },
+  "STREET-house-lane2-S1": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    0.8,
+    0.66,
+    0.42,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    8.834672,
+    -10.081475,
+    -1.869193
+   ],
+   "matrix_world_blender": [
+    [
+     -0.707129,
+     0.70708,
+     0.002701,
+     8.834672
+    ],
+    [
+     -0.707068,
+     -0.70708,
+     -0.009637,
+     -10.081475
+    ],
+    [
+     -0.004904,
+     -0.008725,
+     0.99995,
+     -1.869193
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 6238,
+   "islands": 530,
+   "area_m2": 279.95561,
+   "camera_distance_m": 7.765,
+   "density_weight": 0.322,
+   "starved_to_vertex_colour_px": 12.8,
+   "materials_x5": [
+    "MAT-STREET2-lane-ashlar",
+    "MAT-STREET2-lane-door",
+    "MAT-STREET2-lane-flag",
+    "MAT-STREET2-lane-glass",
+    "MAT-STREET2-lane-iron",
+    "MAT-STREET2-lane-oak",
+    "MAT-STREET2-lane-plaster",
+    "MAT-STREET2-lane-roof-under",
+    "MAT-STREET2-lane-rubble",
+    "MAT-STREET2-lane-terracotta"
+   ],
+   "atlas": null,
+   "vertex_colour": {
+    "base": "X6base",
+    "base_mean_linear": [
+     0.3409750759601593,
+     0.22469371557235718,
+     0.11159329861402512
+    ],
+    "rough": 0.8500515818595886,
+    "metal": 0.0449938103556633
+   },
+   "tris_export": 6238,
+   "vertex_groups": 0
+  },
+  "STREET-house-lane2-S2": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    0.73,
+    0.55,
+    0.3,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    16.542135,
+    -1.808326,
+    -1.899269
+   ],
+   "matrix_world_blender": [
+    [
+     -0.707096,
+     0.707086,
+     0.006712,
+     16.542135
+    ],
+    [
+     -0.707115,
+     -0.707086,
+     -0.004228,
+     -1.808326
+    ],
+    [
+     0.001757,
+     -0.007736,
+     0.999969,
+     -1.899269
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 9304,
+   "islands": 719,
+   "area_m2": 312.22224,
+   "camera_distance_m": 10.553,
+   "density_weight": 0.237,
+   "starved_to_vertex_colour_px": 8.5,
+   "materials_x5": [
+    "MAT-STREET2-lane-ashlar",
+    "MAT-STREET2-lane-door",
+    "MAT-STREET2-lane-flag",
+    "MAT-STREET2-lane-glass",
+    "MAT-STREET2-lane-iron",
+    "MAT-STREET2-lane-oak",
+    "MAT-STREET2-lane-plaster",
+    "MAT-STREET2-lane-roof-under",
+    "MAT-STREET2-lane-rubble",
+    "MAT-STREET2-lane-terracotta"
+   ],
+   "atlas": null,
+   "vertex_colour": {
+    "base": "X6base",
+    "base_mean_linear": [
+     0.35035088658332825,
+     0.23655104637145996,
+     0.1166711077094078
+    ],
+    "rough": 0.8685067892074585,
+    "metal": 0.030562547966837883
+   },
+   "tris_export": 9304,
+   "vertex_groups": 0
+  },
+  "STREET-house-lane2-S3": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    0.77,
+    0.58,
+    0.31,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    18.663456,
+    1.727209,
+    -4.440975
+   ],
+   "matrix_world_blender": [
+    [
+     -6.8e-05,
+     0.999963,
+     0.008662,
+     18.663456
+    ],
+    [
+     -0.999969,
+     0.0,
+     -0.007901,
+     1.727209
+    ],
+    [
+     -0.007901,
+     -0.008662,
+     0.999931,
+     -4.440975
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 6938,
+   "islands": 355,
+   "area_m2": 231.09372,
+   "camera_distance_m": 13.983,
+   "density_weight": 0.179,
+   "starved_to_vertex_colour_px": 7.9,
+   "materials_x5": [
+    "MAT-STREET2-lane-ashlar",
+    "MAT-STREET2-lane-door",
+    "MAT-STREET2-lane-flag",
+    "MAT-STREET2-lane-glass",
+    "MAT-STREET2-lane-iron",
+    "MAT-STREET2-lane-mortar",
+    "MAT-STREET2-lane-oak",
+    "MAT-STREET2-lane-plaster",
+    "MAT-STREET2-lane-roof-under",
+    "MAT-STREET2-lane-rubble",
+    "MAT-STREET2-lane-terracotta"
+   ],
+   "atlas": null,
+   "vertex_colour": {
+    "base": "X6base",
+    "base_mean_linear": [
+     0.3035316467285156,
+     0.20650407671928406,
+     0.10599134862422943
+    ],
+    "rough": 0.8606035113334656,
+    "metal": 0.04529240354895592
+   },
+   "tris_export": 6938,
+   "vertex_groups": 0
+  },
+  "STREET-house-lane2-T1": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    0.79,
+    0.64,
+    0.38,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -27.0,
+    4.6,
+    -2.4
+   ],
+   "matrix_world_blender": [
+    [
+     0.036843,
+     -0.999298,
+     -0.006842,
+     -27.0
+    ],
+    [
+     0.999321,
+     0.036843,
+     0.000138,
+     4.6
+    ],
+    [
+     0.000115,
+     -0.006843,
+     0.999977,
+     -2.4
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 10468,
+   "islands": 699,
+   "area_m2": 276.18958,
+   "camera_distance_m": 23.486,
+   "density_weight": 0.106,
+   "starved_to_vertex_colour_px": 3.6,
+   "materials_x5": [
+    "MAT-STREET2-lane-ashlar",
+    "MAT-STREET2-lane-door",
+    "MAT-STREET2-lane-flag",
+    "MAT-STREET2-lane-glass",
+    "MAT-STREET2-lane-iron",
+    "MAT-STREET2-lane-mortar",
+    "MAT-STREET2-lane-oak",
+    "MAT-STREET2-lane-plaster",
+    "MAT-STREET2-lane-roof-under",
+    "MAT-STREET2-lane-terracotta"
+   ],
+   "atlas": null,
+   "vertex_colour": {
+    "base": "X6base",
+    "base_mean_linear": [
+     0.3306576609611511,
+     0.21963490545749664,
+     0.10909849405288696
+    ],
+    "rough": 0.8649485111236572,
+    "metal": 0.028459729626774788
+   },
+   "tris_export": 10468,
+   "vertex_groups": 0
+  },
+  "STREET-house-lane2-T3": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    0.8,
+    0.66,
+    0.42,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -34.5,
+    7.2,
+    -2.4
+   ],
+   "matrix_world_blender": [
+    [
+     0.096395,
+     -0.995328,
+     -0.005487,
+     -34.5
+    ],
+    [
+     0.995342,
+     0.096383,
+     0.002242,
+     7.2
+    ],
+    [
+     -0.001703,
+     -0.005677,
+     0.999982,
+     -2.4
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 5086,
+   "islands": 462,
+   "area_m2": 222.36711,
+   "camera_distance_m": 31.343,
+   "density_weight": 0.1,
+   "starved_to_vertex_colour_px": 3.8,
+   "materials_x5": [
+    "MAT-STREET2-lane-ashlar",
+    "MAT-STREET2-lane-door",
+    "MAT-STREET2-lane-flag",
+    "MAT-STREET2-lane-glass",
+    "MAT-STREET2-lane-iron",
+    "MAT-STREET2-lane-oak",
+    "MAT-STREET2-lane-plaster",
+    "MAT-STREET2-lane-roof-under",
+    "MAT-STREET2-lane-rubble",
+    "MAT-STREET2-lane-terracotta"
+   ],
+   "atlas": null,
+   "vertex_colour": {
+    "base": "X6base",
+    "base_mean_linear": [
+     0.3354150950908661,
+     0.2221277356147766,
+     0.11076907813549042
+    ],
+    "rough": 0.8533985614776611,
+    "metal": 0.05413980409502983
+   },
+   "tris_export": 5086,
+   "vertex_groups": 0
+  },
+  "STREET-house-lane2-Y1": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    0.74,
+    0.6,
+    0.37,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -13.929999,
+    4.06,
+    -2.4
+   ],
+   "matrix_world_blender": [
+    [
+     -0.085695,
+     -0.996321,
+     -0.000798,
+     -13.929999
+    ],
+    [
+     0.996284,
+     -0.085685,
+     -0.008708,
+     4.06
+    ],
+    [
+     0.008608,
+     -0.001541,
+     0.999962,
+     -2.4
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 6178,
+   "islands": 528,
+   "area_m2": 275.05231,
+   "camera_distance_m": 10.269,
+   "density_weight": 0.243,
+   "starved_to_vertex_colour_px": 9.6,
+   "materials_x5": [
+    "MAT-STREET2-lane-ashlar",
+    "MAT-STREET2-lane-door",
+    "MAT-STREET2-lane-flag",
+    "MAT-STREET2-lane-glass",
+    "MAT-STREET2-lane-iron",
+    "MAT-STREET2-lane-oak",
+    "MAT-STREET2-lane-plaster",
+    "MAT-STREET2-lane-roof-under",
+    "MAT-STREET2-lane-rubble",
+    "MAT-STREET2-lane-terracotta"
+   ],
+   "atlas": null,
+   "vertex_colour": {
+    "base": "X6base",
+    "base_mean_linear": [
+     0.33218103647232056,
+     0.21736419200897217,
+     0.10663578659296036
+    ],
+    "rough": 0.8503843545913696,
+    "metal": 0.04536766558885574
+   },
+   "tris_export": 6178,
+   "vertex_groups": 0
+  },
+  "STREET-house-lane2-Y2": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    0.73,
+    0.55,
+    0.3,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -12.45,
+    -0.539999,
+    -2.4
+   ],
+   "matrix_world_blender": [
+    [
+     -0.505752,
+     -0.862675,
+     0.002527,
+     -12.45
+    ],
+    [
+     0.862674,
+     -0.505737,
+     0.00473,
+     -0.539999
+    ],
+    [
+     -0.002802,
+     0.004572,
+     0.999986,
+     -2.4
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 5790,
+   "islands": 474,
+   "area_m2": 274.7663,
+   "camera_distance_m": 7.825,
+   "density_weight": 0.319,
+   "starved_to_vertex_colour_px": 13.2,
+   "materials_x5": [
+    "MAT-STREET2-lane-ashlar",
+    "MAT-STREET2-lane-door",
+    "MAT-STREET2-lane-flag",
+    "MAT-STREET2-lane-glass",
+    "MAT-STREET2-lane-iron",
+    "MAT-STREET2-lane-oak",
+    "MAT-STREET2-lane-plaster",
+    "MAT-STREET2-lane-roof-under",
+    "MAT-STREET2-lane-rubble",
+    "MAT-STREET2-lane-terracotta"
+   ],
+   "atlas": null,
+   "vertex_colour": {
+    "base": "X6base",
+    "base_mean_linear": [
+     0.3283050060272217,
+     0.2111012041568756,
+     0.09933155030012131
+    ],
+    "rough": 0.8450089693069458,
+    "metal": 0.049211349338293076
+   },
+   "tris_export": 5790,
+   "vertex_groups": 0
+  },
+  "STREET-house-lane2-Y3": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    0.72,
+    0.56,
+    0.32,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -9.27,
+    -3.98,
+    -2.4
+   ],
+   "matrix_world_blender": [
+    [
+     -0.819907,
+     -0.57248,
+     -0.004241,
+     -9.27
+    ],
+    [
+     0.572482,
+     -0.819917,
+     0.000914,
+     -3.98
+    ],
+    [
+     -0.004,
+     -0.001678,
+     0.999991,
+     -2.4
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 5382,
+   "islands": 487,
+   "area_m2": 244.4838,
+   "camera_distance_m": 4.201,
+   "density_weight": 0.595,
+   "starved_to_vertex_colour_px": 23.0,
+   "materials_x5": [
+    "MAT-STREET2-lane-ashlar",
+    "MAT-STREET2-lane-door",
+    "MAT-STREET2-lane-flag",
+    "MAT-STREET2-lane-glass",
+    "MAT-STREET2-lane-iron",
+    "MAT-STREET2-lane-oak",
+    "MAT-STREET2-lane-plaster",
+    "MAT-STREET2-lane-roof-under",
+    "MAT-STREET2-lane-rubble",
+    "MAT-STREET2-lane-terracotta"
+   ],
+   "atlas": null,
+   "vertex_colour": {
+    "base": "X6base",
+    "base_mean_linear": [
+     0.33440202474594116,
+     0.21679498255252838,
+     0.10384192317724228
+    ],
+    "rough": 0.8550527691841125,
+    "metal": 0.05124353989958763
+   },
+   "tris_export": 5382,
+   "vertex_groups": 0
+  },
+  "STREET-house-lane2-Y4": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    0.7,
+    0.57,
+    0.36,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -7.999999,
+    -10.999999,
+    -2.4
+   ],
+   "matrix_world_blender": [
+    [
+     -0.95448,
+     -0.298274,
+     -0.000158,
+     -7.999999
+    ],
+    [
+     0.298274,
+     -0.954479,
+     0.001745,
+     -10.999999
+    ],
+    [
+     -0.000672,
+     0.001618,
+     0.999998,
+     -2.4
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 5018,
+   "islands": 459,
+   "area_m2": 229.10921,
+   "camera_distance_m": 3.452,
+   "density_weight": 0.724,
+   "cls": "opaque",
+   "feature": "STREET2-lane",
+   "want_px": 1154,
+   "materials_x5": [
+    "MAT-STREET2-lane-ashlar",
+    "MAT-STREET2-lane-door",
+    "MAT-STREET2-lane-flag",
+    "MAT-STREET2-lane-glass",
+    "MAT-STREET2-lane-iron",
+    "MAT-STREET2-lane-oak",
+    "MAT-STREET2-lane-plaster",
+    "MAT-STREET2-lane-roof-under",
+    "MAT-STREET2-lane-rubble",
+    "MAT-STREET2-lane-terracotta"
+   ],
+   "atlas": "street-lane-a04",
+   "tris_export": 5018,
+   "vertex_groups": 0
+  },
+  "STREET-house-lane2-Y5": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    0.79,
+    0.64,
+    0.38,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -7.2,
+    -19.5,
+    -2.4
+   ],
+   "matrix_world_blender": [
+    [
+     -0.985609,
+     -0.168962,
+     -0.005104,
+     -7.2
+    ],
+    [
+     0.168981,
+     -0.985613,
+     -0.003517,
+     -19.5
+    ],
+    [
+     -0.004436,
+     -0.004328,
+     0.999981,
+     -2.4
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 6522,
+   "islands": 387,
+   "area_m2": 219.66698,
+   "camera_distance_m": 10.035,
+   "density_weight": 0.249,
+   "starved_to_vertex_colour_px": 10.2,
+   "materials_x5": [
+    "MAT-STREET2-lane-ashlar",
+    "MAT-STREET2-lane-door",
+    "MAT-STREET2-lane-flag",
+    "MAT-STREET2-lane-glass",
+    "MAT-STREET2-lane-iron",
+    "MAT-STREET2-lane-mortar",
+    "MAT-STREET2-lane-oak",
+    "MAT-STREET2-lane-plaster",
+    "MAT-STREET2-lane-roof-under",
+    "MAT-STREET2-lane-rubble",
+    "MAT-STREET2-lane-terracotta"
+   ],
+   "atlas": null,
+   "vertex_colour": {
+    "base": "X6base",
+    "base_mean_linear": [
+     0.3044159412384033,
+     0.20189134776592255,
+     0.10200966894626617
+    ],
+    "rough": 0.8572109937667847,
+    "metal": 0.04710957035422325
+   },
+   "tris_export": 6522,
+   "vertex_groups": 0
+  },
+  "STREET-lane2-claytree-wedge": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 13196,
+   "islands": 1172,
+   "area_m2": 16.10912,
+   "camera_distance_m": 2.417,
+   "density_weight": 1.0,
+   "starved_to_vertex_colour_px": 6.4,
+   "materials_x5": [
+    "MAT-STREET2-lane-bark",
+    "MAT-STREET2-lane-leaf-a",
+    "MAT-STREET2-lane-leaf-b"
+   ],
+   "atlas": null,
+   "vertex_colour": {
+    "base": "X6base",
+    "base_mean_linear": [
+     0.16472534835338593,
+     0.2717530131340027,
+     0.0649113729596138
+    ],
+    "rough": 0.9855545163154602,
+    "metal": 0.0
+   },
+   "tris_export": 13196,
+   "vertex_groups": 0
+  },
+  "STREET-lane2-far-land": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 11346,
+   "islands": 1,
+   "area_m2": 126585.16744,
+   "camera_distance_m": 0.0,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "STREET2-lane",
+   "want_px": 37457,
+   "materials_x5": [
+    "MAT-STREET2-lane-far",
+    "MAT-STREET2-lane-grass"
+   ],
+   "atlas": "street-lane-a01",
+   "tris_export": 11346,
+   "vertex_groups": 0
+  },
+  "STREET-lane2-kerb": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 440,
+   "islands": 10,
+   "area_m2": 2.51031,
+   "camera_distance_m": 0.952,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "STREET2-lane",
+   "want_px": 167,
+   "materials_x5": [
+    "MAT-STREET2-lane-flag"
+   ],
+   "atlas": "street-lane-a04",
+   "tris_export": 440,
+   "vertex_groups": 0
+  },
+  "STREET-lane2-kerb-bed": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 80,
+   "islands": 1,
+   "area_m2": 1.07273,
+   "camera_distance_m": 0.909,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "STREET2-lane",
+   "want_px": 109,
+   "materials_x5": [
+    "MAT-STREET2-lane-joint"
+   ],
+   "atlas": "street-lane-a04",
+   "tris_export": 80,
+   "vertex_groups": 0
+  },
+  "STREET-lane2-parapet": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 3696,
+   "islands": 84,
+   "area_m2": 38.259,
+   "camera_distance_m": 1.459,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "STREET2-lane",
+   "want_px": 651,
+   "materials_x5": [
+    "MAT-STREET2-lane-ashlar",
+    "MAT-STREET2-lane-flag"
+   ],
+   "atlas": "street-lane-a04",
+   "tris_export": 3696,
+   "vertex_groups": 0
+  },
+  "STREET-lane2-sky": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 56,
+   "islands": 1,
+   "area_m2": 64868.74192,
+   "camera_distance_m": 237.247,
+   "density_weight": 0.1,
+   "cls": "opaque+emit",
+   "feature": "STREET2-lane",
+   "want_px": 2681,
+   "materials_x5": [
+    "MAT-STREET2-lane-sky"
+   ],
+   "atlas": "street-lane-a02",
+   "tris_export": 56,
+   "vertex_groups": 0
+  },
+  "STREET-lane2-trees": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 168333,
+   "islands": 14151,
+   "area_m2": 367.28361,
+   "camera_distance_m": 0.0,
+   "density_weight": 1.0,
+   "starved_to_vertex_colour_px": 8.8,
+   "materials_x5": [
+    "MAT-STREET2-lane-bark",
+    "MAT-STREET2-lane-leaf-a",
+    "MAT-STREET2-lane-leaf-b"
+   ],
+   "atlas": null,
+   "vertex_colour": {
+    "base": "X6base",
+    "base_mean_linear": [
+     0.16163355112075806,
+     0.26265159249305725,
+     0.0640093982219696
+    ],
+    "rough": 0.9825648665428162,
+    "metal": 0.0
+   },
+   "tris_export": 168333,
+   "vertex_groups": 0
+  },
+  "STREET-lane2-wall": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 354,
+   "islands": 177,
+   "area_m2": 222.79516,
+   "camera_distance_m": 1.4,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "STREET2-lane",
+   "want_px": 1571,
+   "materials_x5": [
+    "MAT-STREET2-lane-flag",
+    "MAT-STREET2-lane-rubble"
+   ],
+   "atlas": "street-lane-a03",
+   "tris_export": 354,
+   "vertex_groups": 0
+  },
+  "STREET-lane2-yard-bed": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 3300,
+   "islands": 1,
+   "area_m2": 16.66182,
+   "camera_distance_m": 0.668,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "STREET2-lane",
+   "want_px": 430,
+   "materials_x5": [
+    "MAT-STREET2-lane-joint"
+   ],
+   "atlas": "street-lane-a04",
+   "tris_export": 3300,
+   "vertex_groups": 0
+  },
+  "STREET-lane2-yard-beds": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 42,
+   "islands": 1,
+   "area_m2": 0.82827,
+   "camera_distance_m": 1.698,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "STREET2-lane",
+   "want_px": 96,
+   "materials_x5": [
+    "MAT-STREET2-lane-soil"
+   ],
+   "atlas": "street-lane-a04",
+   "tris_export": 42,
+   "vertex_groups": 0
+  },
+  "STREET-spring-garden-ground": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 576,
+   "islands": 1,
+   "area_m2": 10.04318,
+   "camera_distance_m": 0.84,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "STREET2-spring",
+   "want_px": 334,
+   "materials_x5": [
+    "MAT-STREET2-earth"
+   ],
+   "atlas": "street-lane-a05",
+   "tris_export": 576,
+   "vertex_groups": 0
+  },
+  "STREET-spring-tree-court": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    4.733453,
+    6.747666,
+    0.052798
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     4.733453
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     6.747666
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.052798
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 35664,
+   "islands": 3452,
+   "area_m2": 6.48898,
+   "materials_x5": [
+    "MAT-STREET2-bark",
+    "MAT-STREET2-blossom",
+    "MAT-STREET2-leaf"
+   ],
+   "atlas": null,
+   "vertex_colour": {
+    "base": "X6base",
+    "base_mean_linear": [
+     0.8253695368766785,
+     0.6086055040359497,
+     0.5519036650657654
+    ],
+    "rough": 0.9904261231422424,
+    "metal": 0.0,
+    "emit_mean_linear": [
+     0.06451328098773956,
+     0.04685410484671593,
+     0.04350650683045387
+    ]
+   },
+   "tris_export": 35664,
+   "vertex_groups": 0
+  },
+  "STREET-spring-tree-garden": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -1.85,
+    4.75,
+    0.480994
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -1.85
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     4.75
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.480994
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 29469,
+   "islands": 2839,
+   "area_m2": 5.8897,
+   "materials_x5": [
+    "MAT-STREET2-bark",
+    "MAT-STREET2-blossom",
+    "MAT-STREET2-leaf"
+   ],
+   "atlas": null,
+   "vertex_colour": {
+    "base": "X6base",
+    "base_mean_linear": [
+     0.8227353096008301,
+     0.608801543712616,
+     0.5520156621932983
+    ],
+    "rough": 0.9901551008224487,
+    "metal": 0.0,
+    "emit_mean_linear": [
+     0.06427813321352005,
+     0.046849701553583145,
+     0.04350724071264267
+    ]
+   },
+   "tris_export": 29469,
+   "vertex_groups": 0
+  },
+  "STREET-spring-tree-lane": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    5.17893,
+    3.26163,
+    -0.200006
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     5.17893
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     3.26163
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     -0.200006
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 22478,
+   "islands": 2151,
+   "area_m2": 3.8444,
+   "materials_x5": [
+    "MAT-STREET2-bark",
+    "MAT-STREET2-blossom",
+    "MAT-STREET2-leaf"
+   ],
+   "atlas": null,
+   "vertex_colour": {
+    "base": "X6base",
+    "base_mean_linear": [
+     0.8219955563545227,
+     0.6066227555274963,
+     0.5502147078514099
+    ],
+    "rough": 0.990043580532074,
+    "metal": 0.0,
+    "emit_mean_linear": [
+     0.06422528624534607,
+     0.04670046642422676,
+     0.043366044759750366
+    ]
+   },
+   "tris_export": 22478,
+   "vertex_groups": 0
+  },
+  "STREET-spring-tree-wedge": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -2.691169,
+    5.828427,
+    0.671758
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -2.691169
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     5.828427
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.671758
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 16593,
+   "islands": 1537,
+   "area_m2": 5.94806,
+   "materials_x5": [
+    "MAT-STREET2-bark",
+    "MAT-STREET2-blossom",
+    "MAT-STREET2-leaf"
+   ],
+   "atlas": null,
+   "vertex_colour": {
+    "base": "X6base",
+    "base_mean_linear": [
+     0.8120306134223938,
+     0.6001677513122559,
+     0.5445983409881592
+    ],
+    "rough": 0.9889810085296631,
+    "metal": 0.0,
+    "emit_mean_linear": [
+     0.06337127089500427,
+     0.046172209084033966,
+     0.04287952929735184
+    ]
+   },
+   "tris_export": 16593,
+   "vertex_groups": 0
+  },
+  "X6I|STREET-lane2-clump|STREET-lane2-proto-clump": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris_export": 20,
+   "vertex_groups": 0
+  },
+  "X6I|STREET-lane2-flower|STREET-lane2-proto-flower": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris_export": 6,
+   "vertex_groups": 0
+  },
+  "X6I|STREET-lane2-ivy|STREET-lane2-proto-ivy": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris_export": 6,
+   "vertex_groups": 0
+  },
+  "X6I|STREET-lane2-leaf|STREET-lane2-proto-leaf": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris_export": 6,
+   "vertex_groups": 0
+  },
+  "X6I|STREET-lane2-leaf1|STREET-lane2-proto-leaf1": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris_export": 4,
+   "vertex_groups": 0
+  },
+  "X6I|STREET-lane2-ridge|STREET-lane2-proto-ridge": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris_export": 24,
+   "vertex_groups": 0
+  },
+  "X6I|STREET-lane2-ridge1|STREET-lane2-proto-ridge1": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris_export": 24,
+   "vertex_groups": 0
+  },
+  "X6I|STREET-lane2-ridgef|STREET-lane2-proto-ridgef": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris_export": 12,
+   "vertex_groups": 0
+  },
+  "X6I|STREET-lane2-sett0|STREET-lane2-proto-sett0": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris_export": 64,
+   "vertex_groups": 0
+  },
+  "X6I|STREET-lane2-sett1|STREET-lane2-proto-sett1": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris_export": 64,
+   "vertex_groups": 0
+  },
+  "X6I|STREET-lane2-sett2|STREET-lane2-proto-sett2": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris_export": 64,
+   "vertex_groups": 0
+  },
+  "X6I|STREET-lane2-sett3|STREET-lane2-proto-sett3": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris_export": 64,
+   "vertex_groups": 0
+  },
+  "X6I|STREET-lane2-shingle0|STREET-lane2-proto-shingle0": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris_export": 24,
+   "vertex_groups": 0
+  },
+  "X6I|STREET-lane2-shingle1|STREET-lane2-proto-shingle1": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris_export": 29,
+   "vertex_groups": 0
+  },
+  "X6I|STREET-lane2-shingle2|STREET-lane2-proto-shingle2": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris_export": 24,
+   "vertex_groups": 0
+  },
+  "X6I|STREET-lane2-shingle3|STREET-lane2-proto-shingle3": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris_export": 29,
+   "vertex_groups": 0
+  },
+  "X6I|STREET-lane2-shinglef0|STREET-lane2-proto-shinglef0": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris_export": 8,
+   "vertex_groups": 0
+  },
+  "X6I|STREET-lane2-shinglef1|STREET-lane2-proto-shinglef1": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris_export": 8,
+   "vertex_groups": 0
+  }
+ },
+ "atlases": [
+  {
+   "id": "street-lane-a00",
+   "size": 2048,
+   "class": "opaque",
+   "feature": "STREET2-lane",
+   "objects": [
+    "STREET-ground-lane2"
+   ],
+   "plan": {
+    "rough": [
+     "const",
+     1.0
+    ],
+    "metal": [
+     "const",
+     0.0
+    ],
+    "alpha": [
+     "none",
+     1.0
+    ],
+    "emit": [
+     "none",
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "normal": [
+     "bake",
+     null
+    ]
+   },
+   "emit_strength": 0.0
+  },
+  {
+   "id": "street-lane-a01",
+   "size": 2048,
+   "class": "opaque",
+   "feature": "STREET2-lane",
+   "objects": [
+    "STREET-lane2-far-land"
+   ],
+   "plan": {
+    "rough": [
+     "const",
+     1.0
+    ],
+    "metal": [
+     "const",
+     0.0
+    ],
+    "alpha": [
+     "none",
+     1.0
+    ],
+    "emit": [
+     "none",
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "normal": [
+     "bake",
+     null
+    ]
+   },
+   "emit_strength": 0.0
+  },
+  {
+   "id": "street-lane-a02",
+   "size": 2048,
+   "class": "opaque+emit",
+   "feature": "STREET2-lane",
+   "objects": [
+    "STREET-lane2-sky"
+   ],
+   "plan": {
+    "rough": [
+     "const",
+     1.0
+    ],
+    "metal": [
+     "const",
+     0.0
+    ],
+    "alpha": [
+     "none",
+     1.0
+    ],
+    "emit": [
+     "bake",
+     null
+    ],
+    "normal": [
+     "none",
+     null
+    ]
+   },
+   "emit_strength": 1.0
+  },
+  {
+   "id": "street-lane-a03",
+   "size": 2048,
+   "class": "opaque",
+   "feature": "STREET2-lane",
+   "objects": [
+    "STREET-lane2-wall"
+   ],
+   "plan": {
+    "rough": [
+     "bake",
+     null
+    ],
+    "metal": [
+     "const",
+     0.0
+    ],
+    "alpha": [
+     "none",
+     1.0
+    ],
+    "emit": [
+     "none",
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "normal": [
+     "bake",
+     null
+    ]
+   },
+   "emit_strength": 0.0
+  },
+  {
+   "id": "street-lane-a04",
+   "size": 2048,
+   "class": "opaque",
+   "feature": "STREET2-lane",
+   "objects": [
+    "STREET-house-lane2-Y4",
+    "STREET-lane2-kerb",
+    "STREET-lane2-kerb-bed",
+    "STREET-lane2-parapet",
+    "STREET-lane2-yard-bed",
+    "STREET-lane2-yard-beds"
+   ],
+   "plan": {
+    "rough": [
+     "bake",
+     null
+    ],
+    "metal": [
+     "bake",
+     null
+    ],
+    "alpha": [
+     "none",
+     1.0
+    ],
+    "emit": [
+     "none",
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "normal": [
+     "bake",
+     null
+    ]
+   },
+   "emit_strength": 0.0
+  },
+  {
+   "id": "street-lane-a05",
+   "size": 512,
+   "class": "opaque",
+   "feature": "STREET2-spring",
+   "objects": [
+    "STREET-spring-garden-ground"
+   ],
+   "plan": {
+    "rough": [
+     "const",
+     0.949999988079071
+    ],
+    "metal": [
+     "const",
+     0.0
+    ],
+    "alpha": [
+     "none",
+     1.0
+    ],
+    "emit": [
+     "none",
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "normal": [
+     "bake",
+     null
+    ]
+   },
+   "emit_strength": 0.0
+  },
+  {
+   "id": "street-lane-a06",
+   "size": 2048,
+   "class": "opaque",
+   "feature": "proto",
+   "objects": [
+    "STREET-lane2-proto-clump",
+    "STREET-lane2-proto-ridge",
+    "STREET-lane2-proto-ridge1",
+    "STREET-lane2-proto-sett0",
+    "STREET-lane2-proto-sett1",
+    "STREET-lane2-proto-sett2",
+    "STREET-lane2-proto-sett3",
+    "STREET-lane2-proto-shingle0",
+    "STREET-lane2-proto-shingle1",
+    "STREET-lane2-proto-shingle2",
+    "STREET-lane2-proto-shingle3"
+   ],
+   "plan": {
+    "rough": [
+     "bake",
+     null
+    ],
+    "metal": [
+     "const",
+     0.0
+    ],
+    "alpha": [
+     "none",
+     1.0
+    ],
+    "emit": [
+     "none",
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "normal": [
+     "bake",
+     null
+    ]
+   },
+   "emit_strength": 0.0
+  }
+ ],
+ "textures": [
+  {
+   "atlas": "street-lane-a00",
+   "channel": "base",
+   "file": "textures/street-lane/street-lane-a00-base.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "gpu_bytes_rgba8_mips": 22369621
+  },
+  {
+   "atlas": "street-lane-a00",
+   "channel": "normal",
+   "file": "textures/street-lane/street-lane-a00-normal.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "gpu_bytes_rgba8_mips": 5592405
+  },
+  {
+   "atlas": "street-lane-a01",
+   "channel": "base",
+   "file": "textures/street-lane/street-lane-a01-base.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "gpu_bytes_rgba8_mips": 22369621
+  },
+  {
+   "atlas": "street-lane-a01",
+   "channel": "normal",
+   "file": "textures/street-lane/street-lane-a01-normal.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "gpu_bytes_rgba8_mips": 5592405
+  },
+  {
+   "atlas": "street-lane-a02",
+   "channel": "base",
+   "file": "textures/street-lane/street-lane-a02-base.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "gpu_bytes_rgba8_mips": 22369621
+  },
+  {
+   "atlas": "street-lane-a02",
+   "channel": "emit",
+   "file": "textures/street-lane/street-lane-a02-emit.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "gpu_bytes_rgba8_mips": 5592405
+  },
+  {
+   "atlas": "street-lane-a03",
+   "channel": "base",
+   "file": "textures/street-lane/street-lane-a03-base.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "gpu_bytes_rgba8_mips": 22369621
+  },
+  {
+   "atlas": "street-lane-a03",
+   "channel": "orm",
+   "file": "textures/street-lane/street-lane-a03-orm.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "gpu_bytes_rgba8_mips": 5592405
+  },
+  {
+   "atlas": "street-lane-a03",
+   "channel": "normal",
+   "file": "textures/street-lane/street-lane-a03-normal.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "gpu_bytes_rgba8_mips": 5592405
+  },
+  {
+   "atlas": "street-lane-a04",
+   "channel": "base",
+   "file": "textures/street-lane/street-lane-a04-base.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "gpu_bytes_rgba8_mips": 22369621
+  },
+  {
+   "atlas": "street-lane-a04",
+   "channel": "orm",
+   "file": "textures/street-lane/street-lane-a04-orm.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "gpu_bytes_rgba8_mips": 5592405
+  },
+  {
+   "atlas": "street-lane-a04",
+   "channel": "normal",
+   "file": "textures/street-lane/street-lane-a04-normal.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "gpu_bytes_rgba8_mips": 5592405
+  },
+  {
+   "atlas": "street-lane-a05",
+   "channel": "base",
+   "file": "textures/street-lane/street-lane-a05-base.png",
+   "size": [
+    512,
+    512
+   ],
+   "gpu_bytes_rgba8_mips": 1398101
+  },
+  {
+   "atlas": "street-lane-a05",
+   "channel": "normal",
+   "file": "textures/street-lane/street-lane-a05-normal.png",
+   "size": [
+    256,
+    256
+   ],
+   "gpu_bytes_rgba8_mips": 349525
+  },
+  {
+   "atlas": "street-lane-a06",
+   "channel": "base",
+   "file": "textures/street-lane/street-lane-a06-base.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "gpu_bytes_rgba8_mips": 22369621
+  },
+  {
+   "atlas": "street-lane-a06",
+   "channel": "orm",
+   "file": "textures/street-lane/street-lane-a06-orm.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "gpu_bytes_rgba8_mips": 5592405
+  },
+  {
+   "atlas": "street-lane-a06",
+   "channel": "normal",
+   "file": "textures/street-lane/street-lane-a06-normal.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "gpu_bytes_rgba8_mips": 5592405
+  }
+ ],
+ "instances": [
+  {
+   "node": "X6I|STREET-lane2-clump|STREET-lane2-proto-clump",
+   "instancer": "STREET-lane2-clump",
+   "prototype": "STREET-lane2-proto-clump",
+   "count": 113,
+   "proto_tris": 20,
+   "tiny_prototype": false,
+   "colour": "linear RGB; for a tiny prototype it is the colour itself (its material is white), otherwise a multiplier over the prototype's texture",
+   "proto_texture_mean_linear": [
+    0.10703276097774506,
+    0.19381114840507507,
+    0.021069349721074104
+   ],
+   "trs_offset": 0,
+   "trs_layout": "per instance 10 float32: tx ty tz qx qy qz qw sx sy sz (glTF space)",
+   "colour_offset": 4520,
+   "colour_layout": "per instance 3 float32 linear RGB"
+  },
+  {
+   "node": "X6I|STREET-lane2-flower|STREET-lane2-proto-flower",
+   "instancer": "STREET-lane2-flower",
+   "prototype": "STREET-lane2-proto-flower",
+   "count": 336,
+   "proto_tris": 6,
+   "tiny_prototype": true,
+   "colour": "linear RGB; for a tiny prototype it is the colour itself (its material is white), otherwise a multiplier over the prototype's texture",
+   "trs_offset": 5876,
+   "trs_layout": "per instance 10 float32: tx ty tz qx qy qz qw sx sy sz (glTF space)",
+   "colour_offset": 19316,
+   "colour_layout": "per instance 3 float32 linear RGB"
+  },
+  {
+   "node": "X6I|STREET-lane2-ivy|STREET-lane2-proto-ivy",
+   "instancer": "STREET-lane2-ivy",
+   "prototype": "STREET-lane2-proto-ivy",
+   "count": 285,
+   "proto_tris": 6,
+   "tiny_prototype": true,
+   "colour": "linear RGB; for a tiny prototype it is the colour itself (its material is white), otherwise a multiplier over the prototype's texture",
+   "trs_offset": 23348,
+   "trs_layout": "per instance 10 float32: tx ty tz qx qy qz qw sx sy sz (glTF space)",
+   "colour_offset": 34748,
+   "colour_layout": "per instance 3 float32 linear RGB"
+  },
+  {
+   "node": "X6I|STREET-lane2-leaf|STREET-lane2-proto-leaf",
+   "instancer": "STREET-lane2-leaf",
+   "prototype": "STREET-lane2-proto-leaf",
+   "count": 1458,
+   "proto_tris": 6,
+   "tiny_prototype": true,
+   "colour": "linear RGB; for a tiny prototype it is the colour itself (its material is white), otherwise a multiplier over the prototype's texture",
+   "trs_offset": 38168,
+   "trs_layout": "per instance 10 float32: tx ty tz qx qy qz qw sx sy sz (glTF space)",
+   "colour_offset": 96488,
+   "colour_layout": "per instance 3 float32 linear RGB"
+  },
+  {
+   "node": "X6I|STREET-lane2-leaf1|STREET-lane2-proto-leaf1",
+   "instancer": "STREET-lane2-leaf1",
+   "prototype": "STREET-lane2-proto-leaf1",
+   "count": 1412,
+   "proto_tris": 4,
+   "tiny_prototype": true,
+   "colour": "linear RGB; for a tiny prototype it is the colour itself (its material is white), otherwise a multiplier over the prototype's texture",
+   "trs_offset": 113984,
+   "trs_layout": "per instance 10 float32: tx ty tz qx qy qz qw sx sy sz (glTF space)",
+   "colour_offset": 170464,
+   "colour_layout": "per instance 3 float32 linear RGB"
+  },
+  {
+   "node": "X6I|STREET-lane2-ridge|STREET-lane2-proto-ridge",
+   "instancer": "STREET-lane2-ridge",
+   "prototype": "STREET-lane2-proto-ridge",
+   "count": 34,
+   "proto_tris": 24,
+   "tiny_prototype": false,
+   "colour": "linear RGB; for a tiny prototype it is the colour itself (its material is white), otherwise a multiplier over the prototype's texture",
+   "proto_texture_mean_linear": [
+    0.1541225165128708,
+    0.057844411581754684,
+    0.016762739047408104
+   ],
+   "trs_offset": 187408,
+   "trs_layout": "per instance 10 float32: tx ty tz qx qy qz qw sx sy sz (glTF space)",
+   "colour_offset": 188768,
+   "colour_layout": "per instance 3 float32 linear RGB"
+  },
+  {
+   "node": "X6I|STREET-lane2-ridge1|STREET-lane2-proto-ridge1",
+   "instancer": "STREET-lane2-ridge1",
+   "prototype": "STREET-lane2-proto-ridge1",
+   "count": 25,
+   "proto_tris": 24,
+   "tiny_prototype": false,
+   "colour": "linear RGB; for a tiny prototype it is the colour itself (its material is white), otherwise a multiplier over the prototype's texture",
+   "proto_texture_mean_linear": [
+    0.14245456457138062,
+    0.04936198890209198,
+    0.014684876427054405
+   ],
+   "trs_offset": 189176,
+   "trs_layout": "per instance 10 float32: tx ty tz qx qy qz qw sx sy sz (glTF space)",
+   "colour_offset": 190176,
+   "colour_layout": "per instance 3 float32 linear RGB"
+  },
+  {
+   "node": "X6I|STREET-lane2-ridgef|STREET-lane2-proto-ridgef",
+   "instancer": "STREET-lane2-ridgef",
+   "prototype": "STREET-lane2-proto-ridgef",
+   "count": 248,
+   "proto_tris": 12,
+   "tiny_prototype": true,
+   "colour": "linear RGB; for a tiny prototype it is the colour itself (its material is white), otherwise a multiplier over the prototype's texture",
+   "trs_offset": 190476,
+   "trs_layout": "per instance 10 float32: tx ty tz qx qy qz qw sx sy sz (glTF space)",
+   "colour_offset": 200396,
+   "colour_layout": "per instance 3 float32 linear RGB"
+  },
+  {
+   "node": "X6I|STREET-lane2-sett0|STREET-lane2-proto-sett0",
+   "instancer": "STREET-lane2-sett0",
+   "prototype": "STREET-lane2-proto-sett0",
+   "count": 64,
+   "proto_tris": 64,
+   "tiny_prototype": false,
+   "colour": "linear RGB; for a tiny prototype it is the colour itself (its material is white), otherwise a multiplier over the prototype's texture",
+   "proto_texture_mean_linear": [
+    0.16600818932056427,
+    0.13106195628643036,
+    0.09095016866922379
+   ],
+   "trs_offset": 203372,
+   "trs_layout": "per instance 10 float32: tx ty tz qx qy qz qw sx sy sz (glTF space)",
+   "colour_offset": 205932,
+   "colour_layout": "per instance 3 float32 linear RGB"
+  },
+  {
+   "node": "X6I|STREET-lane2-sett1|STREET-lane2-proto-sett1",
+   "instancer": "STREET-lane2-sett1",
+   "prototype": "STREET-lane2-proto-sett1",
+   "count": 67,
+   "proto_tris": 64,
+   "tiny_prototype": false,
+   "colour": "linear RGB; for a tiny prototype it is the colour itself (its material is white), otherwise a multiplier over the prototype's texture",
+   "proto_texture_mean_linear": [
+    0.20893321931362152,
+    0.1523413211107254,
+    0.08862854540348053
+   ],
+   "trs_offset": 206700,
+   "trs_layout": "per instance 10 float32: tx ty tz qx qy qz qw sx sy sz (glTF space)",
+   "colour_offset": 209380,
+   "colour_layout": "per instance 3 float32 linear RGB"
+  },
+  {
+   "node": "X6I|STREET-lane2-sett2|STREET-lane2-proto-sett2",
+   "instancer": "STREET-lane2-sett2",
+   "prototype": "STREET-lane2-proto-sett2",
+   "count": 54,
+   "proto_tris": 64,
+   "tiny_prototype": false,
+   "colour": "linear RGB; for a tiny prototype it is the colour itself (its material is white), otherwise a multiplier over the prototype's texture",
+   "proto_texture_mean_linear": [
+    0.3409601151943207,
+    0.2346375733613968,
+    0.11563337594270706
+   ],
+   "trs_offset": 210184,
+   "trs_layout": "per instance 10 float32: tx ty tz qx qy qz qw sx sy sz (glTF space)",
+   "colour_offset": 212344,
+   "colour_layout": "per instance 3 float32 linear RGB"
+  },
+  {
+   "node": "X6I|STREET-lane2-sett3|STREET-lane2-proto-sett3",
+   "instancer": "STREET-lane2-sett3",
+   "prototype": "STREET-lane2-proto-sett3",
+   "count": 63,
+   "proto_tris": 64,
+   "tiny_prototype": false,
+   "colour": "linear RGB; for a tiny prototype it is the colour itself (its material is white), otherwise a multiplier over the prototype's texture",
+   "proto_texture_mean_linear": [
+    0.31255680322647095,
+    0.2195461541414261,
+    0.11167965084314346
+   ],
+   "trs_offset": 212992,
+   "trs_layout": "per instance 10 float32: tx ty tz qx qy qz qw sx sy sz (glTF space)",
+   "colour_offset": 215512,
+   "colour_layout": "per instance 3 float32 linear RGB"
+  },
+  {
+   "node": "X6I|STREET-lane2-shingle0|STREET-lane2-proto-shingle0",
+   "instancer": "STREET-lane2-shingle0",
+   "prototype": "STREET-lane2-proto-shingle0",
+   "count": 447,
+   "proto_tris": 24,
+   "tiny_prototype": false,
+   "colour": "linear RGB; for a tiny prototype it is the colour itself (its material is white), otherwise a multiplier over the prototype's texture",
+   "proto_texture_mean_linear": [
+    0.13544650375843048,
+    0.070805624127388,
+    0.027762973681092262
+   ],
+   "trs_offset": 216268,
+   "trs_layout": "per instance 10 float32: tx ty tz qx qy qz qw sx sy sz (glTF space)",
+   "colour_offset": 234148,
+   "colour_layout": "per instance 3 float32 linear RGB"
+  },
+  {
+   "node": "X6I|STREET-lane2-shingle1|STREET-lane2-proto-shingle1",
+   "instancer": "STREET-lane2-shingle1",
+   "prototype": "STREET-lane2-proto-shingle1",
+   "count": 486,
+   "proto_tris": 29,
+   "tiny_prototype": false,
+   "colour": "linear RGB; for a tiny prototype it is the colour itself (its material is white), otherwise a multiplier over the prototype's texture",
+   "proto_texture_mean_linear": [
+    0.2465623915195465,
+    0.11016913503408432,
+    0.03648277744650841
+   ],
+   "trs_offset": 239512,
+   "trs_layout": "per instance 10 float32: tx ty tz qx qy qz qw sx sy sz (glTF space)",
+   "colour_offset": 258952,
+   "colour_layout": "per instance 3 float32 linear RGB"
+  },
+  {
+   "node": "X6I|STREET-lane2-shingle2|STREET-lane2-proto-shingle2",
+   "instancer": "STREET-lane2-shingle2",
+   "prototype": "STREET-lane2-proto-shingle2",
+   "count": 484,
+   "proto_tris": 24,
+   "tiny_prototype": false,
+   "colour": "linear RGB; for a tiny prototype it is the colour itself (its material is white), otherwise a multiplier over the prototype's texture",
+   "proto_texture_mean_linear": [
+    0.17490437626838684,
+    0.08276888728141785,
+    0.03088691644370556
+   ],
+   "trs_offset": 264784,
+   "trs_layout": "per instance 10 float32: tx ty tz qx qy qz qw sx sy sz (glTF space)",
+   "colour_offset": 284144,
+   "colour_layout": "per instance 3 float32 linear RGB"
+  },
+  {
+   "node": "X6I|STREET-lane2-shingle3|STREET-lane2-proto-shingle3",
+   "instancer": "STREET-lane2-shingle3",
+   "prototype": "STREET-lane2-proto-shingle3",
+   "count": 432,
+   "proto_tris": 29,
+   "tiny_prototype": false,
+   "colour": "linear RGB; for a tiny prototype it is the colour itself (its material is white), otherwise a multiplier over the prototype's texture",
+   "proto_texture_mean_linear": [
+    0.1792549341917038,
+    0.0846301019191742,
+    0.031539447605609894
+   ],
+   "trs_offset": 289952,
+   "trs_layout": "per instance 10 float32: tx ty tz qx qy qz qw sx sy sz (glTF space)",
+   "colour_offset": 307232,
+   "colour_layout": "per instance 3 float32 linear RGB"
+  },
+  {
+   "node": "X6I|STREET-lane2-shinglef0|STREET-lane2-proto-shinglef0",
+   "instancer": "STREET-lane2-shinglef0",
+   "prototype": "STREET-lane2-proto-shinglef0",
+   "count": 3580,
+   "proto_tris": 8,
+   "tiny_prototype": true,
+   "colour": "linear RGB; for a tiny prototype it is the colour itself (its material is white), otherwise a multiplier over the prototype's texture",
+   "trs_offset": 312416,
+   "trs_layout": "per instance 10 float32: tx ty tz qx qy qz qw sx sy sz (glTF space)",
+   "colour_offset": 455616,
+   "colour_layout": "per instance 3 float32 linear RGB"
+  },
+  {
+   "node": "X6I|STREET-lane2-shinglef1|STREET-lane2-proto-shinglef1",
+   "instancer": "STREET-lane2-shinglef1",
+   "prototype": "STREET-lane2-proto-shinglef1",
+   "count": 3655,
+   "proto_tris": 8,
+   "tiny_prototype": true,
+   "colour": "linear RGB; for a tiny prototype it is the colour itself (its material is white), otherwise a multiplier over the prototype's texture",
+   "trs_offset": 498576,
+   "trs_layout": "per instance 10 float32: tx ty tz qx qy qz qw sx sy sz (glTF space)",
+   "colour_offset": 644776,
+   "colour_layout": "per instance 3 float32 linear RGB"
+  }
+ ],
+ "warnings": [
+  "23 many-piece meshes baked to vertex colours (texture would starve them): ['STREET-house-lane2-B1', 'STREET-house-lane2-E1', 'STREET-house-lane2-E2', 'STREET-house-lane2-E3', 'STREET-house-lane2-E4', 'STREET-house-lane2-G1', 'STREET-house-lane2-G2', 'STREET-house-lane2-N0', 'STREET-house-lane2-N1', 'STREET-house-lane2-N2', 'STREET-house-lane2-N3', 'STREET-house-lane2-S0', 'STREET-house-lane2-S1', 'STREET-house-lane2-S2', 'STREET-house-lane2-S3', 'STREET-house-lane2-T1', 'STREET-house-lane2-T3', 'STREET-house-lane2-Y1', 'STREET-house-lane2-Y2', 'STREET-house-lane2-Y3', 'STREET-house-lane2-Y5', 'STREET-lane2-claytree-wedge', 'STREET-lane2-trees']",
+  "density lowered from 160 to 78 px/m to keep the textures near 256 MB"
+ ],
+ "vertex_colour_objects": {
+  "STREET-spring-tree-court": {
+   "base": "X6base",
+   "base_mean_linear": [
+    0.8253695368766785,
+    0.6086055040359497,
+    0.5519036650657654
+   ],
+   "rough": 0.9904261231422424,
+   "metal": 0.0,
+   "emit_mean_linear": [
+    0.06451328098773956,
+    0.04685410484671593,
+    0.04350650683045387
+   ]
+  },
+  "STREET-spring-tree-garden": {
+   "base": "X6base",
+   "base_mean_linear": [
+    0.8227353096008301,
+    0.608801543712616,
+    0.5520156621932983
+   ],
+   "rough": 0.9901551008224487,
+   "metal": 0.0,
+   "emit_mean_linear": [
+    0.06427813321352005,
+    0.046849701553583145,
+    0.04350724071264267
+   ]
+  },
+  "STREET-spring-tree-lane": {
+   "base": "X6base",
+   "base_mean_linear": [
+    0.8219955563545227,
+    0.6066227555274963,
+    0.5502147078514099
+   ],
+   "rough": 0.990043580532074,
+   "metal": 0.0,
+   "emit_mean_linear": [
+    0.06422528624534607,
+    0.04670046642422676,
+    0.043366044759750366
+   ]
+  },
+  "STREET-spring-tree-wedge": {
+   "base": "X6base",
+   "base_mean_linear": [
+    0.8120306134223938,
+    0.6001677513122559,
+    0.5445983409881592
+   ],
+   "rough": 0.9889810085296631,
+   "metal": 0.0,
+   "emit_mean_linear": [
+    0.06337127089500427,
+    0.046172209084033966,
+    0.04287952929735184
+   ]
+  },
+  "STREET-house-lane2-B1": {
+   "base": "X6base",
+   "base_mean_linear": [
+    0.35843324661254883,
+    0.24927042424678802,
+    0.12790873646736145
+   ],
+   "rough": 0.8846951723098755,
+   "metal": 0.01958041451871395
+  },
+  "STREET-house-lane2-E1": {
+   "base": "X6base",
+   "base_mean_linear": [
+    0.30793309211730957,
+    0.20346185564994812,
+    0.10205843299627304
+   ],
+   "rough": 0.8614405393600464,
+   "metal": 0.03898606821894646
+  },
+  "STREET-house-lane2-E2": {
+   "base": "X6base",
+   "base_mean_linear": [
+    0.29217809438705444,
+    0.1926717460155487,
+    0.0978383794426918
+   ],
+   "rough": 0.8567678332328796,
+   "metal": 0.04751957580447197
+  },
+  "STREET-house-lane2-E3": {
+   "base": "X6base",
+   "base_mean_linear": [
+    0.3061010241508484,
+    0.20789968967437744,
+    0.10682623088359833
+   ],
+   "rough": 0.8609479665756226,
+   "metal": 0.03326225280761719
+  },
+  "STREET-house-lane2-E4": {
+   "base": "X6base",
+   "base_mean_linear": [
+    0.30603769421577454,
+    0.2063383311033249,
+    0.10568816214799881
+   ],
+   "rough": 0.8570967316627502,
+   "metal": 0.03481031954288483
+  },
+  "STREET-house-lane2-G1": {
+   "base": "X6base",
+   "base_mean_linear": [
+    0.3400353789329529,
+    0.23639735579490662,
+    0.12206600606441498
+   ],
+   "rough": 0.8761609792709351,
+   "metal": 0.024079376831650734
+  },
+  "STREET-house-lane2-G2": {
+   "base": "X6base",
+   "base_mean_linear": [
+    0.3065975606441498,
+    0.21412871778011322,
+    0.1134798526763916
+   ],
+   "rough": 0.8777299523353577,
+   "metal": 0.017782116308808327
+  },
+  "STREET-house-lane2-N0": {
+   "base": "X6base",
+   "base_mean_linear": [
+    0.29896724224090576,
+    0.2041957974433899,
+    0.10670825093984604
+   ],
+   "rough": 0.8671805262565613,
+   "metal": 0.027464784681797028
+  },
+  "STREET-house-lane2-N1": {
+   "base": "X6base",
+   "base_mean_linear": [
+    0.2961379289627075,
+    0.2015993446111679,
+    0.10557836294174194
+   ],
+   "rough": 0.8745064735412598,
+   "metal": 0.018328294157981873
+  },
+  "STREET-house-lane2-N2": {
+   "base": "X6base",
+   "base_mean_linear": [
+    0.3393009901046753,
+    0.23344171047210693,
+    0.11936154216527939
+   ],
+   "rough": 0.8682921528816223,
+   "metal": 0.029649734497070312
+  },
+  "STREET-house-lane2-N3": {
+   "base": "X6base",
+   "base_mean_linear": [
+    0.3542013168334961,
+    0.24504120647907257,
+    0.12263129651546478
+   ],
+   "rough": 0.8684735298156738,
+   "metal": 0.04335052892565727
+  },
+  "STREET-house-lane2-S0": {
+   "base": "X6base",
+   "base_mean_linear": [
+    0.33480435609817505,
+    0.22301334142684937,
+    0.1108979731798172
+   ],
+   "rough": 0.8675148487091064,
+   "metal": 0.024846412241458893
+  },
+  "STREET-house-lane2-S1": {
+   "base": "X6base",
+   "base_mean_linear": [
+    0.3409750759601593,
+    0.22469371557235718,
+    0.11159329861402512
+   ],
+   "rough": 0.8500515818595886,
+   "metal": 0.0449938103556633
+  },
+  "STREET-house-lane2-S2": {
+   "base": "X6base",
+   "base_mean_linear": [
+    0.35035088658332825,
+    0.23655104637145996,
+    0.1166711077094078
+   ],
+   "rough": 0.8685067892074585,
+   "metal": 0.030562547966837883
+  },
+  "STREET-house-lane2-S3": {
+   "base": "X6base",
+   "base_mean_linear": [
+    0.3035316467285156,
+    0.20650407671928406,
+    0.10599134862422943
+   ],
+   "rough": 0.8606035113334656,
+   "metal": 0.04529240354895592
+  },
+  "STREET-house-lane2-T1": {
+   "base": "X6base",
+   "base_mean_linear": [
+    0.3306576609611511,
+    0.21963490545749664,
+    0.10909849405288696
+   ],
+   "rough": 0.8649485111236572,
+   "metal": 0.028459729626774788
+  },
+  "STREET-house-lane2-T3": {
+   "base": "X6base",
+   "base_mean_linear": [
+    0.3354150950908661,
+    0.2221277356147766,
+    0.11076907813549042
+   ],
+   "rough": 0.8533985614776611,
+   "metal": 0.05413980409502983
+  },
+  "STREET-house-lane2-Y1": {
+   "base": "X6base",
+   "base_mean_linear": [
+    0.33218103647232056,
+    0.21736419200897217,
+    0.10663578659296036
+   ],
+   "rough": 0.8503843545913696,
+   "metal": 0.04536766558885574
+  },
+  "STREET-house-lane2-Y2": {
+   "base": "X6base",
+   "base_mean_linear": [
+    0.3283050060272217,
+    0.2111012041568756,
+    0.09933155030012131
+   ],
+   "rough": 0.8450089693069458,
+   "metal": 0.049211349338293076
+  },
+  "STREET-house-lane2-Y3": {
+   "base": "X6base",
+   "base_mean_linear": [
+    0.33440202474594116,
+    0.21679498255252838,
+    0.10384192317724228
+   ],
+   "rough": 0.8550527691841125,
+   "metal": 0.05124353989958763
+  },
+  "STREET-house-lane2-Y5": {
+   "base": "X6base",
+   "base_mean_linear": [
+    0.3044159412384033,
+    0.20189134776592255,
+    0.10200966894626617
+   ],
+   "rough": 0.8572109937667847,
+   "metal": 0.04710957035422325
+  },
+  "STREET-lane2-claytree-wedge": {
+   "base": "X6base",
+   "base_mean_linear": [
+    0.16472534835338593,
+    0.2717530131340027,
+    0.0649113729596138
+   ],
+   "rough": 0.9855545163154602,
+   "metal": 0.0
+  },
+  "STREET-lane2-trees": {
+   "base": "X6base",
+   "base_mean_linear": [
+    0.16163355112075806,
+    0.26265159249305725,
+    0.0640093982219696
+   ],
+   "rough": 0.9825648665428162,
+   "metal": 0.0
+  }
+ },
+ "stats": {
+  "objects_exported": 56,
+  "tris": 531313,
+  "instance_tris": 147492,
+  "textures": 17,
+  "texture_gpu_MB": 177.7,
+  "glb_MB": 37.2,
+  "seconds": 112.6
+ },
+ "unknown_shaders": []
+}

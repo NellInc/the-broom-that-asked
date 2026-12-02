@@ -1,0 +1,3590 @@
+{
+ "asset": "look-BR24",
+ "schema": "x6-x5-export/1",
+ "blender": "5.2.0 LTS",
+ "input": {
+  "blend": "/Users/nellwatson/Documents/GitHub/AIFables/output/fable-films/X5-broom-showcase/blender/shots/BR24.blend",
+  "sha256": "67b73f48ab08dfd00f12196b2badf622c4ea6a9e6952dd2fb860a0d57d27057d",
+  "bytes": 54912051,
+  "collections": [
+   "LOOK"
+  ]
+ },
+ "settings": {
+  "density_px_per_m": 400,
+  "atlas_max": 2048,
+  "bake_samples": 8,
+  "margin_px": 8,
+  "density_used_px_per_m": 400
+ },
+ "axis": "glTF Y up: Blender (x, y, z) -> glTF (x, z, -y). At the three.js scene root the glb sits where X6's WORLD group (rotation.x = -PI/2) puts Blender coordinates; inside WORLD wrap it in a group with rotation.x = +PI/2.",
+ "exclusions": [
+  {
+   "name": "LOOK-bounce",
+   "type": "LIGHT",
+   "reason": "light: in the sidecar's 'lights' list (the glb carries no lights)"
+  },
+  {
+   "name": "LOOK-fill",
+   "type": "LIGHT",
+   "reason": "light: in the sidecar's 'lights' list (the glb carries no lights)"
+  },
+  {
+   "name": "LOOK-gobo-c0-leaves",
+   "type": "MESH",
+   "reason": "invisible to the camera in X5 (visible_camera off: it only shadows or lights)"
+  },
+  {
+   "name": "LOOK-gobo-c1-leaves",
+   "type": "MESH",
+   "reason": "invisible to the camera in X5 (visible_camera off: it only shadows or lights)"
+  },
+  {
+   "name": "LOOK-gobo-c2-leaves",
+   "type": "MESH",
+   "reason": "invisible to the camera in X5 (visible_camera off: it only shadows or lights)"
+  },
+  {
+   "name": "LOOK-gobo-c3-leaves",
+   "type": "MESH",
+   "reason": "invisible to the camera in X5 (visible_camera off: it only shadows or lights)"
+  },
+  {
+   "name": "LOOK-gobo-c4-leaves",
+   "type": "MESH",
+   "reason": "invisible to the camera in X5 (visible_camera off: it only shadows or lights)"
+  },
+  {
+   "name": "LOOK-morning-floor",
+   "type": "LIGHT",
+   "reason": "light: in the sidecar's 'lights' list (the glb carries no lights)"
+  },
+  {
+   "name": "LOOK-rake",
+   "type": "LIGHT",
+   "reason": "light: in the sidecar's 'lights' list (the glb carries no lights)"
+  },
+  {
+   "name": "LOOK-skywin",
+   "type": "LIGHT",
+   "reason": "light: in the sidecar's 'lights' list (the glb carries no lights)"
+  },
+  {
+   "name": "LOOK-sun",
+   "type": "LIGHT",
+   "reason": "light: in the sidecar's 'lights' list (the glb carries no lights)"
+  },
+  {
+   "name": "LOOK-sun-street",
+   "type": "LIGHT",
+   "reason": "light: in the sidecar's 'lights' list (the glb carries no lights)"
+  }
+ ],
+ "lights": [
+  {
+   "name": "LOOK-bounce",
+   "type": "AREA",
+   "color": [
+    1.0,
+    0.800000011920929,
+    0.5600000023841858
+   ],
+   "energy_W": 1.5,
+   "parent": null,
+   "parent_bone": null,
+   "matrix_world_blender": [
+    [
+     0.9271838665008545,
+     0.37460657954216003,
+     -3.274914917028582e-08,
+     0.550000011920929
+    ],
+    [
+     0.37460657954216003,
+     -0.9271838665008545,
+     8.105698867666433e-08,
+     1.9500000476837158
+    ],
+    [
+     0.0,
+     -8.742277657347586e-08,
+     -1.0,
+     0.019999999552965164
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "location_blender": [
+    0.550000011920929,
+    1.9500000476837158,
+    0.019999999552965164
+   ],
+   "radius_m": 0.0,
+   "hidden_by_default": false,
+   "shape": "RECTANGLE",
+   "size": 1.2000000476837158,
+   "size_y": 0.6000000238418579,
+   "custom_props": {
+    "look_role": "light"
+   }
+  },
+  {
+   "name": "LOOK-fill",
+   "type": "AREA",
+   "color": [
+    0.9700000286102295,
+    0.8799999952316284,
+    0.7799999713897705
+   ],
+   "energy_W": 38.0,
+   "parent": null,
+   "parent_bone": null,
+   "matrix_world_blender": [
+    [
+     0.9994449019432068,
+     0.008579534478485584,
+     -0.03219114616513252,
+     0.0
+    ],
+    [
+     -0.03331483528017998,
+     0.2573859989643097,
+     -0.9657341837882996,
+     -2.5999999046325684
+    ],
+    [
+     -8.287814878826794e-11,
+     0.9662705659866333,
+     0.25752896070480347,
+     2.299999952316284
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "location_blender": [
+    0.0,
+    -2.5999999046325684,
+    2.299999952316284
+   ],
+   "radius_m": 0.0,
+   "hidden_by_default": false,
+   "shape": "RECTANGLE",
+   "size": 3.0,
+   "size_y": 0.6000000238418579,
+   "custom_props": {
+    "look_role": "light"
+   }
+  },
+  {
+   "name": "LOOK-morning-floor",
+   "type": "AREA",
+   "color": [
+    1.0,
+    0.8600000143051147,
+    0.699999988079071
+   ],
+   "energy_W": 24.0,
+   "parent": null,
+   "parent_bone": null,
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.20000000298023224
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     -0.20000000298023224
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     2.450000047683716
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "location_blender": [
+    0.20000000298023224,
+    -0.20000000298023224,
+    2.450000047683716
+   ],
+   "radius_m": 0.0,
+   "hidden_by_default": false,
+   "shape": "RECTANGLE",
+   "size": 1.7999999523162842,
+   "size_y": 1.7999999523162842,
+   "custom_props": {
+    "look_role": "light"
+   }
+  },
+  {
+   "name": "LOOK-rake",
+   "type": "SPOT",
+   "color": [
+    1.0,
+    0.8600000143051147,
+    0.699999988079071
+   ],
+   "energy_W": 450.0,
+   "parent": null,
+   "parent_bone": null,
+   "matrix_world_blender": [
+    [
+     0.9559600949287415,
+     0.04142071306705475,
+     -0.2905590832233429,
+     -2.549999952316284
+    ],
+    [
+     -0.29349660873413086,
+     0.1349131464958191,
+     -0.9463921785354614,
+     -2.299999952316284
+    ],
+    [
+     4.4292569612025545e-09,
+     0.989991307258606,
+     0.14112843573093414,
+     2.450000047683716
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "location_blender": [
+    -2.549999952316284,
+    -2.299999952316284,
+    2.450000047683716
+   ],
+   "radius_m": 0.11999999731779099,
+   "hidden_by_default": false,
+   "spot_size_rad": 0.8726646304130554,
+   "spot_blend": 0.550000011920929,
+   "custom_props": {
+    "look_role": "rake"
+   }
+  },
+  {
+   "name": "LOOK-skywin",
+   "type": "AREA",
+   "color": [
+    0.7599999904632568,
+    0.8500000238418579,
+    1.0
+   ],
+   "energy_W": 7.0,
+   "parent": null,
+   "parent_bone": null,
+   "matrix_world_blender": [
+    [
+     -1.0,
+     -6.107710959213364e-08,
+     -1.0538261108195002e-07,
+     -0.44999998807907104
+    ],
+    [
+     -8.742277657347586e-08,
+     -0.24253559112548828,
+     0.9701424837112427,
+     3.369999885559082
+    ],
+    [
+     -8.481253388481491e-08,
+     0.9701424837112427,
+     0.24253559112548828,
+     1.5700000524520874
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "location_blender": [
+    -0.44999998807907104,
+    3.369999885559082,
+    1.5700000524520874
+   ],
+   "radius_m": 0.0,
+   "hidden_by_default": false,
+   "shape": "RECTANGLE",
+   "size": 0.9399999976158142,
+   "size_y": 0.7799999713897705,
+   "custom_props": {
+    "look_role": "light"
+   }
+  },
+  {
+   "name": "LOOK-sun",
+   "type": "SUN",
+   "color": [
+    1.0,
+    0.8600000143051147,
+    0.699999988079071
+   ],
+   "energy_W": 10.0,
+   "parent": null,
+   "parent_bone": null,
+   "matrix_world_blender": [
+    [
+     -0.8257494568824768,
+     0.3727928698062897,
+     -0.4232768714427948,
+     0.0
+    ],
+    [
+     -0.5640370845794678,
+     -0.5457682013511658,
+     0.6196767091751099,
+     0.0
+    ],
+    [
+     -2.404743604245141e-08,
+     0.7504415512084961,
+     0.6609368324279785,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "location_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius_m": 0.0,
+   "hidden_by_default": false,
+   "angle_rad": 0.012217304669320583,
+   "custom_props": {
+    "look_role": "sun",
+    "look_street_scale": "0.4",
+    "look_report": "{\"rig\": \"morning\", \"kind\": \"interior\", \"exposure\": 0.5, \"look\": \"AgX - Medium High Contrast\", \"overrides\": {\"exposure\": 0.5, \"sun\": 10.0, \"sun_rgb\": [1.0, 0.86, 0.7], \"bounce\": 1.5, \"fill\": 38.0, \"fill_rgb\": [0.97, 0.88, 0.78], \"rake_rgb\": [1.0, 0.86, 0.7], \"rake_to\": [-0.8, 3.4, 1.6], \"rake_spot\": "
+   }
+  },
+  {
+   "name": "LOOK-sun-street",
+   "type": "SUN",
+   "color": [
+    1.0,
+    0.8600000143051147,
+    0.699999988079071
+   ],
+   "energy_W": 4.0,
+   "parent": null,
+   "parent_bone": null,
+   "matrix_world_blender": [
+    [
+     -0.8257494568824768,
+     0.3727928698062897,
+     -0.4232768714427948,
+     0.0
+    ],
+    [
+     -0.5640370845794678,
+     -0.5457682013511658,
+     0.6196767091751099,
+     0.0
+    ],
+    [
+     -2.404743604245141e-08,
+     0.7504415512084961,
+     0.6609368324279785,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "location_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius_m": 0.0,
+   "hidden_by_default": false,
+   "angle_rad": 0.012217304669320583,
+   "custom_props": {
+    "look_role": "street_sun"
+   }
+  }
+ ],
+ "nodes": {
+  "LOOK-branchA": {
+   "type": "EMPTY",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -1.4,
+    4.27,
+    2.420938
+   ],
+   "matrix_world_blender": [
+    [
+     0.999977,
+     0.002428,
+     -0.006306,
+     -1.4
+    ],
+    [
+     -0.002368,
+     0.999952,
+     0.009539,
+     4.27
+    ],
+    [
+     0.006328,
+     -0.009524,
+     0.999935,
+     2.420938
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "LOOK-branchA-c0": {
+   "type": "EMPTY",
+   "parent": "LOOK-branchA",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -1.033144,
+    3.976327,
+    1.630766
+   ],
+   "matrix_world_blender": [
+    [
+     0.999731,
+     0.022572,
+     -0.005375,
+     -1.033144
+    ],
+    [
+     -0.022707,
+     0.999385,
+     -0.026713,
+     3.976327
+    ],
+    [
+     0.004769,
+     0.026828,
+     0.999629,
+     1.630766
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "LOOK-branchA-c1": {
+   "type": "EMPTY",
+   "parent": "LOOK-branchA",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.75014,
+    4.132905,
+    1.876308
+   ],
+   "matrix_world_blender": [
+    [
+     0.99975,
+     -0.012949,
+     -0.018248,
+     -0.75014
+    ],
+    [
+     0.01317,
+     0.999841,
+     0.012027,
+     4.132905
+    ],
+    [
+     0.018089,
+     -0.012264,
+     0.999761,
+     1.876308
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "LOOK-branchA-c2": {
+   "type": "EMPTY",
+   "parent": "LOOK-branchA",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -1.198934,
+    3.882351,
+    1.481467
+   ],
+   "matrix_world_blender": [
+    [
+     0.999703,
+     0.019357,
+     0.014835,
+     -1.198934
+    ],
+    [
+     -0.019783,
+     0.999381,
+     0.029102,
+     3.882351
+    ],
+    [
+     -0.014263,
+     -0.029387,
+     0.999466,
+     1.481467
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "LOOK-branchB": {
+   "type": "EMPTY",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.6,
+    4.42,
+    2.64
+   ],
+   "matrix_world_blender": [
+    [
+     0.999971,
+     0.006916,
+     0.003117,
+     0.6
+    ],
+    [
+     -0.006945,
+     0.999933,
+     0.009314,
+     4.42
+    ],
+    [
+     -0.003053,
+     -0.009335,
+     0.999952,
+     2.64
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "LOOK-branchB-c0": {
+   "type": "EMPTY",
+   "parent": "LOOK-branchB",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.047874,
+    4.564309,
+    1.620328
+   ],
+   "matrix_world_blender": [
+    [
+     0.999246,
+     0.02368,
+     0.030783,
+     0.047874
+    ],
+    [
+     -0.024681,
+     0.999165,
+     0.032547,
+     4.564309
+    ],
+    [
+     -0.029986,
+     -0.033282,
+     0.998996,
+     1.620328
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "LOOK-branchB-c1": {
+   "type": "EMPTY",
+   "parent": "LOOK-branchB",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.329891,
+    4.769449,
+    1.889608
+   ],
+   "matrix_world_blender": [
+    [
+     0.999406,
+     0.023683,
+     0.02502,
+     -0.329891
+    ],
+    [
+     -0.024444,
+     0.999234,
+     0.030551,
+     4.769449
+    ],
+    [
+     -0.024278,
+     -0.031144,
+     0.99922,
+     1.889608
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "LOOK-gobo": {
+   "type": "EMPTY",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -2.255367,
+    -1.340338,
+    2.689671
+   ],
+   "matrix_world_blender": [
+    [
+     0.999957,
+     -0.007518,
+     -0.005439,
+     -2.255367
+    ],
+    [
+     0.007425,
+     0.999831,
+     -0.016808,
+     -1.340338
+    ],
+    [
+     0.005565,
+     0.016767,
+     0.999844,
+     2.689671
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "LOOK-gobo-c0": {
+   "type": "EMPTY",
+   "parent": "LOOK-gobo",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -2.107891,
+    -1.17822,
+    2.334138
+   ],
+   "matrix_world_blender": [
+    [
+     0.999956,
+     -0.002068,
+     -0.009138,
+     -2.107891
+    ],
+    [
+     0.001578,
+     0.998574,
+     -0.053357,
+     -1.17822
+    ],
+    [
+     0.009235,
+     0.05334,
+     0.998534,
+     2.334138
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "LOOK-gobo-c1": {
+   "type": "EMPTY",
+   "parent": "LOOK-gobo",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -1.887973,
+    -1.258614,
+    2.221419
+   ],
+   "matrix_world_blender": [
+    [
+     0.999508,
+     -0.030921,
+     -0.005343,
+     -1.887973
+    ],
+    [
+     0.030852,
+     0.999444,
+     -0.0126,
+     -1.258614
+    ],
+    [
+     0.005729,
+     0.012429,
+     0.999906,
+     2.221419
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "LOOK-gobo-c2": {
+   "type": "EMPTY",
+   "parent": "LOOK-gobo",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -2.329861,
+    -1.149367,
+    2.045752
+   ],
+   "matrix_world_blender": [
+    [
+     0.999541,
+     -0.025711,
+     -0.016002,
+     -2.329861
+    ],
+    [
+     0.024922,
+     0.998553,
+     -0.047646,
+     -1.149367
+    ],
+    [
+     0.017204,
+     0.047225,
+     0.998736,
+     2.045752
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "LOOK-gobo-c3": {
+   "type": "EMPTY",
+   "parent": "LOOK-gobo",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -1.971648,
+    -1.274351,
+    1.908021
+   ],
+   "matrix_world_blender": [
+    [
+     0.999825,
+     0.010656,
+     -0.015344,
+     -1.971648
+    ],
+    [
+     -0.010606,
+     0.999938,
+     0.003337,
+     -1.274351
+    ],
+    [
+     0.015379,
+     -0.003174,
+     0.999877,
+     1.908021
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "LOOK-gobo-c4": {
+   "type": "EMPTY",
+   "parent": "LOOK-gobo",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -2.410014,
+    -1.086297,
+    2.346547
+   ],
+   "matrix_world_blender": [
+    [
+     0.999336,
+     -0.033832,
+     0.013523,
+     -2.410014
+    ],
+    [
+     0.033758,
+     0.999414,
+     0.005689,
+     -1.086297
+    ],
+    [
+     -0.013707,
+     -0.005228,
+     0.999892,
+     2.346547
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "LOOK-backdrop": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 2304,
+   "islands": 1,
+   "area_m2": 22.63622,
+   "camera_distance_m": 1.316,
+   "density_weight": 1.0,
+   "cls": "opaque+emit",
+   "feature": "LOOK",
+   "want_px": 2566,
+   "materials_x5": [
+    "LOOK-backdrop"
+   ],
+   "atlas": "look-BR24-a00",
+   "tris_export": 2304,
+   "vertex_groups": 0
+  },
+  "LOOK-branchA-c0-leaves": {
+   "type": "MESH",
+   "parent": "LOOK-branchA-c0",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -1.033144,
+    3.976327,
+    1.630766
+   ],
+   "matrix_world_blender": [
+    [
+     0.999731,
+     0.022572,
+     -0.005375,
+     -1.033144
+    ],
+    [
+     -0.022707,
+     0.999385,
+     -0.026713,
+     3.976327
+    ],
+    [
+     0.004769,
+     0.026828,
+     0.999629,
+     1.630766
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 480,
+   "islands": 1,
+   "area_m2": 0.21105,
+   "camera_distance_m": 1.047,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "LOOK",
+   "want_px": 248,
+   "materials_x5": [
+    "LOOK-leaf-summer"
+   ],
+   "atlas": "look-BR24-a01",
+   "tris_export": 480,
+   "vertex_groups": 0
+  },
+  "LOOK-branchA-c0-twig": {
+   "type": "MESH",
+   "parent": "LOOK-branchA",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -1.4,
+    4.27,
+    2.420938
+   ],
+   "matrix_world_blender": [
+    [
+     0.999977,
+     0.002428,
+     -0.006306,
+     -1.4
+    ],
+    [
+     -0.002368,
+     0.999952,
+     0.009539,
+     4.27
+    ],
+    [
+     0.006328,
+     -0.009524,
+     0.999935,
+     2.420938
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 24,
+   "islands": 1,
+   "area_m2": 0.07499,
+   "camera_distance_m": 1.314,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "LOOK",
+   "want_px": 148,
+   "materials_x5": [
+    "LOOK-bark"
+   ],
+   "atlas": "look-BR24-a01",
+   "tris_export": 24,
+   "vertex_groups": 0
+  },
+  "LOOK-branchA-c1-leaves": {
+   "type": "MESH",
+   "parent": "LOOK-branchA-c1",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.75014,
+    4.132905,
+    1.876308
+   ],
+   "matrix_world_blender": [
+    [
+     0.99975,
+     -0.012949,
+     -0.018248,
+     -0.75014
+    ],
+    [
+     0.01317,
+     0.999841,
+     0.012027,
+     4.132905
+    ],
+    [
+     0.018089,
+     -0.012264,
+     0.999761,
+     1.876308
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 360,
+   "islands": 1,
+   "area_m2": 0.14299,
+   "camera_distance_m": 1.428,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "LOOK",
+   "want_px": 204,
+   "materials_x5": [
+    "LOOK-leaf-summer"
+   ],
+   "atlas": "look-BR24-a01",
+   "tris_export": 360,
+   "vertex_groups": 0
+  },
+  "LOOK-branchA-c1-twig": {
+   "type": "MESH",
+   "parent": "LOOK-branchA",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -1.4,
+    4.27,
+    2.420938
+   ],
+   "matrix_world_blender": [
+    [
+     0.999977,
+     0.002428,
+     -0.006306,
+     -1.4
+    ],
+    [
+     -0.002368,
+     0.999952,
+     0.009539,
+     4.27
+    ],
+    [
+     0.006328,
+     -0.009524,
+     0.999935,
+     2.420938
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 24,
+   "islands": 1,
+   "area_m2": 0.07182,
+   "camera_distance_m": 1.567,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "LOOK",
+   "want_px": 145,
+   "materials_x5": [
+    "LOOK-bark"
+   ],
+   "atlas": "look-BR24-a01",
+   "tris_export": 24,
+   "vertex_groups": 0
+  },
+  "LOOK-branchA-c2-leaves": {
+   "type": "MESH",
+   "parent": "LOOK-branchA-c2",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -1.198934,
+    3.882351,
+    1.481467
+   ],
+   "matrix_world_blender": [
+    [
+     0.999703,
+     0.019357,
+     0.014835,
+     -1.198934
+    ],
+    [
+     -0.019783,
+     0.999381,
+     0.029102,
+     3.882351
+    ],
+    [
+     -0.014263,
+     -0.029387,
+     0.999466,
+     1.481467
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 280,
+   "islands": 1,
+   "area_m2": 0.12315,
+   "camera_distance_m": 0.951,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "LOOK",
+   "want_px": 189,
+   "materials_x5": [
+    "LOOK-leaf-summer"
+   ],
+   "atlas": "look-BR24-a01",
+   "tris_export": 280,
+   "vertex_groups": 0
+  },
+  "LOOK-branchA-c2-twig": {
+   "type": "MESH",
+   "parent": "LOOK-branchA",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -1.4,
+    4.27,
+    2.420938
+   ],
+   "matrix_world_blender": [
+    [
+     0.999977,
+     0.002428,
+     -0.006306,
+     -1.4
+    ],
+    [
+     -0.002368,
+     0.999952,
+     0.009539,
+     4.27
+    ],
+    [
+     0.006328,
+     -0.009524,
+     0.999935,
+     2.420938
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 24,
+   "islands": 1,
+   "area_m2": 0.08458,
+   "camera_distance_m": 1.168,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "LOOK",
+   "want_px": 157,
+   "materials_x5": [
+    "LOOK-bark"
+   ],
+   "atlas": "look-BR24-a01",
+   "tris_export": 24,
+   "vertex_groups": 0
+  },
+  "LOOK-branchB-c0-leaves": {
+   "type": "MESH",
+   "parent": "LOOK-branchB-c0",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.047874,
+    4.564309,
+    1.620328
+   ],
+   "matrix_world_blender": [
+    [
+     0.999246,
+     0.02368,
+     0.030783,
+     0.047874
+    ],
+    [
+     -0.024681,
+     0.999165,
+     0.032547,
+     4.564309
+    ],
+    [
+     -0.029986,
+     -0.033282,
+     0.998996,
+     1.620328
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 520,
+   "islands": 1,
+   "area_m2": 0.21828,
+   "camera_distance_m": 1.746,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "LOOK",
+   "want_px": 252,
+   "materials_x5": [
+    "LOOK-leaf-summer"
+   ],
+   "atlas": "look-BR24-a01",
+   "tris_export": 520,
+   "vertex_groups": 0
+  },
+  "LOOK-branchB-c0-twig": {
+   "type": "MESH",
+   "parent": "LOOK-branchB",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.6,
+    4.42,
+    2.64
+   ],
+   "matrix_world_blender": [
+    [
+     0.999971,
+     0.006916,
+     0.003117,
+     0.6
+    ],
+    [
+     -0.006945,
+     0.999933,
+     0.009314,
+     4.42
+    ],
+    [
+     -0.003053,
+     -0.009335,
+     0.999952,
+     2.64
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 24,
+   "islands": 1,
+   "area_m2": 0.09632,
+   "camera_distance_m": 1.809,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "LOOK",
+   "want_px": 167,
+   "materials_x5": [
+    "LOOK-bark"
+   ],
+   "atlas": "look-BR24-a01",
+   "tris_export": 24,
+   "vertex_groups": 0
+  },
+  "LOOK-branchB-c1-leaves": {
+   "type": "MESH",
+   "parent": "LOOK-branchB-c1",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.329891,
+    4.769449,
+    1.889608
+   ],
+   "matrix_world_blender": [
+    [
+     0.999406,
+     0.023683,
+     0.02502,
+     -0.329891
+    ],
+    [
+     -0.024444,
+     0.999234,
+     0.030551,
+     4.769449
+    ],
+    [
+     -0.024278,
+     -0.031144,
+     0.99922,
+     1.889608
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 400,
+   "islands": 1,
+   "area_m2": 0.16717,
+   "camera_distance_m": 2.022,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "LOOK",
+   "want_px": 221,
+   "materials_x5": [
+    "LOOK-leaf-summer"
+   ],
+   "atlas": "look-BR24-a01",
+   "tris_export": 400,
+   "vertex_groups": 0
+  },
+  "LOOK-branchB-c1-twig": {
+   "type": "MESH",
+   "parent": "LOOK-branchB",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.6,
+    4.42,
+    2.64
+   ],
+   "matrix_world_blender": [
+    [
+     0.999971,
+     0.006916,
+     0.003117,
+     0.6
+    ],
+    [
+     -0.006945,
+     0.999933,
+     0.009314,
+     4.42
+    ],
+    [
+     -0.003053,
+     -0.009335,
+     0.999952,
+     2.64
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 24,
+   "islands": 1,
+   "area_m2": 0.10503,
+   "camera_distance_m": 1.87,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "LOOK",
+   "want_px": 175,
+   "materials_x5": [
+    "LOOK-bark"
+   ],
+   "atlas": "look-BR24-a01",
+   "tris_export": 24,
+   "vertex_groups": 0
+  },
+  "LOOK-season-far-00": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    -0.135839,
+    4.90381,
+    1.854586
+   ],
+   "matrix_world_blender": [
+    [
+     0.663692,
+     -0.747999,
+     0.003318,
+     -0.135839
+    ],
+    [
+     0.747908,
+     0.663526,
+     -0.019149,
+     4.90381
+    ],
+    [
+     0.012122,
+     0.015191,
+     0.999811,
+     1.854586
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 360,
+   "islands": 1,
+   "area_m2": 0.30075,
+   "camera_distance_m": 1.899,
+   "density_weight": 1.0,
+   "cls": "opaque+emit",
+   "feature": "LOOK",
+   "want_px": 296,
+   "materials_x5": [
+    "LOOK-season-summer-far"
+   ],
+   "atlas": "look-BR24-a02",
+   "tris_export": 360,
+   "vertex_groups": 0
+  },
+  "LOOK-season-far-01": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    -0.320062,
+    4.733989,
+    1.656584
+   ],
+   "matrix_world_blender": [
+    [
+     0.800674,
+     -0.599097,
+     -0.002223,
+     -0.320062
+    ],
+    [
+     0.599027,
+     0.800511,
+     0.018687,
+     4.733989
+    ],
+    [
+     -0.009416,
+     -0.016294,
+     0.999823,
+     1.656584
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 360,
+   "islands": 1,
+   "area_m2": 0.29654,
+   "camera_distance_m": 1.755,
+   "density_weight": 1.0,
+   "cls": "opaque+emit",
+   "feature": "LOOK",
+   "want_px": 294,
+   "materials_x5": [
+    "LOOK-season-summer-far"
+   ],
+   "atlas": "look-BR24-a02",
+   "tris_export": 360,
+   "vertex_groups": 0
+  },
+  "LOOK-season-far-02": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    -0.84403,
+    4.688271,
+    1.469927
+   ],
+   "matrix_world_blender": [
+    [
+     -0.754628,
+     0.656069,
+     0.010489,
+     -0.84403
+    ],
+    [
+     -0.656152,
+     -0.754552,
+     -0.010763,
+     4.688271
+    ],
+    [
+     0.000853,
+     -0.015004,
+     0.999887,
+     1.469927
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 360,
+   "islands": 1,
+   "area_m2": 0.28237,
+   "camera_distance_m": 1.421,
+   "density_weight": 1.0,
+   "cls": "opaque+emit",
+   "feature": "LOOK",
+   "want_px": 287,
+   "materials_x5": [
+    "LOOK-season-summer-far"
+   ],
+   "atlas": "look-BR24-a02",
+   "tris_export": 360,
+   "vertex_groups": 0
+  },
+  "LOOK-season-far-03": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    -0.318614,
+    4.729007,
+    0.535485
+   ],
+   "matrix_world_blender": [
+    [
+     0.511521,
+     0.859156,
+     -0.014017,
+     -0.318614
+    ],
+    [
+     -0.859181,
+     0.511635,
+     0.00607,
+     4.729007
+    ],
+    [
+     0.012387,
+     0.008938,
+     0.999883,
+     0.535485
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 360,
+   "islands": 1,
+   "area_m2": 0.29436,
+   "camera_distance_m": 1.572,
+   "density_weight": 1.0,
+   "cls": "opaque+emit",
+   "feature": "LOOK",
+   "want_px": 293,
+   "materials_x5": [
+    "LOOK-season-summer-far"
+   ],
+   "atlas": "look-BR24-a02",
+   "tris_export": 360,
+   "vertex_groups": 0
+  },
+  "LOOK-season-far-04": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    -0.054088,
+    4.708531,
+    2.545765
+   ],
+   "matrix_world_blender": [
+    [
+     -0.998326,
+     -0.057801,
+     0.001865,
+     -0.054088
+    ],
+    [
+     0.057764,
+     -0.998203,
+     -0.015927,
+     4.708531
+    ],
+    [
+     0.002782,
+     -0.015793,
+     0.999871,
+     2.545765
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 360,
+   "islands": 1,
+   "area_m2": 0.28639,
+   "camera_distance_m": 2.075,
+   "density_weight": 1.0,
+   "cls": "opaque+emit",
+   "feature": "LOOK",
+   "want_px": 289,
+   "materials_x5": [
+    "LOOK-season-summer-far"
+   ],
+   "atlas": "look-BR24-a02",
+   "tris_export": 360,
+   "vertex_groups": 0
+  },
+  "LOOK-season-far-05": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    -1.109441,
+    4.52389,
+    1.058401
+   ],
+   "matrix_world_blender": [
+    [
+     0.988821,
+     0.14809,
+     0.017374,
+     -1.109441
+    ],
+    [
+     -0.148061,
+     0.988974,
+     -0.002958,
+     4.52389
+    ],
+    [
+     -0.017621,
+     0.000352,
+     0.999845,
+     1.058401
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 360,
+   "islands": 1,
+   "area_m2": 0.29115,
+   "camera_distance_m": 1.349,
+   "density_weight": 1.0,
+   "cls": "opaque+emit",
+   "feature": "LOOK",
+   "want_px": 291,
+   "materials_x5": [
+    "LOOK-season-summer-far"
+   ],
+   "atlas": "look-BR24-a02",
+   "tris_export": 360,
+   "vertex_groups": 0
+  },
+  "LOOK-season-far-06": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    -1.140257,
+    4.545022,
+    0.301811
+   ],
+   "matrix_world_blender": [
+    [
+     -0.261257,
+     0.965219,
+     -0.009851,
+     -1.140257
+    ],
+    [
+     -0.96526,
+     -0.261285,
+     -0.001648,
+     4.545022
+    ],
+    [
+     -0.004165,
+     0.009078,
+     0.99995,
+     0.301811
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 360,
+   "islands": 1,
+   "area_m2": 0.28433,
+   "camera_distance_m": 1.411,
+   "density_weight": 1.0,
+   "cls": "opaque+emit",
+   "feature": "LOOK",
+   "want_px": 288,
+   "materials_x5": [
+    "LOOK-season-summer-far"
+   ],
+   "atlas": "look-BR24-a02",
+   "tris_export": 360,
+   "vertex_groups": 0
+  },
+  "LOOK-season-far-07": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    -0.409697,
+    4.561553,
+    1.439631
+   ],
+   "matrix_world_blender": [
+    [
+     0.311774,
+     0.950103,
+     0.0101,
+     -0.409697
+    ],
+    [
+     -0.950109,
+     0.311635,
+     0.013326,
+     4.561553
+    ],
+    [
+     0.009513,
+     -0.013751,
+     0.99986,
+     1.439631
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 360,
+   "islands": 1,
+   "area_m2": 0.27748,
+   "camera_distance_m": 1.485,
+   "density_weight": 1.0,
+   "cls": "opaque+emit",
+   "feature": "LOOK",
+   "want_px": 284,
+   "materials_x5": [
+    "LOOK-season-summer-far"
+   ],
+   "atlas": "look-BR24-a02",
+   "tris_export": 360,
+   "vertex_groups": 0
+  },
+  "LOOK-season-far-08": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    -0.006507,
+    4.594504,
+    1.338475
+   ],
+   "matrix_world_blender": [
+    [
+     0.997924,
+     0.064372,
+     -0.002165,
+     -0.006507
+    ],
+    [
+     -0.064339,
+     0.997846,
+     0.012779,
+     4.594504
+    ],
+    [
+     0.002983,
+     -0.012613,
+     0.999916,
+     1.338475
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 360,
+   "islands": 1,
+   "area_m2": 0.29733,
+   "camera_distance_m": 1.676,
+   "density_weight": 1.0,
+   "cls": "opaque+emit",
+   "feature": "LOOK",
+   "want_px": 294,
+   "materials_x5": [
+    "LOOK-season-summer-far"
+   ],
+   "atlas": "look-BR24-a02",
+   "tris_export": 360,
+   "vertex_groups": 0
+  },
+  "LOOK-season-far-09": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    -1.108196,
+    4.616784,
+    1.574099
+   ],
+   "matrix_world_blender": [
+    [
+     0.786952,
+     -0.617,
+     -0.004234,
+     -1.108196
+    ],
+    [
+     0.617014,
+     0.786923,
+     0.006794,
+     4.616784
+    ],
+    [
+     -0.00086,
+     -0.007959,
+     0.999968,
+     1.574099
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 360,
+   "islands": 1,
+   "area_m2": 0.29728,
+   "camera_distance_m": 1.46,
+   "density_weight": 1.0,
+   "cls": "opaque+emit",
+   "feature": "LOOK",
+   "want_px": 294,
+   "materials_x5": [
+    "LOOK-season-summer-far"
+   ],
+   "atlas": "look-BR24-a02",
+   "tris_export": 360,
+   "vertex_groups": 0
+  },
+  "LOOK-season-far-10": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    -0.622953,
+    4.761431,
+    2.316864
+   ],
+   "matrix_world_blender": [
+    [
+     -0.811276,
+     0.584654,
+     -0.003245,
+     -0.622953
+    ],
+    [
+     -0.584663,
+     -0.811264,
+     0.004405,
+     4.761431
+    ],
+    [
+     -5.7e-05,
+     0.005471,
+     0.999985,
+     2.316864
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 360,
+   "islands": 1,
+   "area_m2": 0.27762,
+   "camera_distance_m": 1.877,
+   "density_weight": 1.0,
+   "cls": "opaque+emit",
+   "feature": "LOOK",
+   "want_px": 284,
+   "materials_x5": [
+    "LOOK-season-summer-far"
+   ],
+   "atlas": "look-BR24-a02",
+   "tris_export": 360,
+   "vertex_groups": 0
+  },
+  "LOOK-season-far-11": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    -0.73554,
+    4.732155,
+    1.396363
+   ],
+   "matrix_world_blender": [
+    [
+     0.86774,
+     0.497011,
+     0.002694,
+     -0.73554
+    ],
+    [
+     -0.496842,
+     0.867563,
+     -0.021974,
+     4.732155
+    ],
+    [
+     -0.013259,
+     0.017729,
+     0.999755,
+     1.396363
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 360,
+   "islands": 1,
+   "area_m2": 0.29219,
+   "camera_distance_m": 1.592,
+   "density_weight": 1.0,
+   "cls": "opaque+emit",
+   "feature": "LOOK",
+   "want_px": 292,
+   "materials_x5": [
+    "LOOK-season-summer-far"
+   ],
+   "atlas": "look-BR24-a02",
+   "tris_export": 360,
+   "vertex_groups": 0
+  },
+  "LOOK-season-mid-00": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    0.817544,
+    4.179085,
+    0.92244
+   ],
+   "matrix_world_blender": [
+    [
+     0.248174,
+     -0.968579,
+     0.016232,
+     0.817544
+    ],
+    [
+     0.968715,
+     0.248132,
+     -0.004565,
+     4.179085
+    ],
+    [
+     0.000394,
+     0.016857,
+     0.999858,
+     0.92244
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 280,
+   "islands": 1,
+   "area_m2": 0.16118,
+   "camera_distance_m": 1.313,
+   "density_weight": 1.0,
+   "cls": "opaque+emit",
+   "feature": "LOOK",
+   "want_px": 217,
+   "materials_x5": [
+    "LOOK-season-summer-mid"
+   ],
+   "atlas": "look-BR24-a02",
+   "tris_export": 280,
+   "vertex_groups": 0
+  },
+  "LOOK-season-mid-01": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    -1.560302,
+    4.427033,
+    1.472908
+   ],
+   "matrix_world_blender": [
+    [
+     -0.86871,
+     0.495051,
+     -0.016345,
+     -1.560302
+    ],
+    [
+     -0.495123,
+     -0.868823,
+     0.000381,
+     4.427033
+    ],
+    [
+     -0.014012,
+     0.008424,
+     0.999866,
+     1.472908
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 280,
+   "islands": 1,
+   "area_m2": 0.16911,
+   "camera_distance_m": 1.366,
+   "density_weight": 1.0,
+   "cls": "opaque+emit",
+   "feature": "LOOK",
+   "want_px": 222,
+   "materials_x5": [
+    "LOOK-season-summer-mid"
+   ],
+   "atlas": "look-BR24-a02",
+   "tris_export": 280,
+   "vertex_groups": 0
+  },
+  "LOOK-season-mid-02": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    0.412016,
+    4.115432,
+    1.555559
+   ],
+   "matrix_world_blender": [
+    [
+     -0.860171,
+     -0.50999,
+     0.004021,
+     0.412016
+    ],
+    [
+     0.509984,
+     -0.860036,
+     0.015962,
+     4.115432
+    ],
+    [
+     -0.004682,
+     0.01578,
+     0.999865,
+     1.555559
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 280,
+   "islands": 1,
+   "area_m2": 0.15831,
+   "camera_distance_m": 1.23,
+   "density_weight": 1.0,
+   "cls": "opaque+emit",
+   "feature": "LOOK",
+   "want_px": 215,
+   "materials_x5": [
+    "LOOK-season-summer-mid"
+   ],
+   "atlas": "look-BR24-a02",
+   "tris_export": 280,
+   "vertex_groups": 0
+  },
+  "LOOK-season-mid-03": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    -1.223713,
+    4.298074,
+    1.815232
+   ],
+   "matrix_world_blender": [
+    [
+     -0.058941,
+     -0.998231,
+     0.007827,
+     -1.223713
+    ],
+    [
+     0.99826,
+     -0.058952,
+     -0.001139,
+     4.298074
+    ],
+    [
+     0.001598,
+     0.007746,
+     0.999969,
+     1.815232
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 280,
+   "islands": 1,
+   "area_m2": 0.16482,
+   "camera_distance_m": 1.331,
+   "density_weight": 1.0,
+   "cls": "opaque+emit",
+   "feature": "LOOK",
+   "want_px": 219,
+   "materials_x5": [
+    "LOOK-season-summer-mid"
+   ],
+   "atlas": "look-BR24-a02",
+   "tris_export": 280,
+   "vertex_groups": 0
+  },
+  "LOOK-season-mid-04": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    -1.284879,
+    4.456783,
+    1.453515
+   ],
+   "matrix_world_blender": [
+    [
+     -0.750189,
+     0.661211,
+     -0.00412,
+     -1.284879
+    ],
+    [
+     -0.661222,
+     -0.750187,
+     0.00227,
+     4.456783
+    ],
+    [
+     -0.00159,
+     0.004427,
+     0.999989,
+     1.453515
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 280,
+   "islands": 1,
+   "area_m2": 0.1582,
+   "camera_distance_m": 1.347,
+   "density_weight": 1.0,
+   "cls": "opaque+emit",
+   "feature": "LOOK",
+   "want_px": 215,
+   "materials_x5": [
+    "LOOK-season-summer-mid"
+   ],
+   "atlas": "look-BR24-a02",
+   "tris_export": 280,
+   "vertex_groups": 0
+  },
+  "LOOK-season-mid-05": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    0.118128,
+    4.132289,
+    1.260136
+   ],
+   "matrix_world_blender": [
+    [
+     -0.532387,
+     -0.846459,
+     -0.008483,
+     0.118128
+    ],
+    [
+     0.846324,
+     -0.532453,
+     0.015157,
+     4.132289
+    ],
+    [
+     -0.017347,
+     0.00089,
+     0.999849,
+     1.260136
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 280,
+   "islands": 1,
+   "area_m2": 0.17035,
+   "camera_distance_m": 1.228,
+   "density_weight": 1.0,
+   "cls": "opaque+emit",
+   "feature": "LOOK",
+   "want_px": 223,
+   "materials_x5": [
+    "LOOK-season-summer-mid"
+   ],
+   "atlas": "look-BR24-a02",
+   "tris_export": 280,
+   "vertex_groups": 0
+  },
+  "LOOK-season-mid-06": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    0.571951,
+    4.137356,
+    0.795483
+   ],
+   "matrix_world_blender": [
+    [
+     0.559216,
+     -0.828954,
+     -0.01056,
+     0.571951
+    ],
+    [
+     0.828929,
+     0.559299,
+     -0.00784,
+     4.137356
+    ],
+    [
+     0.012405,
+     -0.004369,
+     0.999914,
+     0.795483
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 280,
+   "islands": 1,
+   "area_m2": 0.1629,
+   "camera_distance_m": 1.236,
+   "density_weight": 1.0,
+   "cls": "opaque+emit",
+   "feature": "LOOK",
+   "want_px": 218,
+   "materials_x5": [
+    "LOOK-season-summer-mid"
+   ],
+   "atlas": "look-BR24-a02",
+   "tris_export": 280,
+   "vertex_groups": 0
+  },
+  "LOOK-season-mid-07": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    -1.525583,
+    4.267339,
+    0.611411
+   ],
+   "matrix_world_blender": [
+    [
+     0.030563,
+     -0.999468,
+     -0.01137,
+     -1.525583
+    ],
+    [
+     0.999533,
+     0.030557,
+     0.000703,
+     4.267339
+    ],
+    [
+     -0.000355,
+     -0.011386,
+     0.999935,
+     0.611411
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 280,
+   "islands": 1,
+   "area_m2": 0.15931,
+   "camera_distance_m": 1.233,
+   "density_weight": 1.0,
+   "cls": "opaque+emit",
+   "feature": "LOOK",
+   "want_px": 215,
+   "materials_x5": [
+    "LOOK-season-summer-mid"
+   ],
+   "atlas": "look-BR24-a02",
+   "tris_export": 280,
+   "vertex_groups": 0
+  },
+  "LOOK-season-mid-08": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    -1.408761,
+    4.119584,
+    0.847274
+   ],
+   "matrix_world_blender": [
+    [
+     -0.998658,
+     -0.051795,
+     -0.000611,
+     -1.408761
+    ],
+    [
+     0.051797,
+     -0.998654,
+     -0.002533,
+     4.119584
+    ],
+    [
+     -0.000479,
+     -0.002561,
+     0.999997,
+     0.847274
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 280,
+   "islands": 1,
+   "area_m2": 0.17174,
+   "camera_distance_m": 1.117,
+   "density_weight": 1.0,
+   "cls": "opaque+emit",
+   "feature": "LOOK",
+   "want_px": 224,
+   "materials_x5": [
+    "LOOK-season-summer-mid"
+   ],
+   "atlas": "look-BR24-a02",
+   "tris_export": 280,
+   "vertex_groups": 0
+  },
+  "LOOK-season-mid-09": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    -0.835548,
+    4.181931,
+    1.178442
+   ],
+   "matrix_world_blender": [
+    [
+     0.994063,
+     -0.108126,
+     0.012126,
+     -0.835548
+    ],
+    [
+     0.107963,
+     0.994066,
+     0.013316,
+     4.181931
+    ],
+    [
+     -0.013494,
+     -0.011928,
+     0.999838,
+     1.178442
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 280,
+   "islands": 1,
+   "area_m2": 0.15322,
+   "camera_distance_m": 1.198,
+   "density_weight": 1.0,
+   "cls": "opaque+emit",
+   "feature": "LOOK",
+   "want_px": 211,
+   "materials_x5": [
+    "LOOK-season-summer-mid"
+   ],
+   "atlas": "look-BR24-a02",
+   "tris_export": 280,
+   "vertex_groups": 0
+  },
+  "LOOK-season-near-00": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    -0.053595,
+    3.851182,
+    1.467458
+   ],
+   "matrix_world_blender": [
+    [
+     -0.817251,
+     0.57626,
+     0.005087,
+     -0.053595
+    ],
+    [
+     -0.57615,
+     -0.81722,
+     0.014196,
+     3.851182
+    ],
+    [
+     0.012338,
+     0.008671,
+     0.999886,
+     1.467458
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 176,
+   "islands": 1,
+   "area_m2": 0.06495,
+   "camera_distance_m": 1.068,
+   "density_weight": 1.0,
+   "cls": "opaque+emit",
+   "feature": "LOOK",
+   "want_px": 137,
+   "materials_x5": [
+    "LOOK-season-summer-near"
+   ],
+   "atlas": "look-BR24-a02",
+   "tris_export": 176,
+   "vertex_groups": 0
+  },
+  "LOOK-season-near-01": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    -0.826526,
+    3.995973,
+    0.979935
+   ],
+   "matrix_world_blender": [
+    [
+     0.853352,
+     0.521305,
+     0.005592,
+     -0.826526
+    ],
+    [
+     -0.521327,
+     0.853348,
+     0.003865,
+     3.995973
+    ],
+    [
+     -0.002757,
+     -0.006214,
+     0.999977,
+     0.979935
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 176,
+   "islands": 1,
+   "area_m2": 0.06315,
+   "camera_distance_m": 1.046,
+   "density_weight": 1.0,
+   "cls": "opaque+emit",
+   "feature": "LOOK",
+   "want_px": 136,
+   "materials_x5": [
+    "LOOK-season-summer-near"
+   ],
+   "atlas": "look-BR24-a02",
+   "tris_export": 176,
+   "vertex_groups": 0
+  },
+  "LOOK-season-near-02": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    -1.185403,
+    4.008965,
+    2.398631
+   ],
+   "matrix_world_blender": [
+    [
+     0.570027,
+     0.821545,
+     -0.011544,
+     -1.185403
+    ],
+    [
+     -0.821423,
+     0.570142,
+     0.01422,
+     4.008965
+    ],
+    [
+     0.018264,
+     0.001377,
+     0.999832,
+     2.398631
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 176,
+   "islands": 1,
+   "area_m2": 0.06553,
+   "camera_distance_m": 1.418,
+   "density_weight": 1.0,
+   "cls": "opaque+emit",
+   "feature": "LOOK",
+   "want_px": 138,
+   "materials_x5": [
+    "LOOK-season-summer-near"
+   ],
+   "atlas": "look-BR24-a02",
+   "tris_export": 176,
+   "vertex_groups": 0
+  },
+  "LOOK-season-near-03": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    0.423729,
+    4.00109,
+    2.419614
+   ],
+   "matrix_world_blender": [
+    [
+     -0.753552,
+     -0.657381,
+     -0.003168,
+     0.423729
+    ],
+    [
+     0.657381,
+     -0.753558,
+     0.00096,
+     4.00109
+    ],
+    [
+     -0.003018,
+     -0.001359,
+     0.999995,
+     2.419614
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 176,
+   "islands": 1,
+   "area_m2": 0.05972,
+   "camera_distance_m": 1.511,
+   "density_weight": 1.0,
+   "cls": "opaque+emit",
+   "feature": "LOOK",
+   "want_px": 132,
+   "materials_x5": [
+    "LOOK-season-summer-near"
+   ],
+   "atlas": "look-BR24-a02",
+   "tris_export": 176,
+   "vertex_groups": 0
+  },
+  "LOOK-season-near-04": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    -0.753967,
+    3.896682,
+    2.05459
+   ],
+   "matrix_world_blender": [
+    [
+     0.845667,
+     -0.533509,
+     -0.01468,
+     -0.753967
+    ],
+    [
+     0.533368,
+     0.845789,
+     -0.012621,
+     3.896682
+    ],
+    [
+     0.01915,
+     0.002843,
+     0.999813,
+     2.05459
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 176,
+   "islands": 1,
+   "area_m2": 0.06449,
+   "camera_distance_m": 1.363,
+   "density_weight": 1.0,
+   "cls": "opaque+emit",
+   "feature": "LOOK",
+   "want_px": 137,
+   "materials_x5": [
+    "LOOK-season-summer-near"
+   ],
+   "atlas": "look-BR24-a02",
+   "tris_export": 176,
+   "vertex_groups": 0
+  },
+  "LOOK-season-near-05": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    -1.466035,
+    3.956322,
+    0.863056
+   ],
+   "matrix_world_blender": [
+    [
+     -0.578989,
+     0.815224,
+     -0.013491,
+     -1.466035
+    ],
+    [
+     -0.815282,
+     -0.579061,
+     -0.001804,
+     3.956322
+    ],
+    [
+     -0.009282,
+     0.009954,
+     0.999907,
+     0.863056
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 176,
+   "islands": 1,
+   "area_m2": 0.06516,
+   "camera_distance_m": 0.99,
+   "density_weight": 1.0,
+   "cls": "opaque+emit",
+   "feature": "LOOK",
+   "want_px": 138,
+   "materials_x5": [
+    "LOOK-season-summer-near"
+   ],
+   "atlas": "look-BR24-a02",
+   "tris_export": 176,
+   "vertex_groups": 0
+  },
+  "LOOK-season-near-06": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    -0.18037,
+    3.900063,
+    2.080536
+   ],
+   "matrix_world_blender": [
+    [
+     -0.11808,
+     -0.993003,
+     -0.001542,
+     -0.18037
+    ],
+    [
+     0.993003,
+     -0.118077,
+     -0.001694,
+     3.900063
+    ],
+    [
+     0.0015,
+     -0.001731,
+     0.999997,
+     2.080536
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 176,
+   "islands": 1,
+   "area_m2": 0.06931,
+   "camera_distance_m": 1.36,
+   "density_weight": 1.0,
+   "cls": "opaque+emit",
+   "feature": "LOOK",
+   "want_px": 142,
+   "materials_x5": [
+    "LOOK-season-summer-near"
+   ],
+   "atlas": "look-BR24-a02",
+   "tris_export": 176,
+   "vertex_groups": 0
+  }
+ },
+ "atlases": [
+  {
+   "id": "look-BR24-a00",
+   "size": 2048,
+   "class": "opaque+emit",
+   "feature": "LOOK",
+   "objects": [
+    "LOOK-backdrop"
+   ],
+   "plan": {
+    "rough": [
+     "const",
+     1.0
+    ],
+    "metal": [
+     "const",
+     0.0
+    ],
+    "alpha": [
+     "none",
+     1.0
+    ],
+    "emit": [
+     "bake",
+     null
+    ],
+    "normal": [
+     "none",
+     null
+    ]
+   },
+   "emit_strength": 1.0
+  },
+  {
+   "id": "look-BR24-a01",
+   "size": 1024,
+   "class": "opaque",
+   "feature": "LOOK",
+   "objects": [
+    "LOOK-branchA-c0-leaves",
+    "LOOK-branchA-c0-twig",
+    "LOOK-branchA-c1-leaves",
+    "LOOK-branchA-c1-twig",
+    "LOOK-branchA-c2-leaves",
+    "LOOK-branchA-c2-twig",
+    "LOOK-branchB-c0-leaves",
+    "LOOK-branchB-c0-twig",
+    "LOOK-branchB-c1-leaves",
+    "LOOK-branchB-c1-twig"
+   ],
+   "plan": {
+    "rough": [
+     "const",
+     1.0
+    ],
+    "metal": [
+     "const",
+     0.0
+    ],
+    "alpha": [
+     "none",
+     1.0
+    ],
+    "emit": [
+     "none",
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "normal": [
+     "none",
+     null
+    ]
+   },
+   "emit_strength": 0.0
+  },
+  {
+   "id": "look-BR24-a02",
+   "size": 2048,
+   "class": "opaque+emit",
+   "feature": "LOOK",
+   "objects": [
+    "LOOK-season-far-00",
+    "LOOK-season-far-01",
+    "LOOK-season-far-02",
+    "LOOK-season-far-03",
+    "LOOK-season-far-04",
+    "LOOK-season-far-05",
+    "LOOK-season-far-06",
+    "LOOK-season-far-07",
+    "LOOK-season-far-08",
+    "LOOK-season-far-09",
+    "LOOK-season-far-10",
+    "LOOK-season-far-11",
+    "LOOK-season-mid-00",
+    "LOOK-season-mid-01",
+    "LOOK-season-mid-02",
+    "LOOK-season-mid-03",
+    "LOOK-season-mid-04",
+    "LOOK-season-mid-05",
+    "LOOK-season-mid-06",
+    "LOOK-season-mid-07",
+    "LOOK-season-mid-08",
+    "LOOK-season-mid-09",
+    "LOOK-season-near-00",
+    "LOOK-season-near-01",
+    "LOOK-season-near-02",
+    "LOOK-season-near-03",
+    "LOOK-season-near-04",
+    "LOOK-season-near-05",
+    "LOOK-season-near-06"
+   ],
+   "plan": {
+    "rough": [
+     "const",
+     1.0
+    ],
+    "metal": [
+     "const",
+     0.0
+    ],
+    "alpha": [
+     "none",
+     1.0
+    ],
+    "emit": [
+     "bake",
+     null
+    ],
+    "normal": [
+     "none",
+     null
+    ]
+   },
+   "emit_strength": 1.0
+  }
+ ],
+ "textures": [
+  {
+   "atlas": "look-BR24-a00",
+   "channel": "base",
+   "file": "textures/look-BR24/look-BR24-a00-base.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "gpu_bytes_rgba8_mips": 22369621
+  },
+  {
+   "atlas": "look-BR24-a00",
+   "channel": "emit",
+   "file": "textures/look-BR24/look-BR24-a00-emit.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "gpu_bytes_rgba8_mips": 5592405
+  },
+  {
+   "atlas": "look-BR24-a01",
+   "channel": "base",
+   "file": "textures/look-BR24/look-BR24-a01-base.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "gpu_bytes_rgba8_mips": 5592405
+  },
+  {
+   "atlas": "look-BR24-a02",
+   "channel": "base",
+   "file": "textures/look-BR24/look-BR24-a02-base.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "gpu_bytes_rgba8_mips": 22369621
+  },
+  {
+   "atlas": "look-BR24-a02",
+   "channel": "emit",
+   "file": "textures/look-BR24/look-BR24-a02-emit.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "gpu_bytes_rgba8_mips": 5592405
+  }
+ ],
+ "instances": [],
+ "warnings": [],
+ "vertex_colour_objects": {},
+ "stats": {
+  "objects_exported": 53,
+  "tris": 12816,
+  "instance_tris": 0,
+  "textures": 5,
+  "texture_gpu_MB": 58.7,
+  "glb_MB": 1.77,
+  "seconds": 39.3
+ },
+ "unknown_shaders": []
+}

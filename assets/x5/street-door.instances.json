@@ -1,0 +1,308 @@
+{
+ "glb": "street-door.glb",
+ "bin": "street-door.instances.bin",
+ "sets": [
+  {
+   "node": "X6I|STREET-street-blade|STREET-proto-blade",
+   "instancer": "STREET-street-blade",
+   "prototype": "STREET-proto-blade",
+   "count": 752,
+   "proto_tris": 2,
+   "tiny_prototype": true,
+   "colour": "linear RGB; for a tiny prototype it is the colour itself (its material is white), otherwise a multiplier over the prototype's texture",
+   "trs_offset": 0,
+   "trs_layout": "per instance 10 float32: tx ty tz qx qy qz qw sx sy sz (glTF space)",
+   "colour_offset": 30080,
+   "colour_layout": "per instance 3 float32 linear RGB"
+  },
+  {
+   "node": "X6I|STREET-street-clump|STREET-proto-clump",
+   "instancer": "STREET-street-clump",
+   "prototype": "STREET-proto-clump",
+   "count": 1493,
+   "proto_tris": 20,
+   "tiny_prototype": false,
+   "colour": "linear RGB; for a tiny prototype it is the colour itself (its material is white), otherwise a multiplier over the prototype's texture",
+   "proto_texture_mean_linear": [
+    0.4161001741886139,
+    0.5116673111915588,
+    0.07697062939405441
+   ],
+   "trs_offset": 39104,
+   "trs_layout": "per instance 10 float32: tx ty tz qx qy qz qw sx sy sz (glTF space)",
+   "colour_offset": 98824,
+   "colour_layout": "per instance 3 float32 linear RGB"
+  },
+  {
+   "node": "X6I|STREET-street-flower|STREET-proto-flower",
+   "instancer": "STREET-street-flower",
+   "prototype": "STREET-proto-flower",
+   "count": 1825,
+   "proto_tris": 6,
+   "tiny_prototype": true,
+   "colour": "linear RGB; for a tiny prototype it is the colour itself (its material is white), otherwise a multiplier over the prototype's texture",
+   "trs_offset": 116740,
+   "trs_layout": "per instance 10 float32: tx ty tz qx qy qz qw sx sy sz (glTF space)",
+   "colour_offset": 189740,
+   "colour_layout": "per instance 3 float32 linear RGB"
+  },
+  {
+   "node": "X6I|STREET-street-ivy|STREET-proto-ivy",
+   "instancer": "STREET-street-ivy",
+   "prototype": "STREET-proto-ivy",
+   "count": 4056,
+   "proto_tris": 6,
+   "tiny_prototype": true,
+   "colour": "linear RGB; for a tiny prototype it is the colour itself (its material is white), otherwise a multiplier over the prototype's texture",
+   "trs_offset": 211640,
+   "trs_layout": "per instance 10 float32: tx ty tz qx qy qz qw sx sy sz (glTF space)",
+   "colour_offset": 373880,
+   "colour_layout": "per instance 3 float32 linear RGB"
+  },
+  {
+   "node": "X6I|STREET-street-leaf|STREET-proto-leaf",
+   "instancer": "STREET-street-leaf",
+   "prototype": "STREET-proto-leaf",
+   "count": 8163,
+   "proto_tris": 6,
+   "tiny_prototype": true,
+   "colour": "linear RGB; for a tiny prototype it is the colour itself (its material is white), otherwise a multiplier over the prototype's texture",
+   "trs_offset": 422552,
+   "trs_layout": "per instance 10 float32: tx ty tz qx qy qz qw sx sy sz (glTF space)",
+   "colour_offset": 749072,
+   "colour_layout": "per instance 3 float32 linear RGB"
+  },
+  {
+   "node": "X6I|STREET-street-leaf1|STREET-proto-leaf1",
+   "instancer": "STREET-street-leaf1",
+   "prototype": "STREET-proto-leaf1",
+   "count": 8153,
+   "proto_tris": 4,
+   "tiny_prototype": true,
+   "colour": "linear RGB; for a tiny prototype it is the colour itself (its material is white), otherwise a multiplier over the prototype's texture",
+   "trs_offset": 847028,
+   "trs_layout": "per instance 10 float32: tx ty tz qx qy qz qw sx sy sz (glTF space)",
+   "colour_offset": 1173148,
+   "colour_layout": "per instance 3 float32 linear RGB"
+  },
+  {
+   "node": "X6I|STREET-street-ridge|STREET-proto-ridge",
+   "instancer": "STREET-street-ridge",
+   "prototype": "STREET-proto-ridge",
+   "count": 52,
+   "proto_tris": 24,
+   "tiny_prototype": false,
+   "colour": "linear RGB; for a tiny prototype it is the colour itself (its material is white), otherwise a multiplier over the prototype's texture",
+   "proto_texture_mean_linear": [
+    0.07374048233032227,
+    0.029958248138427734,
+    0.010578086599707603
+   ],
+   "trs_offset": 1270984,
+   "trs_layout": "per instance 10 float32: tx ty tz qx qy qz qw sx sy sz (glTF space)",
+   "colour_offset": 1273064,
+   "colour_layout": "per instance 3 float32 linear RGB"
+  },
+  {
+   "node": "X6I|STREET-street-ridge1|STREET-proto-ridge1",
+   "instancer": "STREET-street-ridge1",
+   "prototype": "STREET-proto-ridge1",
+   "count": 52,
+   "proto_tris": 24,
+   "tiny_prototype": false,
+   "colour": "linear RGB; for a tiny prototype it is the colour itself (its material is white), otherwise a multiplier over the prototype's texture",
+   "proto_texture_mean_linear": [
+    0.11285138130187988,
+    0.04576895758509636,
+    0.0164285097271204
+   ],
+   "trs_offset": 1273688,
+   "trs_layout": "per instance 10 float32: tx ty tz qx qy qz qw sx sy sz (glTF space)",
+   "colour_offset": 1275768,
+   "colour_layout": "per instance 3 float32 linear RGB"
+  },
+  {
+   "node": "X6I|STREET-street-ridgef|STREET-proto-ridgef",
+   "instancer": "STREET-street-ridgef",
+   "prototype": "STREET-proto-ridgef",
+   "count": 56,
+   "proto_tris": 12,
+   "tiny_prototype": true,
+   "colour": "linear RGB; for a tiny prototype it is the colour itself (its material is white), otherwise a multiplier over the prototype's texture",
+   "trs_offset": 1276392,
+   "trs_layout": "per instance 10 float32: tx ty tz qx qy qz qw sx sy sz (glTF space)",
+   "colour_offset": 1278632,
+   "colour_layout": "per instance 3 float32 linear RGB"
+  },
+  {
+   "node": "X6I|STREET-street-sett0|STREET-proto-sett0",
+   "instancer": "STREET-street-sett0",
+   "prototype": "STREET-proto-sett0",
+   "count": 573,
+   "proto_tris": 64,
+   "tiny_prototype": false,
+   "colour": "linear RGB; for a tiny prototype it is the colour itself (its material is white), otherwise a multiplier over the prototype's texture",
+   "proto_texture_mean_linear": [
+    0.30915552377700806,
+    0.21558672189712524,
+    0.11019574105739594
+   ],
+   "trs_offset": 1279304,
+   "trs_layout": "per instance 10 float32: tx ty tz qx qy qz qw sx sy sz (glTF space)",
+   "colour_offset": 1302224,
+   "colour_layout": "per instance 3 float32 linear RGB"
+  },
+  {
+   "node": "X6I|STREET-street-sett1|STREET-proto-sett1",
+   "instancer": "STREET-street-sett1",
+   "prototype": "STREET-proto-sett1",
+   "count": 570,
+   "proto_tris": 64,
+   "tiny_prototype": false,
+   "colour": "linear RGB; for a tiny prototype it is the colour itself (its material is white), otherwise a multiplier over the prototype's texture",
+   "proto_texture_mean_linear": [
+    0.2724674344062805,
+    0.19883669912815094,
+    0.11089912801980972
+   ],
+   "trs_offset": 1309100,
+   "trs_layout": "per instance 10 float32: tx ty tz qx qy qz qw sx sy sz (glTF space)",
+   "colour_offset": 1331900,
+   "colour_layout": "per instance 3 float32 linear RGB"
+  },
+  {
+   "node": "X6I|STREET-street-sett2|STREET-proto-sett2",
+   "instancer": "STREET-street-sett2",
+   "prototype": "STREET-proto-sett2",
+   "count": 649,
+   "proto_tris": 64,
+   "tiny_prototype": false,
+   "colour": "linear RGB; for a tiny prototype it is the colour itself (its material is white), otherwise a multiplier over the prototype's texture",
+   "proto_texture_mean_linear": [
+    0.3113679587841034,
+    0.21757684648036957,
+    0.11168510466814041
+   ],
+   "trs_offset": 1338740,
+   "trs_layout": "per instance 10 float32: tx ty tz qx qy qz qw sx sy sz (glTF space)",
+   "colour_offset": 1364700,
+   "colour_layout": "per instance 3 float32 linear RGB"
+  },
+  {
+   "node": "X6I|STREET-street-sett3|STREET-proto-sett3",
+   "instancer": "STREET-street-sett3",
+   "prototype": "STREET-proto-sett3",
+   "count": 618,
+   "proto_tris": 64,
+   "tiny_prototype": false,
+   "colour": "linear RGB; for a tiny prototype it is the colour itself (its material is white), otherwise a multiplier over the prototype's texture",
+   "proto_texture_mean_linear": [
+    0.3548656105995178,
+    0.24408289790153503,
+    0.11971415579319
+   ],
+   "trs_offset": 1372488,
+   "trs_layout": "per instance 10 float32: tx ty tz qx qy qz qw sx sy sz (glTF space)",
+   "colour_offset": 1397208,
+   "colour_layout": "per instance 3 float32 linear RGB"
+  },
+  {
+   "node": "X6I|STREET-street-shingle0|STREET-proto-shingle0",
+   "instancer": "STREET-street-shingle0",
+   "prototype": "STREET-proto-shingle0",
+   "count": 789,
+   "proto_tris": 24,
+   "tiny_prototype": false,
+   "colour": "linear RGB; for a tiny prototype it is the colour itself (its material is white), otherwise a multiplier over the prototype's texture",
+   "proto_texture_mean_linear": [
+    0.09980814158916473,
+    0.05315256863832474,
+    0.021478349342942238
+   ],
+   "trs_offset": 1404624,
+   "trs_layout": "per instance 10 float32: tx ty tz qx qy qz qw sx sy sz (glTF space)",
+   "colour_offset": 1436184,
+   "colour_layout": "per instance 3 float32 linear RGB"
+  },
+  {
+   "node": "X6I|STREET-street-shingle1|STREET-proto-shingle1",
+   "instancer": "STREET-street-shingle1",
+   "prototype": "STREET-proto-shingle1",
+   "count": 778,
+   "proto_tris": 29,
+   "tiny_prototype": false,
+   "colour": "linear RGB; for a tiny prototype it is the colour itself (its material is white), otherwise a multiplier over the prototype's texture",
+   "proto_texture_mean_linear": [
+    0.19302214682102203,
+    0.08281750231981277,
+    0.028077837079763412
+   ],
+   "trs_offset": 1445652,
+   "trs_layout": "per instance 10 float32: tx ty tz qx qy qz qw sx sy sz (glTF space)",
+   "colour_offset": 1476772,
+   "colour_layout": "per instance 3 float32 linear RGB"
+  },
+  {
+   "node": "X6I|STREET-street-shingle2|STREET-proto-shingle2",
+   "instancer": "STREET-street-shingle2",
+   "prototype": "STREET-proto-shingle2",
+   "count": 773,
+   "proto_tris": 24,
+   "tiny_prototype": false,
+   "colour": "linear RGB; for a tiny prototype it is the colour itself (its material is white), otherwise a multiplier over the prototype's texture",
+   "proto_texture_mean_linear": [
+    0.1913914978504181,
+    0.08620215207338333,
+    0.029894178733229637
+   ],
+   "trs_offset": 1486108,
+   "trs_layout": "per instance 10 float32: tx ty tz qx qy qz qw sx sy sz (glTF space)",
+   "colour_offset": 1517028,
+   "colour_layout": "per instance 3 float32 linear RGB"
+  },
+  {
+   "node": "X6I|STREET-street-shingle3|STREET-proto-shingle3",
+   "instancer": "STREET-street-shingle3",
+   "prototype": "STREET-proto-shingle3",
+   "count": 796,
+   "proto_tris": 29,
+   "tiny_prototype": false,
+   "colour": "linear RGB; for a tiny prototype it is the colour itself (its material is white), otherwise a multiplier over the prototype's texture",
+   "proto_texture_mean_linear": [
+    0.14647603034973145,
+    0.06917664408683777,
+    0.025986630469560623
+   ],
+   "trs_offset": 1526304,
+   "trs_layout": "per instance 10 float32: tx ty tz qx qy qz qw sx sy sz (glTF space)",
+   "colour_offset": 1558144,
+   "colour_layout": "per instance 3 float32 linear RGB"
+  },
+  {
+   "node": "X6I|STREET-street-shinglef0|STREET-proto-shinglef0",
+   "instancer": "STREET-street-shinglef0",
+   "prototype": "STREET-proto-shinglef0",
+   "count": 587,
+   "proto_tris": 8,
+   "tiny_prototype": true,
+   "colour": "linear RGB; for a tiny prototype it is the colour itself (its material is white), otherwise a multiplier over the prototype's texture",
+   "trs_offset": 1567696,
+   "trs_layout": "per instance 10 float32: tx ty tz qx qy qz qw sx sy sz (glTF space)",
+   "colour_offset": 1591176,
+   "colour_layout": "per instance 3 float32 linear RGB"
+  },
+  {
+   "node": "X6I|STREET-street-shinglef1|STREET-proto-shinglef1",
+   "instancer": "STREET-street-shinglef1",
+   "prototype": "STREET-proto-shinglef1",
+   "count": 568,
+   "proto_tris": 8,
+   "tiny_prototype": true,
+   "colour": "linear RGB; for a tiny prototype it is the colour itself (its material is white), otherwise a multiplier over the prototype's texture",
+   "trs_offset": 1598220,
+   "trs_layout": "per instance 10 float32: tx ty tz qx qy qz qw sx sy sz (glTF space)",
+   "colour_offset": 1620940,
+   "colour_layout": "per instance 3 float32 linear RGB"
+  }
+ ]
+}

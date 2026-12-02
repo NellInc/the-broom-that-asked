@@ -1,0 +1,6292 @@
+{
+ "asset": "workshop-act2",
+ "schema": "x6-x5-export/1",
+ "blender": "5.2.0 LTS",
+ "input": {
+  "blend": "/Users/nellwatson/Documents/GitHub/AIFables/output/fable-films/X5-broom-showcase/blender/assets/workshop.blend",
+  "sha256": "4e3f1ee30240769aad8a4cedbb74d14c7c125f5ff6c24692dbb9a338e4b7902b",
+  "bytes": 27127392,
+  "collections": [
+   "ASSET-workshop-act2"
+  ]
+ },
+ "settings": {
+  "density_px_per_m": 320,
+  "atlas_max": 2048,
+  "bake_samples": 8,
+  "margin_px": 8,
+  "density_used_px_per_m": 320
+ },
+ "axis": "glTF Y up: Blender (x, y, z) -> glTF (x, z, -y). At the three.js scene root the glb sits where X6's WORLD group (rotation.x = -PI/2) puts Blender coordinates; inside WORLD wrap it in a group with rotation.x = +PI/2.",
+ "exclusions": [
+  {
+   "name": "COL-SET-fire-basket",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-SET-fire-crane",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-SET-fire-flames",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-SET-floor-lathe-shavings-a",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-SET-floor-lathe-shavings-b",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-SET-floor-lathe-shavings-c",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-SET-floor-sawdust",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-SET-floor-warmstones",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-SET-kettle-hung",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-SET-lathe-flywheel-disc",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-SET-lathe-headstock",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-SET-lathe-hinge-rail",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-SET-lathe-legs-head",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-SET-lathe-legs-tail",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-SET-lathe-rails",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-SET-lathe-tailstock",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-SET-lathe-toolrest",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-SET-lathe-treadle-top",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-SET-lathe-work-hull",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-SET-plane-board",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-SET-plane-hand",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-SET-plank",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-SET-warmstones-face",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "SET-fire-light-core",
+   "type": "LIGHT",
+   "reason": "light: in the sidecar's 'lights' list (the glb carries no lights)"
+  },
+  {
+   "name": "SET-fire-light-glow",
+   "type": "LIGHT",
+   "reason": "light: in the sidecar's 'lights' list (the glb carries no lights)"
+  },
+  {
+   "name": "SET-fire-light-side",
+   "type": "LIGHT",
+   "reason": "light: in the sidecar's 'lights' list (the glb carries no lights)"
+  },
+  {
+   "name": "SET-fire-light-spill",
+   "type": "LIGHT",
+   "reason": "light: in the sidecar's 'lights' list (the glb carries no lights)"
+  }
+ ],
+ "lights": [
+  {
+   "name": "SET-fire-light-core",
+   "type": "POINT",
+   "color": [
+    1.0,
+    0.30000001192092896,
+    0.05999999865889549
+   ],
+   "energy_W": 2.0,
+   "parent": null,
+   "parent_bone": null,
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     2.450000047683716
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     1.0199999809265137
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.2849999964237213
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "location_blender": [
+    2.450000047683716,
+    1.0199999809265137,
+    0.2849999964237213
+   ],
+   "radius_m": 0.04500000178813934,
+   "hidden_by_default": false,
+   "custom_props": {
+    "set_lane": "workshop-act2",
+    "set2_feature": "hearth",
+    "fire_role": "light",
+    "fire_light": "core"
+   }
+  },
+  {
+   "name": "SET-fire-light-glow",
+   "type": "POINT",
+   "color": [
+    1.0,
+    0.23999999463558197,
+    0.03500000014901161
+   ],
+   "energy_W": 0.0,
+   "parent": null,
+   "parent_bone": null,
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     2.490000009536743
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     1.0199999809265137
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.10499999672174454
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "location_blender": [
+    2.490000009536743,
+    1.0199999809265137,
+    0.10499999672174454
+   ],
+   "radius_m": 0.05000000074505806,
+   "hidden_by_default": false,
+   "custom_props": {
+    "set_lane": "workshop-act2",
+    "set2_feature": "rubble",
+    "fire_role": "light",
+    "fire_light": "glow"
+   }
+  },
+  {
+   "name": "SET-fire-light-side",
+   "type": "POINT",
+   "color": [
+    1.0,
+    0.30000001192092896,
+    0.05999999865889549
+   ],
+   "energy_W": 0.0,
+   "parent": null,
+   "parent_bone": null,
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.9800000190734863
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     1.840000033378601
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.30000001192092896
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "location_blender": [
+    1.9800000190734863,
+    1.840000033378601,
+    0.30000001192092896
+   ],
+   "radius_m": 0.15000000596046448,
+   "hidden_by_default": false,
+   "custom_props": {
+    "set_lane": "workshop-act2",
+    "set2_feature": "hearth",
+    "fire_role": "light",
+    "fire_light": "side"
+   }
+  },
+  {
+   "name": "SET-fire-light-spill",
+   "type": "AREA",
+   "color": [
+    1.0,
+    0.33000001311302185,
+    0.09000000357627869
+   ],
+   "energy_W": 1.399999976158142,
+   "parent": null,
+   "parent_bone": null,
+   "matrix_world_blender": [
+    [
+     -1.6292068494294654e-07,
+     -0.3713906407356262,
+     0.9284766912460327,
+     2.2950000762939453
+    ],
+    [
+     1.0,
+     -7.19804518212186e-08,
+     1.46678758028429e-07,
+     1.0199999809265137
+    ],
+    [
+     1.2357048717603902e-08,
+     0.9284766912460327,
+     0.3713906407356262,
+     0.3100000023841858
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "location_blender": [
+    2.2950000762939453,
+    1.0199999809265137,
+    0.3100000023841858
+   ],
+   "radius_m": 0.0,
+   "hidden_by_default": false,
+   "shape": "DISK",
+   "size": 0.3400000035762787,
+   "size_y": 0.25,
+   "custom_props": {
+    "set_lane": "workshop-act2",
+    "set2_feature": "hearth",
+    "fire_role": "light",
+    "fire_light": "spill"
+   }
+  }
+ ],
+ "nodes": {
+  "SET-fire": {
+   "type": "EMPTY",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    2.47,
+    1.02,
+    0.05
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     2.47
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     1.02
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.05
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "SET-lathe-crank-pin": {
+   "type": "EMPTY",
+   "parent": "SET-lathe-flywheel",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -2.585737,
+    0.618,
+    0.412853
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -2.585737
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.618
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.412853
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "SET-lathe-rod-foot": {
+   "type": "EMPTY",
+   "parent": "SET-lathe-rod",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -2.29,
+    0.838,
+    0.055
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -2.29
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.838
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.055
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "SET-lathe-rod-head": {
+   "type": "EMPTY",
+   "parent": "SET-lathe-rod",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -2.585737,
+    0.618,
+    0.412853
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -2.585737
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.618
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.412853
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "SET-lathe-treadle-foot": {
+   "type": "EMPTY",
+   "parent": "SET-lathe-treadle",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -2.27,
+    1.05,
+    0.07
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -2.27
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     1.05
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.07
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "SET-lathe-treadle-pin": {
+   "type": "EMPTY",
+   "parent": "SET-lathe-treadle",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -2.29,
+    0.838,
+    0.055
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -2.29
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.838
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.055
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "SET-plane-hand-grip.L": {
+   "type": "EMPTY",
+   "parent": "SET-plane-hand",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.1775,
+    2.98,
+    1.003352
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.1775
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     2.98
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     1.003352
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "SET-plane-hand-grip.R": {
+   "type": "EMPTY",
+   "parent": "SET-plane-hand",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.398,
+    2.98,
+    0.977852
+   ],
+   "matrix_world_blender": [
+    [
+     0.871152,
+     0.0,
+     -0.491013,
+     -0.398
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     2.98
+    ],
+    [
+     0.491013,
+     0.0,
+     0.871152,
+     0.977852
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "SET-plank-grip.L": {
+   "type": "EMPTY",
+   "parent": "SET-plank",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.109305,
+    2.0449,
+    0.025113
+   ],
+   "matrix_world_blender": [
+    [
+     0.927184,
+     -0.374607,
+     0.0,
+     0.109305
+    ],
+    [
+     0.374607,
+     0.927184,
+     0.0,
+     2.0449
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.025113
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "SET-plank-grip.R": {
+   "type": "EMPTY",
+   "parent": "SET-plank",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.665616,
+    2.269664,
+    0.025113
+   ],
+   "matrix_world_blender": [
+    [
+     0.927184,
+     -0.374607,
+     0.0,
+     0.665616
+    ],
+    [
+     0.374607,
+     0.927184,
+     0.0,
+     2.269664
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.025113
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "SET-rubble": {
+   "type": "EMPTY",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    2.34,
+    1.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     2.34
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "SET-ext-frame": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 86392,
+   "islands": 29,
+   "area_m2": 22.67302,
+   "camera_distance_m": 0.0,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-exterior",
+   "want_px": 2055,
+   "materials_x5": [
+    "MAT-SET2-oak"
+   ],
+   "atlas": "workshop-act2-a00",
+   "tris_export": 86392,
+   "vertex_groups": 0
+  },
+  "SET-ext-plaster": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 48620,
+   "islands": 2,
+   "area_m2": 21.86009,
+   "camera_distance_m": 0.0,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-exterior",
+   "want_px": 2017,
+   "materials_x5": [
+    "MAT-SET2-plaster"
+   ],
+   "atlas": "workshop-act2-a01",
+   "tris_export": 48620,
+   "vertex_groups": 0
+  },
+  "SET-fire-basket": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 1462,
+   "islands": 28,
+   "area_m2": 0.22748,
+   "camera_distance_m": 0.768,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-hearth",
+   "want_px": 206,
+   "materials_x5": [
+    "MAT-SET2-hearth-ash-dark",
+    "MAT-SET2-hearth-iron"
+   ],
+   "atlas": "workshop-act2-a04",
+   "tris_export": 1462,
+   "vertex_groups": 0
+  },
+  "SET-fire-crane": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 352,
+   "islands": 3,
+   "area_m2": 0.03936,
+   "camera_distance_m": 0.691,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-hearth",
+   "want_px": 86,
+   "materials_x5": [
+    "MAT-SET2-hearth-iron"
+   ],
+   "atlas": "workshop-act2-a04",
+   "tris_export": 352,
+   "vertex_groups": 0
+  },
+  "SET-fire-dogs": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 980,
+   "islands": 15,
+   "area_m2": 0.134,
+   "camera_distance_m": 0.771,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-rubble",
+   "want_px": 158,
+   "materials_x5": [
+    "MAT-SET2-rubble-ash-dark",
+    "MAT-SET2-rubble-iron"
+   ],
+   "atlas": "workshop-act2-a09",
+   "tris_export": 980,
+   "vertex_groups": 0
+  },
+  "SET-fire-ember-0": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    0.75,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    2.47,
+    1.02,
+    0.117
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     2.47
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     1.02
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.117
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 1920,
+   "islands": 10,
+   "area_m2": 0.034,
+   "camera_distance_m": 0.834,
+   "density_weight": 1.0,
+   "cls": "opaque+emit",
+   "feature": "SET2-hearth",
+   "want_px": 80,
+   "materials_x5": [
+    "MAT-SET2-ember"
+   ],
+   "atlas": "workshop-act2-a05",
+   "tris_export": 1920,
+   "vertex_groups": 0
+  },
+  "SET-fire-ember-1": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    0.75,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    2.47,
+    1.02,
+    0.117
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     2.47
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     1.02
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.117
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 1728,
+   "islands": 9,
+   "area_m2": 0.0317,
+   "camera_distance_m": 0.811,
+   "density_weight": 1.0,
+   "cls": "opaque+emit",
+   "feature": "SET2-hearth",
+   "want_px": 77,
+   "materials_x5": [
+    "MAT-SET2-ember"
+   ],
+   "atlas": "workshop-act2-a05",
+   "tris_export": 1728,
+   "vertex_groups": 0
+  },
+  "SET-fire-ember-2": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    0.75,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    2.47,
+    1.02,
+    0.117
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     2.47
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     1.02
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.117
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 3072,
+   "islands": 16,
+   "area_m2": 0.06245,
+   "camera_distance_m": 0.816,
+   "density_weight": 1.0,
+   "cls": "opaque+emit",
+   "feature": "SET2-hearth",
+   "want_px": 108,
+   "materials_x5": [
+    "MAT-SET2-ember"
+   ],
+   "atlas": "workshop-act2-a05",
+   "tris_export": 3072,
+   "vertex_groups": 0
+  },
+  "SET-fire-ember-3": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    0.75,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    2.47,
+    1.02,
+    0.117
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     2.47
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     1.02
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.117
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 2688,
+   "islands": 14,
+   "area_m2": 0.0438,
+   "camera_distance_m": 0.819,
+   "density_weight": 1.0,
+   "cls": "opaque+emit",
+   "feature": "SET2-hearth",
+   "want_px": 90,
+   "materials_x5": [
+    "MAT-SET2-ember"
+   ],
+   "atlas": "workshop-act2-a05",
+   "tris_export": 2688,
+   "vertex_groups": 0
+  },
+  "SET-fire-ember-4": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    0.75,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    2.47,
+    1.02,
+    0.117
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     2.47
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     1.02
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.117
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 3264,
+   "islands": 17,
+   "area_m2": 0.06264,
+   "camera_distance_m": 0.847,
+   "density_weight": 1.0,
+   "cls": "opaque+emit",
+   "feature": "SET2-hearth",
+   "want_px": 108,
+   "materials_x5": [
+    "MAT-SET2-ember"
+   ],
+   "atlas": "workshop-act2-a05",
+   "tris_export": 3264,
+   "vertex_groups": 0
+  },
+  "SET-fire-flame-0": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    2.458,
+    1.008,
+    0.183163
+   ],
+   "matrix_world_blender": [
+    [
+     -0.094809,
+     0.995495,
+     0.0,
+     2.458
+    ],
+    [
+     -0.995495,
+     -0.094809,
+     0.0,
+     1.008
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.183163
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 240,
+   "islands": 1,
+   "area_m2": 0.00568,
+   "camera_distance_m": 0.831,
+   "density_weight": 1.0,
+   "cls": "blend+emit",
+   "feature": "SET2-hearth",
+   "want_px": 33,
+   "materials_x5": [
+    "MAT-SET2-flame"
+   ],
+   "atlas": "workshop-act2-a03",
+   "tris_export": 240,
+   "shape_keys": [
+    "Basis",
+    "lean",
+    "sway",
+    "lick",
+    "wave"
+   ],
+   "vertex_groups": 0
+  },
+  "SET-fire-flame-1": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    2.484,
+    1.068,
+    0.177122
+   ],
+   "matrix_world_blender": [
+    [
+     -0.423569,
+     0.905864,
+     0.0,
+     2.484
+    ],
+    [
+     -0.905864,
+     -0.423569,
+     0.0,
+     1.068
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.177122
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 240,
+   "islands": 1,
+   "area_m2": 0.00397,
+   "camera_distance_m": 0.868,
+   "density_weight": 1.0,
+   "cls": "blend+emit",
+   "feature": "SET2-hearth",
+   "want_px": 27,
+   "materials_x5": [
+    "MAT-SET2-flame"
+   ],
+   "atlas": "workshop-act2-a03",
+   "tris_export": 240,
+   "shape_keys": [
+    "Basis",
+    "lean",
+    "sway",
+    "lick",
+    "wave"
+   ],
+   "vertex_groups": 0
+  },
+  "SET-fire-flame-2": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    2.45,
+    0.95,
+    0.168418
+   ],
+   "matrix_world_blender": [
+    [
+     -0.8105,
+     -0.585739,
+     0.0,
+     2.45
+    ],
+    [
+     0.585739,
+     -0.8105,
+     0.0,
+     0.95
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.168418
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 240,
+   "islands": 1,
+   "area_m2": 0.00354,
+   "camera_distance_m": 0.826,
+   "density_weight": 1.0,
+   "cls": "blend+emit",
+   "feature": "SET2-hearth",
+   "want_px": 26,
+   "materials_x5": [
+    "MAT-SET2-flame"
+   ],
+   "atlas": "workshop-act2-a03",
+   "tris_export": 240,
+   "shape_keys": [
+    "Basis",
+    "lean",
+    "sway",
+    "lick",
+    "wave"
+   ],
+   "vertex_groups": 0
+  },
+  "SET-fire-flame-3": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    2.49,
+    0.98,
+    0.176837
+   ],
+   "matrix_world_blender": [
+    [
+     -0.493725,
+     -0.869618,
+     0.0,
+     2.49
+    ],
+    [
+     0.869618,
+     -0.493725,
+     0.0,
+     0.98
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.176837
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 240,
+   "islands": 1,
+   "area_m2": 0.00539,
+   "camera_distance_m": 0.833,
+   "density_weight": 1.0,
+   "cls": "blend+emit",
+   "feature": "SET2-hearth",
+   "want_px": 32,
+   "materials_x5": [
+    "MAT-SET2-flame"
+   ],
+   "atlas": "workshop-act2-a03",
+   "tris_export": 240,
+   "shape_keys": [
+    "Basis",
+    "lean",
+    "sway",
+    "lick",
+    "wave"
+   ],
+   "vertex_groups": 0
+  },
+  "SET-fire-flame-4": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    2.44,
+    1.05,
+    0.17352
+   ],
+   "matrix_world_blender": [
+    [
+     -0.888155,
+     0.459544,
+     0.0,
+     2.44
+    ],
+    [
+     -0.459544,
+     -0.888155,
+     0.0,
+     1.05
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.17352
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 240,
+   "islands": 1,
+   "area_m2": 0.00282,
+   "camera_distance_m": 0.83,
+   "density_weight": 1.0,
+   "cls": "blend+emit",
+   "feature": "SET2-hearth",
+   "want_px": 23,
+   "materials_x5": [
+    "MAT-SET2-flame"
+   ],
+   "atlas": "workshop-act2-a03",
+   "tris_export": 240,
+   "shape_keys": [
+    "Basis",
+    "lean",
+    "sway",
+    "lick",
+    "wave"
+   ],
+   "vertex_groups": 0
+  },
+  "SET-fire-flame-5": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    2.47,
+    1.115,
+    0.161977
+   ],
+   "matrix_world_blender": [
+    [
+     -0.370944,
+     0.928655,
+     0.0,
+     2.47
+    ],
+    [
+     -0.928655,
+     -0.370944,
+     0.0,
+     1.115
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.161977
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 240,
+   "islands": 1,
+   "area_m2": 0.0029,
+   "camera_distance_m": 0.875,
+   "density_weight": 1.0,
+   "cls": "blend+emit",
+   "feature": "SET2-hearth",
+   "want_px": 23,
+   "materials_x5": [
+    "MAT-SET2-flame"
+   ],
+   "atlas": "workshop-act2-a03",
+   "tris_export": 240,
+   "shape_keys": [
+    "Basis",
+    "lean",
+    "sway",
+    "lick",
+    "wave"
+   ],
+   "vertex_groups": 0
+  },
+  "SET-fire-flame-6": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    2.5,
+    1.035,
+    0.175242
+   ],
+   "matrix_world_blender": [
+    [
+     -0.755012,
+     0.655711,
+     0.0,
+     2.5
+    ],
+    [
+     -0.655711,
+     -0.755012,
+     0.0,
+     1.035
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.175242
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 240,
+   "islands": 1,
+   "area_m2": 0.00399,
+   "camera_distance_m": 0.869,
+   "density_weight": 1.0,
+   "cls": "blend+emit",
+   "feature": "SET2-hearth",
+   "want_px": 27,
+   "materials_x5": [
+    "MAT-SET2-flame"
+   ],
+   "atlas": "workshop-act2-a03",
+   "tris_export": 240,
+   "shape_keys": [
+    "Basis",
+    "lean",
+    "sway",
+    "lick",
+    "wave"
+   ],
+   "vertex_groups": 0
+  },
+  "SET-fire-flame-7": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    2.462,
+    0.915,
+    0.156222
+   ],
+   "matrix_world_blender": [
+    [
+     -0.353992,
+     -0.935249,
+     0.0,
+     2.462
+    ],
+    [
+     0.935249,
+     -0.353992,
+     0.0,
+     0.915
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.156222
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 240,
+   "islands": 1,
+   "area_m2": 0.00219,
+   "camera_distance_m": 0.862,
+   "density_weight": 1.0,
+   "cls": "blend+emit",
+   "feature": "SET2-hearth",
+   "want_px": 20,
+   "materials_x5": [
+    "MAT-SET2-flame"
+   ],
+   "atlas": "workshop-act2-a03",
+   "tris_export": 240,
+   "shape_keys": [
+    "Basis",
+    "lean",
+    "sway",
+    "lick",
+    "wave"
+   ],
+   "vertex_groups": 0
+  },
+  "SET-fire-flame-8": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    2.482,
+    1.138,
+    0.14801
+   ],
+   "matrix_world_blender": [
+    [
+     0.314403,
+     0.94929,
+     0.0,
+     2.482
+    ],
+    [
+     -0.94929,
+     0.314403,
+     0.0,
+     1.138
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.14801
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 240,
+   "islands": 1,
+   "area_m2": 0.00176,
+   "camera_distance_m": 0.902,
+   "density_weight": 1.0,
+   "cls": "blend+emit",
+   "feature": "SET2-hearth",
+   "want_px": 18,
+   "materials_x5": [
+    "MAT-SET2-flame"
+   ],
+   "atlas": "workshop-act2-a03",
+   "tris_export": 240,
+   "shape_keys": [
+    "Basis",
+    "lean",
+    "sway",
+    "lick",
+    "wave"
+   ],
+   "vertex_groups": 0
+  },
+  "SET-fire-log-0": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    0.4,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    2.522,
+    1.0265,
+    0.189
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     2.522
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     1.0265
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.189
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 276,
+   "islands": 1,
+   "area_m2": 0.05183,
+   "camera_distance_m": 0.907,
+   "density_weight": 1.0,
+   "cls": "opaque+emit",
+   "feature": "SET2-hearth",
+   "want_px": 98,
+   "materials_x5": [
+    "MAT-SET2-ember-log"
+   ],
+   "atlas": "workshop-act2-a05",
+   "tris_export": 276,
+   "vertex_groups": 0
+  },
+  "SET-fire-log-1": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    0.4,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    2.469,
+    1.0025,
+    0.2
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     2.469
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     1.0025
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.2
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 276,
+   "islands": 1,
+   "area_m2": 0.03304,
+   "camera_distance_m": 0.838,
+   "density_weight": 1.0,
+   "cls": "opaque+emit",
+   "feature": "SET2-hearth",
+   "want_px": 78,
+   "materials_x5": [
+    "MAT-SET2-ember-log"
+   ],
+   "atlas": "workshop-act2-a05",
+   "tris_export": 276,
+   "vertex_groups": 0
+  },
+  "SET-fire-log-2": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    0.4,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    2.492,
+    1.076,
+    0.232
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     2.492
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     1.076
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.232
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 276,
+   "islands": 1,
+   "area_m2": 0.02555,
+   "camera_distance_m": 0.849,
+   "density_weight": 1.0,
+   "cls": "opaque+emit",
+   "feature": "SET2-hearth",
+   "want_px": 69,
+   "materials_x5": [
+    "MAT-SET2-ember-log"
+   ],
+   "atlas": "workshop-act2-a05",
+   "tris_export": 276,
+   "vertex_groups": 0
+  },
+  "SET-frost-glass": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    0.25,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 2352,
+   "islands": 6,
+   "area_m2": 0.5852,
+   "camera_distance_m": 0.841,
+   "density_weight": 1.0,
+   "cls": "blend+emit",
+   "feature": "SET2-frost",
+   "want_px": 330,
+   "materials_x5": [
+    "MAT-SET2-frost"
+   ],
+   "atlas": "workshop-act2-a02",
+   "tris_export": 2352,
+   "vertex_groups": 0
+  },
+  "SET-kettle-hung": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 2142,
+   "islands": 7,
+   "area_m2": 0.11393,
+   "camera_distance_m": 0.592,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-hearth",
+   "want_px": 146,
+   "materials_x5": [
+    "MAT-SET2-castiron",
+    "MAT-SET2-hearth-iron",
+    "MAT-SET2-soot"
+   ],
+   "atlas": "workshop-act2-a04",
+   "tris_export": 2142,
+   "vertex_groups": 0
+  },
+  "SET-lathe-belt": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 1280,
+   "islands": 1,
+   "area_m2": 0.10265,
+   "camera_distance_m": 0.445,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-lathe",
+   "want_px": 138,
+   "materials_x5": [
+    "MAT-SET2-lathe-leather"
+   ],
+   "atlas": "workshop-act2-a06",
+   "tris_export": 1280,
+   "vertex_groups": 0
+  },
+  "SET-lathe-flywheel": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -2.62,
+    0.567,
+    0.42
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -2.62
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.567
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.42
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 4360,
+   "islands": 17,
+   "area_m2": 0.48399,
+   "camera_distance_m": 0.83,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-lathe",
+   "want_px": 300,
+   "materials_x5": [
+    "MAT-SET2-lathe-castiron",
+    "MAT-SET2-lathe-iron",
+    "MAT-SET2-lathe-lathe"
+   ],
+   "atlas": "workshop-act2-a06",
+   "tris_export": 4360,
+   "vertex_groups": 0
+  },
+  "SET-lathe-frame": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 16800,
+   "islands": 49,
+   "area_m2": 2.15605,
+   "camera_distance_m": 0.44,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-lathe",
+   "want_px": 634,
+   "materials_x5": [
+    "MAT-SET2-lathe-iron",
+    "MAT-SET2-lathe-lathe",
+    "MAT-SET2-lathe-oak"
+   ],
+   "atlas": "workshop-act2-a06",
+   "tris_export": 16800,
+   "vertex_groups": 0
+  },
+  "SET-lathe-rod": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -2.585737,
+    0.618,
+    0.412853
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -2.585737
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.618
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.412853
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 392,
+   "islands": 5,
+   "area_m2": 0.03045,
+   "camera_distance_m": 1.153,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-lathe",
+   "want_px": 75,
+   "materials_x5": [
+    "MAT-SET2-lathe-iron",
+    "MAT-SET2-lathe-lathe"
+   ],
+   "atlas": "workshop-act2-a06",
+   "tris_export": 392,
+   "vertex_groups": 0
+  },
+  "SET-lathe-shavings": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 29260,
+   "islands": 89,
+   "area_m2": 0.51567,
+   "camera_distance_m": 1.495,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-lathe",
+   "want_px": 310,
+   "materials_x5": [
+    "MAT-SET2-lathe-beech",
+    "MAT-SET2-lathe-shaving"
+   ],
+   "atlas": "workshop-act2-a06",
+   "tris_export": 29260,
+   "vertex_groups": 0
+  },
+  "SET-lathe-spindle": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -2.62,
+    1.05,
+    1.02
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -2.62
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     1.05
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     1.02
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 2708,
+   "islands": 14,
+   "area_m2": 0.27583,
+   "camera_distance_m": 0.471,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-lathe",
+   "want_px": 227,
+   "materials_x5": [
+    "MAT-SET2-lathe-bark",
+    "MAT-SET2-lathe-beech",
+    "MAT-SET2-lathe-iron",
+    "MAT-SET2-lathe-oak"
+   ],
+   "atlas": "workshop-act2-a06",
+   "tris_export": 2708,
+   "vertex_groups": 0
+  },
+  "SET-lathe-treadle": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -2.57,
+    1.05,
+    0.055
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -2.57
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     1.05
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.055
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 1128,
+   "islands": 7,
+   "area_m2": 0.3684,
+   "camera_distance_m": 1.518,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-lathe",
+   "want_px": 262,
+   "materials_x5": [
+    "MAT-SET2-lathe-iron",
+    "MAT-SET2-lathe-lathe"
+   ],
+   "atlas": "workshop-act2-a06",
+   "tris_export": 1128,
+   "vertex_groups": 0
+  },
+  "SET-plane-board": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.4325,
+    2.98,
+    0.873852
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.4325
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     2.98
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.873852
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 748,
+   "islands": 1,
+   "area_m2": 0.31181,
+   "camera_distance_m": 0.528,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-plane",
+   "want_px": 241,
+   "materials_x5": [
+    "MAT-SET2-plane-pine"
+   ],
+   "atlas": "workshop-act2-a07",
+   "tris_export": 748,
+   "vertex_groups": 0
+  },
+  "SET-plane-curl-0-0": {
+   "type": "MESH",
+   "parent": "SET-plane-hand",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": true,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.3,
+    2.98,
+    0.888852
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.3
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     2.98
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.888852
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 132,
+   "islands": 1,
+   "area_m2": 0.00347,
+   "camera_distance_m": 0.945,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-plane",
+   "want_px": 25,
+   "materials_x5": [
+    "MAT-SET2-plane-shaving"
+   ],
+   "atlas": "workshop-act2-a07",
+   "tris_export": 132,
+   "vertex_groups": 0
+  },
+  "SET-plane-curl-0-1": {
+   "type": "MESH",
+   "parent": "SET-plane-hand",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": true,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.3,
+    2.98,
+    0.888852
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.3
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     2.98
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.888852
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 244,
+   "islands": 1,
+   "area_m2": 0.00575,
+   "camera_distance_m": 0.939,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-plane",
+   "want_px": 33,
+   "materials_x5": [
+    "MAT-SET2-plane-shaving"
+   ],
+   "atlas": "workshop-act2-a07",
+   "tris_export": 244,
+   "vertex_groups": 0
+  },
+  "SET-plane-curl-0-2": {
+   "type": "MESH",
+   "parent": "SET-plane-hand",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": true,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.3,
+    2.98,
+    0.888852
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.3
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     2.98
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.888852
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 356,
+   "islands": 1,
+   "area_m2": 0.00846,
+   "camera_distance_m": 0.933,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-plane",
+   "want_px": 40,
+   "materials_x5": [
+    "MAT-SET2-plane-shaving"
+   ],
+   "atlas": "workshop-act2-a07",
+   "tris_export": 356,
+   "vertex_groups": 0
+  },
+  "SET-plane-curl-0-3": {
+   "type": "MESH",
+   "parent": "SET-plane-hand",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": true,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.3,
+    2.98,
+    0.888852
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.3
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     2.98
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.888852
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 460,
+   "islands": 1,
+   "area_m2": 0.01159,
+   "camera_distance_m": 0.927,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-plane",
+   "want_px": 46,
+   "materials_x5": [
+    "MAT-SET2-plane-shaving"
+   ],
+   "atlas": "workshop-act2-a07",
+   "tris_export": 460,
+   "vertex_groups": 0
+  },
+  "SET-plane-curl-0-4": {
+   "type": "MESH",
+   "parent": "SET-plane-hand",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": true,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.3,
+    2.98,
+    0.888852
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.3
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     2.98
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.888852
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 572,
+   "islands": 1,
+   "area_m2": 0.01515,
+   "camera_distance_m": 0.921,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-plane",
+   "want_px": 53,
+   "materials_x5": [
+    "MAT-SET2-plane-shaving"
+   ],
+   "atlas": "workshop-act2-a07",
+   "tris_export": 572,
+   "vertex_groups": 0
+  },
+  "SET-plane-curl-0-5": {
+   "type": "MESH",
+   "parent": "SET-plane-hand",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": true,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.3,
+    2.98,
+    0.888852
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.3
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     2.98
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.888852
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 684,
+   "islands": 1,
+   "area_m2": 0.01914,
+   "camera_distance_m": 0.915,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-plane",
+   "want_px": 60,
+   "materials_x5": [
+    "MAT-SET2-plane-shaving"
+   ],
+   "atlas": "workshop-act2-a07",
+   "tris_export": 684,
+   "vertex_groups": 0
+  },
+  "SET-plane-curl-0-rest": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": true,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.3,
+    2.98,
+    0.888852
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.3
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     2.98
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.888852
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 684,
+   "islands": 1,
+   "area_m2": 0.01914,
+   "camera_distance_m": 0.915,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-plane",
+   "want_px": 60,
+   "materials_x5": [
+    "MAT-SET2-plane-shaving"
+   ],
+   "atlas": "workshop-act2-a07",
+   "tris_export": 684,
+   "vertex_groups": 0
+  },
+  "SET-plane-curl-1-0": {
+   "type": "MESH",
+   "parent": "SET-plane-hand",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": true,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.3,
+    2.98,
+    0.888852
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.3
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     2.98
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.888852
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 132,
+   "islands": 1,
+   "area_m2": 0.00335,
+   "camera_distance_m": 0.942,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-plane",
+   "want_px": 25,
+   "materials_x5": [
+    "MAT-SET2-plane-shaving"
+   ],
+   "atlas": "workshop-act2-a07",
+   "tris_export": 132,
+   "vertex_groups": 0
+  },
+  "SET-plane-curl-1-1": {
+   "type": "MESH",
+   "parent": "SET-plane-hand",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": true,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.3,
+    2.98,
+    0.888852
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.3
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     2.98
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.888852
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 236,
+   "islands": 1,
+   "area_m2": 0.00552,
+   "camera_distance_m": 0.935,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-plane",
+   "want_px": 32,
+   "materials_x5": [
+    "MAT-SET2-plane-shaving"
+   ],
+   "atlas": "workshop-act2-a07",
+   "tris_export": 236,
+   "vertex_groups": 0
+  },
+  "SET-plane-curl-1-2": {
+   "type": "MESH",
+   "parent": "SET-plane-hand",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": true,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.3,
+    2.98,
+    0.888852
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.3
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     2.98
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.888852
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 348,
+   "islands": 1,
+   "area_m2": 0.00811,
+   "camera_distance_m": 0.929,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-plane",
+   "want_px": 39,
+   "materials_x5": [
+    "MAT-SET2-plane-shaving"
+   ],
+   "atlas": "workshop-act2-a07",
+   "tris_export": 348,
+   "vertex_groups": 0
+  },
+  "SET-plane-curl-1-3": {
+   "type": "MESH",
+   "parent": "SET-plane-hand",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": true,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.3,
+    2.98,
+    0.888852
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.3
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     2.98
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.888852
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 452,
+   "islands": 1,
+   "area_m2": 0.01112,
+   "camera_distance_m": 0.923,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-plane",
+   "want_px": 46,
+   "materials_x5": [
+    "MAT-SET2-plane-shaving"
+   ],
+   "atlas": "workshop-act2-a07",
+   "tris_export": 452,
+   "vertex_groups": 0
+  },
+  "SET-plane-curl-1-4": {
+   "type": "MESH",
+   "parent": "SET-plane-hand",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": true,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.3,
+    2.98,
+    0.888852
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.3
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     2.98
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.888852
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 556,
+   "islands": 1,
+   "area_m2": 0.01454,
+   "camera_distance_m": 0.917,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-plane",
+   "want_px": 52,
+   "materials_x5": [
+    "MAT-SET2-plane-shaving"
+   ],
+   "atlas": "workshop-act2-a07",
+   "tris_export": 556,
+   "vertex_groups": 0
+  },
+  "SET-plane-curl-1-5": {
+   "type": "MESH",
+   "parent": "SET-plane-hand",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": true,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.3,
+    2.98,
+    0.888852
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.3
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     2.98
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.888852
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 668,
+   "islands": 1,
+   "area_m2": 0.01838,
+   "camera_distance_m": 0.911,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-plane",
+   "want_px": 58,
+   "materials_x5": [
+    "MAT-SET2-plane-shaving"
+   ],
+   "atlas": "workshop-act2-a07",
+   "tris_export": 668,
+   "vertex_groups": 0
+  },
+  "SET-plane-curl-1-rest": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": true,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.3,
+    2.98,
+    0.888852
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.3
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     2.98
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.888852
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 668,
+   "islands": 1,
+   "area_m2": 0.01838,
+   "camera_distance_m": 0.911,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-plane",
+   "want_px": 58,
+   "materials_x5": [
+    "MAT-SET2-plane-shaving"
+   ],
+   "atlas": "workshop-act2-a07",
+   "tris_export": 668,
+   "vertex_groups": 0
+  },
+  "SET-plane-curl-2-0": {
+   "type": "MESH",
+   "parent": "SET-plane-hand",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": true,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.3,
+    2.98,
+    0.888852
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.3
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     2.98
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.888852
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 132,
+   "islands": 1,
+   "area_m2": 0.00352,
+   "camera_distance_m": 0.943,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-plane",
+   "want_px": 26,
+   "materials_x5": [
+    "MAT-SET2-plane-shaving"
+   ],
+   "atlas": "workshop-act2-a07",
+   "tris_export": 132,
+   "vertex_groups": 0
+  },
+  "SET-plane-curl-2-1": {
+   "type": "MESH",
+   "parent": "SET-plane-hand",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": true,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.3,
+    2.98,
+    0.888852
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.3
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     2.98
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.888852
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 236,
+   "islands": 1,
+   "area_m2": 0.0058,
+   "camera_distance_m": 0.936,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-plane",
+   "want_px": 33,
+   "materials_x5": [
+    "MAT-SET2-plane-shaving"
+   ],
+   "atlas": "workshop-act2-a07",
+   "tris_export": 236,
+   "vertex_groups": 0
+  },
+  "SET-plane-curl-2-2": {
+   "type": "MESH",
+   "parent": "SET-plane-hand",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": true,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.3,
+    2.98,
+    0.888852
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.3
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     2.98
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.888852
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 348,
+   "islands": 1,
+   "area_m2": 0.00848,
+   "camera_distance_m": 0.93,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-plane",
+   "want_px": 40,
+   "materials_x5": [
+    "MAT-SET2-plane-shaving"
+   ],
+   "atlas": "workshop-act2-a07",
+   "tris_export": 348,
+   "vertex_groups": 0
+  },
+  "SET-plane-curl-2-3": {
+   "type": "MESH",
+   "parent": "SET-plane-hand",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": true,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.3,
+    2.98,
+    0.888852
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.3
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     2.98
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.888852
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 452,
+   "islands": 1,
+   "area_m2": 0.01155,
+   "camera_distance_m": 0.923,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-plane",
+   "want_px": 46,
+   "materials_x5": [
+    "MAT-SET2-plane-shaving"
+   ],
+   "atlas": "workshop-act2-a07",
+   "tris_export": 452,
+   "vertex_groups": 0
+  },
+  "SET-plane-curl-2-4": {
+   "type": "MESH",
+   "parent": "SET-plane-hand",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": true,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.3,
+    2.98,
+    0.888852
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.3
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     2.98
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.888852
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 556,
+   "islands": 1,
+   "area_m2": 0.01503,
+   "camera_distance_m": 0.917,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-plane",
+   "want_px": 53,
+   "materials_x5": [
+    "MAT-SET2-plane-shaving"
+   ],
+   "atlas": "workshop-act2-a07",
+   "tris_export": 556,
+   "vertex_groups": 0
+  },
+  "SET-plane-curl-2-5": {
+   "type": "MESH",
+   "parent": "SET-plane-hand",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": true,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.3,
+    2.98,
+    0.888852
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.3
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     2.98
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.888852
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 668,
+   "islands": 1,
+   "area_m2": 0.01891,
+   "camera_distance_m": 0.912,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-plane",
+   "want_px": 59,
+   "materials_x5": [
+    "MAT-SET2-plane-shaving"
+   ],
+   "atlas": "workshop-act2-a07",
+   "tris_export": 668,
+   "vertex_groups": 0
+  },
+  "SET-plane-curl-2-rest": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": true,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.3,
+    2.98,
+    0.888852
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.3
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     2.98
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.888852
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 668,
+   "islands": 1,
+   "area_m2": 0.01891,
+   "camera_distance_m": 0.912,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-plane",
+   "want_px": 59,
+   "materials_x5": [
+    "MAT-SET2-plane-shaving"
+   ],
+   "atlas": "workshop-act2-a07",
+   "tris_export": 668,
+   "vertex_groups": 0
+  },
+  "SET-plane-curl-3-0": {
+   "type": "MESH",
+   "parent": "SET-plane-hand",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": true,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.3,
+    2.98,
+    0.888852
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.3
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     2.98
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.888852
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 132,
+   "islands": 1,
+   "area_m2": 0.00338,
+   "camera_distance_m": 0.949,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-plane",
+   "want_px": 25,
+   "materials_x5": [
+    "MAT-SET2-plane-shaving"
+   ],
+   "atlas": "workshop-act2-a07",
+   "tris_export": 132,
+   "vertex_groups": 0
+  },
+  "SET-plane-curl-3-1": {
+   "type": "MESH",
+   "parent": "SET-plane-hand",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": true,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.3,
+    2.98,
+    0.888852
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.3
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     2.98
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.888852
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 236,
+   "islands": 1,
+   "area_m2": 0.00545,
+   "camera_distance_m": 0.942,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-plane",
+   "want_px": 32,
+   "materials_x5": [
+    "MAT-SET2-plane-shaving"
+   ],
+   "atlas": "workshop-act2-a07",
+   "tris_export": 236,
+   "vertex_groups": 0
+  },
+  "SET-plane-curl-3-2": {
+   "type": "MESH",
+   "parent": "SET-plane-hand",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": true,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.3,
+    2.98,
+    0.888852
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.3
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     2.98
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.888852
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 340,
+   "islands": 1,
+   "area_m2": 0.00792,
+   "camera_distance_m": 0.935,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-plane",
+   "want_px": 38,
+   "materials_x5": [
+    "MAT-SET2-plane-shaving"
+   ],
+   "atlas": "workshop-act2-a07",
+   "tris_export": 340,
+   "vertex_groups": 0
+  },
+  "SET-plane-curl-3-3": {
+   "type": "MESH",
+   "parent": "SET-plane-hand",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": true,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.3,
+    2.98,
+    0.888852
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.3
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     2.98
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.888852
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 452,
+   "islands": 1,
+   "area_m2": 0.01077,
+   "camera_distance_m": 0.93,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-plane",
+   "want_px": 45,
+   "materials_x5": [
+    "MAT-SET2-plane-shaving"
+   ],
+   "atlas": "workshop-act2-a07",
+   "tris_export": 452,
+   "vertex_groups": 0
+  },
+  "SET-plane-curl-3-4": {
+   "type": "MESH",
+   "parent": "SET-plane-hand",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": true,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.3,
+    2.98,
+    0.888852
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.3
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     2.98
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.888852
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 556,
+   "islands": 1,
+   "area_m2": 0.01402,
+   "camera_distance_m": 0.925,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-plane",
+   "want_px": 51,
+   "materials_x5": [
+    "MAT-SET2-plane-shaving"
+   ],
+   "atlas": "workshop-act2-a07",
+   "tris_export": 556,
+   "vertex_groups": 0
+  },
+  "SET-plane-curl-3-5": {
+   "type": "MESH",
+   "parent": "SET-plane-hand",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": true,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.3,
+    2.98,
+    0.888852
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.3
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     2.98
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.888852
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 660,
+   "islands": 1,
+   "area_m2": 0.01764,
+   "camera_distance_m": 0.92,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-plane",
+   "want_px": 57,
+   "materials_x5": [
+    "MAT-SET2-plane-shaving"
+   ],
+   "atlas": "workshop-act2-a07",
+   "tris_export": 660,
+   "vertex_groups": 0
+  },
+  "SET-plane-curl-3-rest": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": true,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.3,
+    2.98,
+    0.888852
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.3
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     2.98
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.888852
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 660,
+   "islands": 1,
+   "area_m2": 0.01764,
+   "camera_distance_m": 0.92,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-plane",
+   "want_px": 57,
+   "materials_x5": [
+    "MAT-SET2-plane-shaving"
+   ],
+   "atlas": "workshop-act2-a07",
+   "tris_export": 660,
+   "vertex_groups": 0
+  },
+  "SET-plane-hand": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.3,
+    2.98,
+    0.888852
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.3
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     2.98
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.888852
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 1556,
+   "islands": 12,
+   "area_m2": 0.12729,
+   "camera_distance_m": 0.85,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-plane",
+   "want_px": 154,
+   "materials_x5": [
+    "MAT-SET2-plane-beech",
+    "MAT-SET2-plane-iron",
+    "MAT-SET2-plane-oak",
+    "MAT-SET2-plane-rosewood",
+    "MAT-SET2-plane-steel"
+   ],
+   "atlas": "workshop-act2-a07",
+   "tris_export": 1556,
+   "vertex_groups": 0
+  },
+  "SET-plane-shavings-earlier": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": true,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 4348,
+   "islands": 9,
+   "area_m2": 0.10651,
+   "camera_distance_m": 0.606,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-plane",
+   "want_px": 141,
+   "materials_x5": [
+    "MAT-SET2-plane-shaving"
+   ],
+   "atlas": "workshop-act2-a07",
+   "tris_export": 4348,
+   "vertex_groups": 0
+  },
+  "SET-plank": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.35,
+    2.25,
+    0.025113
+   ],
+   "matrix_world_blender": [
+    [
+     0.927184,
+     -0.374607,
+     0.0,
+     0.35
+    ],
+    [
+     0.374607,
+     0.927184,
+     0.0,
+     2.25
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.025113
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 2228,
+   "islands": 1,
+   "area_m2": 0.89869,
+   "camera_distance_m": 0.623,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-plank",
+   "want_px": 409,
+   "materials_x5": [
+    "MAT-SET2-plank-pine"
+   ],
+   "atlas": "workshop-act2-a08",
+   "tris_export": 2228,
+   "vertex_groups": 0
+  },
+  "SET-rubble-breast": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 116438,
+   "islands": 2,
+   "area_m2": 7.73937,
+   "camera_distance_m": 0.543,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-rubble",
+   "want_px": 1200,
+   "materials_x5": [
+    "MAT-SET2-rubble"
+   ],
+   "atlas": "workshop-act2-a09",
+   "tris_export": 116438,
+   "vertex_groups": 0
+  },
+  "SET-rubble-fireback": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 10512,
+   "islands": 1,
+   "area_m2": 0.58345,
+   "camera_distance_m": 0.898,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-rubble",
+   "want_px": 330,
+   "materials_x5": [
+    "MAT-SET2-rubble"
+   ],
+   "atlas": "workshop-act2-a09",
+   "tris_export": 10512,
+   "vertex_groups": 0
+  },
+  "SET-rubble-firebox": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 14060,
+   "islands": 1,
+   "area_m2": 0.73852,
+   "camera_distance_m": 0.595,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-rubble",
+   "want_px": 371,
+   "materials_x5": [
+    "MAT-SET2-rubble"
+   ],
+   "atlas": "workshop-act2-a09",
+   "tris_export": 14060,
+   "vertex_groups": 0
+  },
+  "SET-rubble-hearth": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 17106,
+   "islands": 2,
+   "area_m2": 0.89267,
+   "camera_distance_m": 0.498,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-rubble",
+   "want_px": 408,
+   "materials_x5": [
+    "MAT-SET2-rubble"
+   ],
+   "atlas": "workshop-act2-a09",
+   "tris_export": 17106,
+   "vertex_groups": 0
+  },
+  "SET-rubble-warmstones": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 8704,
+   "islands": 1,
+   "area_m2": 0.27784,
+   "camera_distance_m": 0.613,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-rubble",
+   "want_px": 227,
+   "materials_x5": [
+    "MAT-SET2-rubble"
+   ],
+   "atlas": "workshop-act2-a09",
+   "tris_export": 8704,
+   "vertex_groups": 0
+  },
+  "SET-sawdust": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    0.0,
+    0.0,
+    0.24,
+    0.11
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    1.45,
+    0.62,
+    0.0012
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.45
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.62
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0012
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 23650,
+   "islands": 3,
+   "area_m2": 1.18263,
+   "camera_distance_m": 0.399,
+   "density_weight": 1.0,
+   "cls": "blend",
+   "feature": "SET2-sawdust",
+   "want_px": 469,
+   "materials_x5": [
+    "MAT-SET2-sawdust"
+   ],
+   "atlas": "workshop-act2-a10",
+   "tris_export": 23650,
+   "vertex_groups": 0
+  },
+  "SET-sawdust-grains": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    0.0,
+    0.0,
+    0.24,
+    0.11
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    1.45,
+    0.62,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.45
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.62
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 25122,
+   "islands": 12561,
+   "area_m2": 0.27519,
+   "materials_x5": [
+    "MAT-SET2-sawdust-grain"
+   ],
+   "atlas": null,
+   "vertex_colour": {
+    "base": "X6base",
+    "base_mean_linear": [
+     0.8493360280990601,
+     0.7159924507141113,
+     0.4845978915691376
+    ],
+    "rough": 0.8875000178813934,
+    "metal": 0.0
+   },
+   "tris_export": 25122,
+   "vertex_groups": 0
+  },
+  "SET-sawdust-ridge": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    0.0,
+    0.0,
+    0.24,
+    0.11
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    1.45,
+    0.62,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.45
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.62
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 6110,
+   "islands": 3055,
+   "area_m2": 0.07553,
+   "materials_x5": [
+    "MAT-SET2-sawdust-ridge"
+   ],
+   "atlas": null,
+   "vertex_colour": {
+    "base": "X6base",
+    "base_mean_linear": [
+     0.8495975732803345,
+     0.7164804935455322,
+     0.485414981842041
+    ],
+    "rough": 0.8875000178813934,
+    "metal": 0.0,
+    "alpha": "X6base alpha"
+   },
+   "tris_export": 6110,
+   "vertex_groups": 0
+  },
+  "SET-scorch-old": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": false,
+   "pivot_blender": [
+    1.4,
+    1.05,
+    0.0009
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.4
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     1.05
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0009
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 8,
+   "islands": 1,
+   "area_m2": 0.4096,
+   "camera_distance_m": 0.399,
+   "density_weight": 1.0,
+   "cls": "blend",
+   "feature": "SET2-scorch",
+   "want_px": 276,
+   "materials_x5": [
+    "MAT-SET2-scorch-old"
+   ],
+   "atlas": "workshop-act2-a11",
+   "tris_export": 8,
+   "vertex_groups": 0
+  },
+  "SET-threshold-stone": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 60,
+   "islands": 1,
+   "area_m2": 0.87782,
+   "camera_distance_m": 0.674,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-threshold",
+   "want_px": 404,
+   "materials_x5": [
+    "MAT-SET2-threshold-stone"
+   ],
+   "atlas": "workshop-act2-a12",
+   "tris_export": 60,
+   "vertex_groups": 0
+  },
+  "SET-warmstones": {
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 3770,
+   "islands": 5,
+   "area_m2": 0.89812,
+   "camera_distance_m": 0.614,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "SET2-warmstones",
+   "want_px": 409,
+   "materials_x5": [
+    "MAT-SET2-mortar",
+    "MAT-SET2-stone"
+   ],
+   "atlas": "workshop-act2-a13",
+   "tris_export": 3770,
+   "vertex_groups": 0
+  }
+ },
+ "atlases": [
+  {
+   "id": "workshop-act2-a00",
+   "size": 2048,
+   "class": "opaque",
+   "feature": "SET2-exterior",
+   "objects": [
+    "SET-ext-frame"
+   ],
+   "plan": {
+    "rough": [
+     "bake",
+     null
+    ],
+    "metal": [
+     "const",
+     0.0
+    ],
+    "alpha": [
+     "none",
+     1.0
+    ],
+    "emit": [
+     "none",
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "normal": [
+     "bake",
+     null
+    ]
+   },
+   "emit_strength": 0.0
+  },
+  {
+   "id": "workshop-act2-a01",
+   "size": 2048,
+   "class": "opaque",
+   "feature": "SET2-exterior",
+   "objects": [
+    "SET-ext-plaster"
+   ],
+   "plan": {
+    "rough": [
+     "bake",
+     null
+    ],
+    "metal": [
+     "const",
+     0.0
+    ],
+    "alpha": [
+     "none",
+     1.0
+    ],
+    "emit": [
+     "none",
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "normal": [
+     "bake",
+     null
+    ]
+   },
+   "emit_strength": 0.0
+  },
+  {
+   "id": "workshop-act2-a02",
+   "size": 512,
+   "class": "blend+emit",
+   "feature": "SET2-frost",
+   "objects": [
+    "SET-frost-glass"
+   ],
+   "plan": {
+    "rough": [
+     "const",
+     1.0
+    ],
+    "metal": [
+     "const",
+     0.0
+    ],
+    "alpha": [
+     "bake",
+     null
+    ],
+    "emit": [
+     "bake",
+     null
+    ],
+    "normal": [
+     "bake",
+     null
+    ]
+   },
+   "emit_strength": 1.0
+  },
+  {
+   "id": "workshop-act2-a03",
+   "size": 256,
+   "class": "blend+emit",
+   "feature": "SET2-hearth",
+   "objects": [
+    "SET-fire-flame-0",
+    "SET-fire-flame-1",
+    "SET-fire-flame-2",
+    "SET-fire-flame-3",
+    "SET-fire-flame-4",
+    "SET-fire-flame-5",
+    "SET-fire-flame-6",
+    "SET-fire-flame-7",
+    "SET-fire-flame-8"
+   ],
+   "plan": {
+    "rough": [
+     "const",
+     1.0
+    ],
+    "metal": [
+     "const",
+     0.0
+    ],
+    "alpha": [
+     "bake",
+     null
+    ],
+    "emit": [
+     "bake",
+     null
+    ],
+    "normal": [
+     "none",
+     null
+    ]
+   },
+   "emit_strength": 1.447886347770691
+  },
+  {
+   "id": "workshop-act2-a04",
+   "size": 512,
+   "class": "opaque",
+   "feature": "SET2-hearth",
+   "objects": [
+    "SET-fire-basket",
+    "SET-fire-crane",
+    "SET-kettle-hung"
+   ],
+   "plan": {
+    "rough": [
+     "bake",
+     null
+    ],
+    "metal": [
+     "bake",
+     null
+    ],
+    "alpha": [
+     "none",
+     1.0
+    ],
+    "emit": [
+     "none",
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "normal": [
+     "bake",
+     null
+    ]
+   },
+   "emit_strength": 0.0
+  },
+  {
+   "id": "workshop-act2-a05",
+   "size": 256,
+   "class": "opaque+emit",
+   "feature": "SET2-hearth",
+   "objects": [
+    "SET-fire-ember-0",
+    "SET-fire-ember-1",
+    "SET-fire-ember-2",
+    "SET-fire-ember-3",
+    "SET-fire-ember-4",
+    "SET-fire-log-0",
+    "SET-fire-log-1",
+    "SET-fire-log-2"
+   ],
+   "plan": {
+    "rough": [
+     "const",
+     0.949999988079071
+    ],
+    "metal": [
+     "const",
+     0.0
+    ],
+    "alpha": [
+     "none",
+     1.0
+    ],
+    "emit": [
+     "bake",
+     null
+    ],
+    "normal": [
+     "bake",
+     null
+    ]
+   },
+   "emit_strength": 1.649999976158142
+  },
+  {
+   "id": "workshop-act2-a06",
+   "size": 1024,
+   "class": "opaque",
+   "feature": "SET2-lathe",
+   "objects": [
+    "SET-lathe-belt",
+    "SET-lathe-flywheel",
+    "SET-lathe-frame",
+    "SET-lathe-rod",
+    "SET-lathe-shavings",
+    "SET-lathe-spindle",
+    "SET-lathe-treadle"
+   ],
+   "plan": {
+    "rough": [
+     "bake",
+     null
+    ],
+    "metal": [
+     "bake",
+     null
+    ],
+    "alpha": [
+     "none",
+     1.0
+    ],
+    "emit": [
+     "none",
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "normal": [
+     "bake",
+     null
+    ]
+   },
+   "emit_strength": 0.0
+  },
+  {
+   "id": "workshop-act2-a07",
+   "size": 512,
+   "class": "opaque",
+   "feature": "SET2-plane",
+   "objects": [
+    "SET-plane-board",
+    "SET-plane-curl-0-0",
+    "SET-plane-curl-0-1",
+    "SET-plane-curl-0-2",
+    "SET-plane-curl-0-3",
+    "SET-plane-curl-0-4",
+    "SET-plane-curl-0-5",
+    "SET-plane-curl-0-rest",
+    "SET-plane-curl-1-0",
+    "SET-plane-curl-1-1",
+    "SET-plane-curl-1-2",
+    "SET-plane-curl-1-3",
+    "SET-plane-curl-1-4",
+    "SET-plane-curl-1-5",
+    "SET-plane-curl-1-rest",
+    "SET-plane-curl-2-0",
+    "SET-plane-curl-2-1",
+    "SET-plane-curl-2-2",
+    "SET-plane-curl-2-3",
+    "SET-plane-curl-2-4",
+    "SET-plane-curl-2-5",
+    "SET-plane-curl-2-rest",
+    "SET-plane-curl-3-0",
+    "SET-plane-curl-3-1",
+    "SET-plane-curl-3-2",
+    "SET-plane-curl-3-3",
+    "SET-plane-curl-3-4",
+    "SET-plane-curl-3-5",
+    "SET-plane-curl-3-rest",
+    "SET-plane-hand",
+    "SET-plane-shavings-earlier"
+   ],
+   "plan": {
+    "rough": [
+     "bake",
+     null
+    ],
+    "metal": [
+     "bake",
+     null
+    ],
+    "alpha": [
+     "none",
+     1.0
+    ],
+    "emit": [
+     "none",
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "normal": [
+     "bake",
+     null
+    ]
+   },
+   "emit_strength": 0.0
+  },
+  {
+   "id": "workshop-act2-a08",
+   "size": 512,
+   "class": "opaque",
+   "feature": "SET2-plank",
+   "objects": [
+    "SET-plank"
+   ],
+   "plan": {
+    "rough": [
+     "bake",
+     null
+    ],
+    "metal": [
+     "const",
+     0.0
+    ],
+    "alpha": [
+     "none",
+     1.0
+    ],
+    "emit": [
+     "none",
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "normal": [
+     "bake",
+     null
+    ]
+   },
+   "emit_strength": 0.0
+  },
+  {
+   "id": "workshop-act2-a09",
+   "size": 2048,
+   "class": "opaque",
+   "feature": "SET2-rubble",
+   "objects": [
+    "SET-fire-dogs",
+    "SET-rubble-breast",
+    "SET-rubble-fireback",
+    "SET-rubble-firebox",
+    "SET-rubble-hearth",
+    "SET-rubble-warmstones"
+   ],
+   "plan": {
+    "rough": [
+     "bake",
+     null
+    ],
+    "metal": [
+     "bake",
+     null
+    ],
+    "alpha": [
+     "none",
+     1.0
+    ],
+    "emit": [
+     "none",
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "normal": [
+     "bake",
+     null
+    ]
+   },
+   "emit_strength": 0.0
+  },
+  {
+   "id": "workshop-act2-a10",
+   "size": 512,
+   "class": "blend",
+   "feature": "SET2-sawdust",
+   "objects": [
+    "SET-sawdust"
+   ],
+   "plan": {
+    "rough": [
+     "const",
+     0.9300000071525574
+    ],
+    "metal": [
+     "const",
+     0.0
+    ],
+    "alpha": [
+     "bake",
+     null
+    ],
+    "emit": [
+     "none",
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "normal": [
+     "bake",
+     null
+    ]
+   },
+   "emit_strength": 0.0
+  },
+  {
+   "id": "workshop-act2-a11",
+   "size": 512,
+   "class": "blend",
+   "feature": "SET2-scorch",
+   "objects": [
+    "SET-scorch-old"
+   ],
+   "plan": {
+    "rough": [
+     "const",
+     0.8799999952316284
+    ],
+    "metal": [
+     "const",
+     0.0
+    ],
+    "alpha": [
+     "bake",
+     null
+    ],
+    "emit": [
+     "none",
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "normal": [
+     "bake",
+     null
+    ]
+   },
+   "emit_strength": 0.0
+  },
+  {
+   "id": "workshop-act2-a12",
+   "size": 512,
+   "class": "opaque",
+   "feature": "SET2-threshold",
+   "objects": [
+    "SET-threshold-stone"
+   ],
+   "plan": {
+    "rough": [
+     "const",
+     0.8999999761581421
+    ],
+    "metal": [
+     "const",
+     0.0
+    ],
+    "alpha": [
+     "none",
+     1.0
+    ],
+    "emit": [
+     "none",
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "normal": [
+     "bake",
+     null
+    ]
+   },
+   "emit_strength": 0.0
+  },
+  {
+   "id": "workshop-act2-a13",
+   "size": 512,
+   "class": "opaque",
+   "feature": "SET2-warmstones",
+   "objects": [
+    "SET-warmstones"
+   ],
+   "plan": {
+    "rough": [
+     "bake",
+     null
+    ],
+    "metal": [
+     "const",
+     0.0
+    ],
+    "alpha": [
+     "none",
+     1.0
+    ],
+    "emit": [
+     "none",
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "normal": [
+     "bake",
+     null
+    ]
+   },
+   "emit_strength": 0.0
+  }
+ ],
+ "textures": [
+  {
+   "atlas": "workshop-act2-a00",
+   "channel": "base",
+   "file": "textures/workshop-act2/workshop-act2-a00-base.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "gpu_bytes_rgba8_mips": 22369621
+  },
+  {
+   "atlas": "workshop-act2-a00",
+   "channel": "orm",
+   "file": "textures/workshop-act2/workshop-act2-a00-orm.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "gpu_bytes_rgba8_mips": 5592405
+  },
+  {
+   "atlas": "workshop-act2-a00",
+   "channel": "normal",
+   "file": "textures/workshop-act2/workshop-act2-a00-normal.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "gpu_bytes_rgba8_mips": 5592405
+  },
+  {
+   "atlas": "workshop-act2-a01",
+   "channel": "base",
+   "file": "textures/workshop-act2/workshop-act2-a01-base.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "gpu_bytes_rgba8_mips": 22369621
+  },
+  {
+   "atlas": "workshop-act2-a01",
+   "channel": "orm",
+   "file": "textures/workshop-act2/workshop-act2-a01-orm.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "gpu_bytes_rgba8_mips": 5592405
+  },
+  {
+   "atlas": "workshop-act2-a01",
+   "channel": "normal",
+   "file": "textures/workshop-act2/workshop-act2-a01-normal.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "gpu_bytes_rgba8_mips": 5592405
+  },
+  {
+   "atlas": "workshop-act2-a02",
+   "channel": "base",
+   "file": "textures/workshop-act2/workshop-act2-a02-base.png",
+   "size": [
+    512,
+    512
+   ],
+   "gpu_bytes_rgba8_mips": 1398101
+  },
+  {
+   "atlas": "workshop-act2-a02",
+   "channel": "normal",
+   "file": "textures/workshop-act2/workshop-act2-a02-normal.png",
+   "size": [
+    256,
+    256
+   ],
+   "gpu_bytes_rgba8_mips": 349525
+  },
+  {
+   "atlas": "workshop-act2-a02",
+   "channel": "emit",
+   "file": "textures/workshop-act2/workshop-act2-a02-emit.png",
+   "size": [
+    256,
+    256
+   ],
+   "gpu_bytes_rgba8_mips": 349525
+  },
+  {
+   "atlas": "workshop-act2-a03",
+   "channel": "base",
+   "file": "textures/workshop-act2/workshop-act2-a03-base.png",
+   "size": [
+    256,
+    256
+   ],
+   "gpu_bytes_rgba8_mips": 349525
+  },
+  {
+   "atlas": "workshop-act2-a03",
+   "channel": "emit",
+   "file": "textures/workshop-act2/workshop-act2-a03-emit.png",
+   "size": [
+    128,
+    128
+   ],
+   "gpu_bytes_rgba8_mips": 87381
+  },
+  {
+   "atlas": "workshop-act2-a04",
+   "channel": "base",
+   "file": "textures/workshop-act2/workshop-act2-a04-base.png",
+   "size": [
+    512,
+    512
+   ],
+   "gpu_bytes_rgba8_mips": 1398101
+  },
+  {
+   "atlas": "workshop-act2-a04",
+   "channel": "orm",
+   "file": "textures/workshop-act2/workshop-act2-a04-orm.png",
+   "size": [
+    256,
+    256
+   ],
+   "gpu_bytes_rgba8_mips": 349525
+  },
+  {
+   "atlas": "workshop-act2-a04",
+   "channel": "normal",
+   "file": "textures/workshop-act2/workshop-act2-a04-normal.png",
+   "size": [
+    256,
+    256
+   ],
+   "gpu_bytes_rgba8_mips": 349525
+  },
+  {
+   "atlas": "workshop-act2-a05",
+   "channel": "base",
+   "file": "textures/workshop-act2/workshop-act2-a05-base.png",
+   "size": [
+    256,
+    256
+   ],
+   "gpu_bytes_rgba8_mips": 349525
+  },
+  {
+   "atlas": "workshop-act2-a05",
+   "channel": "normal",
+   "file": "textures/workshop-act2/workshop-act2-a05-normal.png",
+   "size": [
+    128,
+    128
+   ],
+   "gpu_bytes_rgba8_mips": 87381
+  },
+  {
+   "atlas": "workshop-act2-a05",
+   "channel": "emit",
+   "file": "textures/workshop-act2/workshop-act2-a05-emit.png",
+   "size": [
+    128,
+    128
+   ],
+   "gpu_bytes_rgba8_mips": 87381
+  },
+  {
+   "atlas": "workshop-act2-a06",
+   "channel": "base",
+   "file": "textures/workshop-act2/workshop-act2-a06-base.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "gpu_bytes_rgba8_mips": 5592405
+  },
+  {
+   "atlas": "workshop-act2-a06",
+   "channel": "orm",
+   "file": "textures/workshop-act2/workshop-act2-a06-orm.png",
+   "size": [
+    512,
+    512
+   ],
+   "gpu_bytes_rgba8_mips": 1398101
+  },
+  {
+   "atlas": "workshop-act2-a06",
+   "channel": "normal",
+   "file": "textures/workshop-act2/workshop-act2-a06-normal.png",
+   "size": [
+    512,
+    512
+   ],
+   "gpu_bytes_rgba8_mips": 1398101
+  },
+  {
+   "atlas": "workshop-act2-a07",
+   "channel": "base",
+   "file": "textures/workshop-act2/workshop-act2-a07-base.png",
+   "size": [
+    512,
+    512
+   ],
+   "gpu_bytes_rgba8_mips": 1398101
+  },
+  {
+   "atlas": "workshop-act2-a07",
+   "channel": "orm",
+   "file": "textures/workshop-act2/workshop-act2-a07-orm.png",
+   "size": [
+    256,
+    256
+   ],
+   "gpu_bytes_rgba8_mips": 349525
+  },
+  {
+   "atlas": "workshop-act2-a07",
+   "channel": "normal",
+   "file": "textures/workshop-act2/workshop-act2-a07-normal.png",
+   "size": [
+    256,
+    256
+   ],
+   "gpu_bytes_rgba8_mips": 349525
+  },
+  {
+   "atlas": "workshop-act2-a08",
+   "channel": "base",
+   "file": "textures/workshop-act2/workshop-act2-a08-base.png",
+   "size": [
+    512,
+    512
+   ],
+   "gpu_bytes_rgba8_mips": 1398101
+  },
+  {
+   "atlas": "workshop-act2-a08",
+   "channel": "orm",
+   "file": "textures/workshop-act2/workshop-act2-a08-orm.png",
+   "size": [
+    256,
+    256
+   ],
+   "gpu_bytes_rgba8_mips": 349525
+  },
+  {
+   "atlas": "workshop-act2-a08",
+   "channel": "normal",
+   "file": "textures/workshop-act2/workshop-act2-a08-normal.png",
+   "size": [
+    256,
+    256
+   ],
+   "gpu_bytes_rgba8_mips": 349525
+  },
+  {
+   "atlas": "workshop-act2-a09",
+   "channel": "base",
+   "file": "textures/workshop-act2/workshop-act2-a09-base.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "gpu_bytes_rgba8_mips": 22369621
+  },
+  {
+   "atlas": "workshop-act2-a09",
+   "channel": "orm",
+   "file": "textures/workshop-act2/workshop-act2-a09-orm.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "gpu_bytes_rgba8_mips": 5592405
+  },
+  {
+   "atlas": "workshop-act2-a09",
+   "channel": "normal",
+   "file": "textures/workshop-act2/workshop-act2-a09-normal.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "gpu_bytes_rgba8_mips": 5592405
+  },
+  {
+   "atlas": "workshop-act2-a10",
+   "channel": "base",
+   "file": "textures/workshop-act2/workshop-act2-a10-base.png",
+   "size": [
+    512,
+    512
+   ],
+   "gpu_bytes_rgba8_mips": 1398101
+  },
+  {
+   "atlas": "workshop-act2-a10",
+   "channel": "normal",
+   "file": "textures/workshop-act2/workshop-act2-a10-normal.png",
+   "size": [
+    256,
+    256
+   ],
+   "gpu_bytes_rgba8_mips": 349525
+  },
+  {
+   "atlas": "workshop-act2-a11",
+   "channel": "base",
+   "file": "textures/workshop-act2/workshop-act2-a11-base.png",
+   "size": [
+    512,
+    512
+   ],
+   "gpu_bytes_rgba8_mips": 1398101
+  },
+  {
+   "atlas": "workshop-act2-a11",
+   "channel": "normal",
+   "file": "textures/workshop-act2/workshop-act2-a11-normal.png",
+   "size": [
+    256,
+    256
+   ],
+   "gpu_bytes_rgba8_mips": 349525
+  },
+  {
+   "atlas": "workshop-act2-a12",
+   "channel": "base",
+   "file": "textures/workshop-act2/workshop-act2-a12-base.png",
+   "size": [
+    512,
+    512
+   ],
+   "gpu_bytes_rgba8_mips": 1398101
+  },
+  {
+   "atlas": "workshop-act2-a12",
+   "channel": "normal",
+   "file": "textures/workshop-act2/workshop-act2-a12-normal.png",
+   "size": [
+    256,
+    256
+   ],
+   "gpu_bytes_rgba8_mips": 349525
+  },
+  {
+   "atlas": "workshop-act2-a13",
+   "channel": "base",
+   "file": "textures/workshop-act2/workshop-act2-a13-base.png",
+   "size": [
+    512,
+    512
+   ],
+   "gpu_bytes_rgba8_mips": 1398101
+  },
+  {
+   "atlas": "workshop-act2-a13",
+   "channel": "orm",
+   "file": "textures/workshop-act2/workshop-act2-a13-orm.png",
+   "size": [
+    256,
+    256
+   ],
+   "gpu_bytes_rgba8_mips": 349525
+  },
+  {
+   "atlas": "workshop-act2-a13",
+   "channel": "normal",
+   "file": "textures/workshop-act2/workshop-act2-a13-normal.png",
+   "size": [
+    256,
+    256
+   ],
+   "gpu_bytes_rgba8_mips": 349525
+  }
+ ],
+ "instances": [],
+ "warnings": [],
+ "vertex_colour_objects": {
+  "SET-sawdust-grains": {
+   "base": "X6base",
+   "base_mean_linear": [
+    0.8493360280990601,
+    0.7159924507141113,
+    0.4845978915691376
+   ],
+   "rough": 0.8875000178813934,
+   "metal": 0.0
+  },
+  "SET-sawdust-ridge": {
+   "base": "X6base",
+   "base_mean_linear": [
+    0.8495975732803345,
+    0.7164804935455322,
+    0.485414981842041
+   ],
+   "rough": 0.8875000178813934,
+   "metal": 0.0,
+   "alpha": "X6base alpha"
+  }
+ },
+ "stats": {
+  "objects_exported": 85,
+  "tris": 460596,
+  "instance_tris": 0,
+  "textures": 38,
+  "texture_gpu_MB": 119.9,
+  "glb_MB": 27.63,
+  "seconds": 212.4
+ },
+ "unknown_shaders": []
+}

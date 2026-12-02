@@ -1,0 +1,4725 @@
+{
+ "asset": "woman",
+ "schema": "x6-x5-export/1",
+ "blender": "5.2.0 LTS",
+ "input": {
+  "blend": "/Users/nellwatson/Documents/GitHub/AIFables/output/fable-films/X5-broom-showcase/blender/assets/woman.blend",
+  "sha256": "e1d527bc98ee5fbd84ace318959528bb11c92418cccba1fb258a027b4d6eb00c",
+  "bytes": 5728227,
+  "collections": [
+   "ASSET-woman"
+  ]
+ },
+ "settings": {
+  "density_px_per_m": 768,
+  "atlas_max": 2048,
+  "bake_samples": 8,
+  "margin_px": 8
+ },
+ "axis": "glTF Y up: Blender (x, y, z) -> glTF (x, z, -y). At the three.js scene root the glb sits where X6's WORLD group (rotation.x = -PI/2) puts Blender coordinates; inside WORLD wrap it in a group with rotation.x = +PI/2.",
+ "exclusions": [
+  {
+   "name": "COL-WOMAN-basket",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-belly",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-chest",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-finger.index.01.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-finger.index.01.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-finger.index.tip.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-finger.index.tip.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-finger.middle.01.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-finger.middle.01.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-finger.middle.tip.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-finger.middle.tip.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-finger.pinky.01.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-finger.pinky.01.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-finger.pinky.tip.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-finger.pinky.tip.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-finger.ring.01.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-finger.ring.01.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-finger.ring.tip.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-finger.ring.tip.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-foot.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-foot.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-forearm.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-forearm.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-hair",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-hand.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-hand.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-head",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-pelvis",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-shin.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-shin.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.00.00",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.00.01",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.00.02",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.00.10",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.00.11",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.00.12",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.01.L.00",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.01.L.01",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.01.L.02",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.01.L.10",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.01.L.11",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.01.L.12",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.01.R.00",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.01.R.01",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.01.R.02",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.01.R.10",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.01.R.11",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.01.R.12",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.02.L.00",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.02.L.01",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.02.L.10",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.02.L.11",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.02.R.00",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.02.R.01",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.02.R.10",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.02.R.11",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.03.L.00",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.03.L.01",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.03.L.10",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.03.L.11",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.03.L.12",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.03.L.20",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.03.L.21",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.03.L.22",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.03.L.30",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.03.L.31",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.03.R.00",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.03.R.01",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.03.R.10",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.03.R.11",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.03.R.12",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.03.R.20",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.03.R.21",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.03.R.22",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.03.R.30",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.03.R.31",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.back.L.00",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.back.L.01",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.back.L.102",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.back.L.112",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.back.L.122",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.back.L.130",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.back.L.131",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.back.L.132",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.back.L.142",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.back.L.152",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.back.L.162",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.back.L.170",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.back.L.171",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.back.L.172",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.back.L.92",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.back.R.00",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.back.R.01",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.back.R.02",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.back.R.12",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.back.R.22",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.back.R.32",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.back.R.40",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.back.R.41",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.back.R.42",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.back.R.52",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.back.R.62",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.back.R.72",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-skirt.back.R.82",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-thigh.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-thigh.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-thumb.01.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-thumb.01.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-thumb.tip.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-thumb.tip.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-toe.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-toe.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-upper_arm.L",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-upper_arm.R",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  },
+  {
+   "name": "COL-WOMAN-waist",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  }
+ ],
+ "lights": [],
+ "nodes": {
+  "RIG-woman": {
+   "type": "ARMATURE",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "bones": [
+    {
+     "name": "root",
+     "parent": null,
+     "head": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "tail": [
+      0.0,
+      0.25,
+      0.0
+     ],
+     "roll": 0.0,
+     "deform": false
+    },
+    {
+     "name": "hips",
+     "parent": "root",
+     "head": [
+      0.0,
+      0.0,
+      0.80163
+     ],
+     "tail": [
+      0.0,
+      0.3124,
+      0.80163
+     ],
+     "roll": 0.0,
+     "deform": false
+    },
+    {
+     "name": "pelvis",
+     "parent": "hips",
+     "head": [
+      0.0,
+      0.0,
+      0.80163
+     ],
+     "tail": [
+      0.0,
+      0.0,
+      0.67163
+     ],
+     "roll": -3.141593,
+     "deform": true
+    },
+    {
+     "name": "thigh.L",
+     "parent": "pelvis",
+     "head": [
+      0.1586,
+      0.0,
+      0.75963
+     ],
+     "tail": [
+      0.16226,
+      -0.05875,
+      0.40961
+     ],
+     "roll": 3.130782,
+     "deform": true
+    },
+    {
+     "name": "shin.L",
+     "parent": "thigh.L",
+     "head": [
+      0.16226,
+      -0.05875,
+      0.40961
+     ],
+     "tail": [
+      0.16456,
+      -0.0047,
+      0.06536
+     ],
+     "roll": 3.135113,
+     "deform": true
+    },
+    {
+     "name": "foot.L",
+     "parent": "shin.L",
+     "head": [
+      0.16456,
+      -0.0047,
+      0.06536
+     ],
+     "tail": [
+      0.16456,
+      -0.11392,
+      0.02408
+     ],
+     "roll": 3.141592,
+     "deform": true
+    },
+    {
+     "name": "toe.L",
+     "parent": "foot.L",
+     "head": [
+      0.16456,
+      -0.11392,
+      0.02408
+     ],
+     "tail": [
+      0.16456,
+      -0.15262,
+      0.02236
+     ],
+     "roll": 3.141593,
+     "deform": true
+    },
+    {
+     "name": "MCH-aim-apron.03.L",
+     "parent": "shin.L",
+     "head": [
+      0.29019,
+      0.08955,
+      0.23748
+     ],
+     "tail": [
+      0.29163,
+      0.09083,
+      0.20311
+     ],
+     "roll": 3.100103,
+     "deform": false
+    },
+    {
+     "name": "MCH-aim-apron.02.L",
+     "parent": "thigh.L",
+     "head": [
+      0.17978,
+      -0.19883,
+      0.40961
+     ],
+     "tail": [
+      0.18069,
+      -0.19676,
+      0.37525
+     ],
+     "roll": 3.115405,
+     "deform": false
+    },
+    {
+     "name": "MCH-aim-apron.01.L",
+     "parent": "thigh.L",
+     "head": [
+      0.29089,
+      -0.07967,
+      0.40961
+     ],
+     "tail": [
+      0.29237,
+      -0.07793,
+      0.37525
+     ],
+     "roll": 3.099151,
+     "deform": false
+    },
+    {
+     "name": "thigh.R",
+     "parent": "pelvis",
+     "head": [
+      -0.1586,
+      0.0,
+      0.75963
+     ],
+     "tail": [
+      -0.16226,
+      -0.05875,
+      0.40961
+     ],
+     "roll": -3.130782,
+     "deform": true
+    },
+    {
+     "name": "shin.R",
+     "parent": "thigh.R",
+     "head": [
+      -0.16226,
+      -0.05875,
+      0.40961
+     ],
+     "tail": [
+      -0.16456,
+      -0.0047,
+      0.06536
+     ],
+     "roll": -3.135113,
+     "deform": true
+    },
+    {
+     "name": "foot.R",
+     "parent": "shin.R",
+     "head": [
+      -0.16456,
+      -0.0047,
+      0.06536
+     ],
+     "tail": [
+      -0.16456,
+      -0.11392,
+      0.02408
+     ],
+     "roll": 3.141592,
+     "deform": true
+    },
+    {
+     "name": "toe.R",
+     "parent": "foot.R",
+     "head": [
+      -0.16456,
+      -0.11392,
+      0.02408
+     ],
+     "tail": [
+      -0.16456,
+      -0.15262,
+      0.02236
+     ],
+     "roll": 3.141593,
+     "deform": true
+    },
+    {
+     "name": "MCH-aim-apron.03.R",
+     "parent": "shin.R",
+     "head": [
+      -0.29019,
+      0.08955,
+      0.23748
+     ],
+     "tail": [
+      -0.29163,
+      0.09083,
+      0.20311
+     ],
+     "roll": -3.100104,
+     "deform": false
+    },
+    {
+     "name": "MCH-aim-apron.01.R",
+     "parent": "thigh.R",
+     "head": [
+      -0.29089,
+      -0.07967,
+      0.40961
+     ],
+     "tail": [
+      -0.29237,
+      -0.07793,
+      0.37525
+     ],
+     "roll": -3.099151,
+     "deform": false
+    },
+    {
+     "name": "MCH-aim-apron.02.R",
+     "parent": "thigh.R",
+     "head": [
+      -0.17978,
+      -0.19883,
+      0.40961
+     ],
+     "tail": [
+      -0.18069,
+      -0.19676,
+      0.37525
+     ],
+     "roll": -3.115405,
+     "deform": false
+    },
+    {
+     "name": "MCH-apron.03.R",
+     "parent": "pelvis",
+     "head": [
+      -0.27017,
+      0.07048,
+      0.75963
+     ],
+     "tail": [
+      -0.28888,
+      0.0883,
+      0.27163
+     ],
+     "roll": -3.103505,
+     "deform": false
+    },
+    {
+     "name": "apron.03.R",
+     "parent": "MCH-apron.03.R",
+     "head": [
+      -0.27017,
+      0.07048,
+      0.75963
+     ],
+     "tail": [
+      -0.28888,
+      0.0883,
+      0.27163
+     ],
+     "roll": -3.103505,
+     "deform": true
+    },
+    {
+     "name": "apron_give.03.R",
+     "parent": "apron.03.R",
+     "head": [
+      -0.2858,
+      0.0883,
+      0.45463
+     ],
+     "tail": [
+      -0.28888,
+      0.0883,
+      0.27163
+     ],
+     "roll": -3.124777,
+     "deform": true
+    },
+    {
+     "name": "MCH-apron.01.R",
+     "parent": "pelvis",
+     "head": [
+      -0.27713,
+      -0.09698,
+      0.75963
+     ],
+     "tail": [
+      -0.29632,
+      -0.07284,
+      0.27163
+     ],
+     "roll": -3.102608,
+     "deform": false
+    },
+    {
+     "name": "apron.01.R",
+     "parent": "MCH-apron.01.R",
+     "head": [
+      -0.27713,
+      -0.09698,
+      0.75963
+     ],
+     "tail": [
+      -0.29632,
+      -0.07284,
+      0.27163
+     ],
+     "roll": -3.102608,
+     "deform": true
+    },
+    {
+     "name": "apron_give.01.R",
+     "parent": "apron.01.R",
+     "head": [
+      -0.29316,
+      -0.07284,
+      0.45463
+     ],
+     "tail": [
+      -0.29632,
+      -0.07284,
+      0.27163
+     ],
+     "roll": -3.124344,
+     "deform": true
+    },
+    {
+     "name": "MCH-apron.02.R",
+     "parent": "pelvis",
+     "head": [
+      -0.17128,
+      -0.21946,
+      0.75963
+     ],
+     "tail": [
+      -0.18313,
+      -0.1907,
+      0.27163
+     ],
+     "roll": -3.117528,
+     "deform": false
+    },
+    {
+     "name": "apron.02.R",
+     "parent": "MCH-apron.02.R",
+     "head": [
+      -0.17128,
+      -0.21946,
+      0.75963
+     ],
+     "tail": [
+      -0.18313,
+      -0.1907,
+      0.27163
+     ],
+     "roll": -3.117528,
+     "deform": true
+    },
+    {
+     "name": "apron_give.02.R",
+     "parent": "apron.02.R",
+     "head": [
+      -0.18118,
+      -0.1907,
+      0.45463
+     ],
+     "tail": [
+      -0.18313,
+      -0.1907,
+      0.27163
+     ],
+     "roll": -3.130932,
+     "deform": true
+    },
+    {
+     "name": "MCH-apron.00a",
+     "parent": "pelvis",
+     "head": [
+      0.0,
+      -0.26624,
+      0.75963
+     ],
+     "tail": [
+      0.0,
+      -0.23572,
+      0.27163
+     ],
+     "roll": -3.141593,
+     "deform": false
+    },
+    {
+     "name": "MCH-apron.00",
+     "parent": "MCH-apron.00a",
+     "head": [
+      0.0,
+      -0.26624,
+      0.75963
+     ],
+     "tail": [
+      0.0,
+      -0.23572,
+      0.27163
+     ],
+     "roll": -3.141593,
+     "deform": false
+    },
+    {
+     "name": "apron.00",
+     "parent": "MCH-apron.00",
+     "head": [
+      0.0,
+      -0.26624,
+      0.75963
+     ],
+     "tail": [
+      0.0,
+      -0.23572,
+      0.27163
+     ],
+     "roll": -3.141593,
+     "deform": true
+    },
+    {
+     "name": "apron_give.00",
+     "parent": "apron.00",
+     "head": [
+      0.0,
+      -0.23572,
+      0.45463
+     ],
+     "tail": [
+      0.0,
+      -0.23572,
+      0.27163
+     ],
+     "roll": 3.141593,
+     "deform": true
+    },
+    {
+     "name": "MCH-apron.02.L",
+     "parent": "pelvis",
+     "head": [
+      0.17128,
+      -0.21946,
+      0.75963
+     ],
+     "tail": [
+      0.18313,
+      -0.1907,
+      0.27163
+     ],
+     "roll": 3.117528,
+     "deform": false
+    },
+    {
+     "name": "apron.02.L",
+     "parent": "MCH-apron.02.L",
+     "head": [
+      0.17128,
+      -0.21946,
+      0.75963
+     ],
+     "tail": [
+      0.18313,
+      -0.1907,
+      0.27163
+     ],
+     "roll": 3.117528,
+     "deform": true
+    },
+    {
+     "name": "apron_give.02.L",
+     "parent": "apron.02.L",
+     "head": [
+      0.18118,
+      -0.1907,
+      0.45463
+     ],
+     "tail": [
+      0.18313,
+      -0.1907,
+      0.27163
+     ],
+     "roll": 3.130932,
+     "deform": true
+    },
+    {
+     "name": "MCH-apron.01.L",
+     "parent": "pelvis",
+     "head": [
+      0.27713,
+      -0.09698,
+      0.75963
+     ],
+     "tail": [
+      0.29632,
+      -0.07284,
+      0.27163
+     ],
+     "roll": 3.102608,
+     "deform": false
+    },
+    {
+     "name": "apron.01.L",
+     "parent": "MCH-apron.01.L",
+     "head": [
+      0.27713,
+      -0.09698,
+      0.75963
+     ],
+     "tail": [
+      0.29632,
+      -0.07284,
+      0.27163
+     ],
+     "roll": 3.102608,
+     "deform": true
+    },
+    {
+     "name": "apron_give.01.L",
+     "parent": "apron.01.L",
+     "head": [
+      0.29316,
+      -0.07284,
+      0.45463
+     ],
+     "tail": [
+      0.29632,
+      -0.07284,
+      0.27163
+     ],
+     "roll": 3.124344,
+     "deform": true
+    },
+    {
+     "name": "MCH-apron.03.L",
+     "parent": "pelvis",
+     "head": [
+      0.27017,
+      0.07048,
+      0.75963
+     ],
+     "tail": [
+      0.28888,
+      0.0883,
+      0.27163
+     ],
+     "roll": 3.103505,
+     "deform": false
+    },
+    {
+     "name": "apron.03.L",
+     "parent": "MCH-apron.03.L",
+     "head": [
+      0.27017,
+      0.07048,
+      0.75963
+     ],
+     "tail": [
+      0.28888,
+      0.0883,
+      0.27163
+     ],
+     "roll": 3.103505,
+     "deform": true
+    },
+    {
+     "name": "apron_give.03.L",
+     "parent": "apron.03.L",
+     "head": [
+      0.2858,
+      0.0883,
+      0.45463
+     ],
+     "tail": [
+      0.28888,
+      0.0883,
+      0.27163
+     ],
+     "roll": 3.124777,
+     "deform": true
+    },
+    {
+     "name": "spine",
+     "parent": "hips",
+     "head": [
+      0.0,
+      0.0,
+      0.80163
+     ],
+     "tail": [
+      0.0,
+      -0.00888,
+      0.97923
+     ],
+     "roll": 0.0,
+     "deform": true
+    },
+    {
+     "name": "chest",
+     "parent": "spine",
+     "head": [
+      0.0,
+      -0.00888,
+      0.97923
+     ],
+     "tail": [
+      0.0,
+      -0.00108,
+      1.18923
+     ],
+     "roll": 0.0,
+     "deform": true
+    },
+    {
+     "name": "ribs",
+     "parent": "chest",
+     "head": [
+      0.0,
+      0.06392,
+      1.05923
+     ],
+     "tail": [
+      0.0,
+      0.06392,
+      1.15923
+     ],
+     "roll": -0.0,
+     "deform": true
+    },
+    {
+     "name": "neck",
+     "parent": "chest",
+     "head": [
+      0.0,
+      -0.00108,
+      1.18923
+     ],
+     "tail": [
+      0.0,
+      -0.01368,
+      1.24923
+     ],
+     "roll": 0.0,
+     "deform": true
+    },
+    {
+     "name": "head",
+     "parent": "neck",
+     "head": [
+      0.0,
+      -0.01368,
+      1.24923
+     ],
+     "tail": [
+      0.0,
+      -0.01368,
+      1.61173
+     ],
+     "roll": -0.0,
+     "deform": true
+    },
+    {
+     "name": "jaw",
+     "parent": "head",
+     "head": [
+      0.0,
+      -0.01078,
+      1.35653
+     ],
+     "tail": [
+      0.0,
+      -0.09578,
+      1.26953
+     ],
+     "roll": 3.141593,
+     "deform": true
+    },
+    {
+     "name": "eyes_target",
+     "parent": "head",
+     "head": [
+      0.0,
+      -0.66953,
+      1.42903
+     ],
+     "tail": [
+      0.0,
+      -0.61953,
+      1.42903
+     ],
+     "roll": 0.0,
+     "deform": false
+    },
+    {
+     "name": "eye_target.L",
+     "parent": "eyes_target",
+     "head": [
+      0.05655,
+      -0.66953,
+      1.42903
+     ],
+     "tail": [
+      0.05655,
+      -0.63953,
+      1.42903
+     ],
+     "roll": 0.0,
+     "deform": false
+    },
+    {
+     "name": "eye_target.R",
+     "parent": "eyes_target",
+     "head": [
+      -0.05655,
+      -0.66953,
+      1.42903
+     ],
+     "tail": [
+      -0.05655,
+      -0.63953,
+      1.42903
+     ],
+     "roll": 0.0,
+     "deform": false
+    },
+    {
+     "name": "hair",
+     "parent": "head",
+     "head": [
+      0.0,
+      0.03272,
+      1.55953
+     ],
+     "tail": [
+      0.0,
+      0.03272,
+      1.64953
+     ],
+     "roll": -0.0,
+     "deform": true
+    },
+    {
+     "name": "hair_front",
+     "parent": "hair",
+     "head": [
+      0.0,
+      -0.11953,
+      1.59578
+     ],
+     "tail": [
+      0.0,
+      -0.15953,
+      1.60578
+     ],
+     "roll": 3.141592,
+     "deform": true
+    },
+    {
+     "name": "hair_back",
+     "parent": "hair",
+     "head": [
+      0.0,
+      0.17772,
+      1.50153
+     ],
+     "tail": [
+      0.0,
+      0.22772,
+      1.50153
+     ],
+     "roll": 0.0,
+     "deform": true
+    },
+    {
+     "name": "hair_side.L",
+     "parent": "hair",
+     "head": [
+      0.203,
+      0.03272,
+      1.50153
+     ],
+     "tail": [
+      0.253,
+      0.03272,
+      1.50153
+     ],
+     "roll": -0.0,
+     "deform": true
+    },
+    {
+     "name": "hair_side.R",
+     "parent": "hair",
+     "head": [
+      -0.203,
+      0.03272,
+      1.50153
+     ],
+     "tail": [
+      -0.253,
+      0.03272,
+      1.50153
+     ],
+     "roll": 0.0,
+     "deform": true
+    },
+    {
+     "name": "eye.L",
+     "parent": "head",
+     "head": [
+      0.05655,
+      -0.11953,
+      1.42903
+     ],
+     "tail": [
+      0.05655,
+      -0.14953,
+      1.42903
+     ],
+     "roll": 0.0,
+     "deform": false
+    },
+    {
+     "name": "lid_up.L",
+     "parent": "head",
+     "head": [
+      0.05655,
+      -0.11953,
+      1.42903
+     ],
+     "tail": [
+      0.05655,
+      -0.14453,
+      1.42903
+     ],
+     "roll": -3.141593,
+     "deform": false
+    },
+    {
+     "name": "lid_lo.L",
+     "parent": "head",
+     "head": [
+      0.05655,
+      -0.11953,
+      1.42903
+     ],
+     "tail": [
+      0.05655,
+      -0.14453,
+      1.42903
+     ],
+     "roll": 0.0,
+     "deform": false
+    },
+    {
+     "name": "ear.L",
+     "parent": "head",
+     "head": [
+      0.1276,
+      0.02692,
+      1.40003
+     ],
+     "tail": [
+      0.1576,
+      0.04492,
+      1.40803
+     ],
+     "roll": -0.127645,
+     "deform": true
+    },
+    {
+     "name": "brow_in.L",
+     "parent": "head",
+     "head": [
+      0.0232,
+      -0.16013,
+      1.48413
+     ],
+     "tail": [
+      0.0232,
+      -0.14013,
+      1.48413
+     ],
+     "roll": 0.0,
+     "deform": true
+    },
+    {
+     "name": "brow_mid.L",
+     "parent": "head",
+     "head": [
+      0.058,
+      -0.16013,
+      1.48413
+     ],
+     "tail": [
+      0.058,
+      -0.14013,
+      1.48413
+     ],
+     "roll": 0.0,
+     "deform": true
+    },
+    {
+     "name": "brow_out.L",
+     "parent": "head",
+     "head": [
+      0.0928,
+      -0.16013,
+      1.48413
+     ],
+     "tail": [
+      0.0928,
+      -0.14013,
+      1.48413
+     ],
+     "roll": 0.0,
+     "deform": true
+    },
+    {
+     "name": "eye.R",
+     "parent": "head",
+     "head": [
+      -0.05655,
+      -0.11953,
+      1.42903
+     ],
+     "tail": [
+      -0.05655,
+      -0.14953,
+      1.42903
+     ],
+     "roll": 0.0,
+     "deform": false
+    },
+    {
+     "name": "lid_up.R",
+     "parent": "head",
+     "head": [
+      -0.05655,
+      -0.11953,
+      1.42903
+     ],
+     "tail": [
+      -0.05655,
+      -0.14453,
+      1.42903
+     ],
+     "roll": -3.141593,
+     "deform": false
+    },
+    {
+     "name": "lid_lo.R",
+     "parent": "head",
+     "head": [
+      -0.05655,
+      -0.11953,
+      1.42903
+     ],
+     "tail": [
+      -0.05655,
+      -0.14453,
+      1.42903
+     ],
+     "roll": 0.0,
+     "deform": false
+    },
+    {
+     "name": "ear.R",
+     "parent": "head",
+     "head": [
+      -0.1276,
+      0.02692,
+      1.40003
+     ],
+     "tail": [
+      -0.1576,
+      0.04492,
+      1.40803
+     ],
+     "roll": 0.127645,
+     "deform": true
+    },
+    {
+     "name": "brow_in.R",
+     "parent": "head",
+     "head": [
+      -0.0232,
+      -0.16013,
+      1.48413
+     ],
+     "tail": [
+      -0.0232,
+      -0.14013,
+      1.48413
+     ],
+     "roll": 0.0,
+     "deform": true
+    },
+    {
+     "name": "brow_mid.R",
+     "parent": "head",
+     "head": [
+      -0.058,
+      -0.16013,
+      1.48413
+     ],
+     "tail": [
+      -0.058,
+      -0.14013,
+      1.48413
+     ],
+     "roll": 0.0,
+     "deform": true
+    },
+    {
+     "name": "brow_out.R",
+     "parent": "head",
+     "head": [
+      -0.0928,
+      -0.16013,
+      1.48413
+     ],
+     "tail": [
+      -0.0928,
+      -0.14013,
+      1.48413
+     ],
+     "roll": 0.0,
+     "deform": true
+    },
+    {
+     "name": "clavicle.L",
+     "parent": "chest",
+     "head": [
+      0.022,
+      -0.00758,
+      1.18423
+     ],
+     "tail": [
+      0.18832,
+      -0.00108,
+      1.18573
+     ],
+     "roll": 1.561806,
+     "deform": true
+    },
+    {
+     "name": "upper_arm.L",
+     "parent": "clavicle.L",
+     "head": [
+      0.18832,
+      -0.00108,
+      1.18573
+     ],
+     "tail": [
+      0.26411,
+      0.0135,
+      0.90294
+     ],
+     "roll": 2.881834,
+     "deform": true
+    },
+    {
+     "name": "forearm.L",
+     "parent": "upper_arm.L",
+     "head": [
+      0.26411,
+      0.0135,
+      0.90294
+     ],
+     "tail": [
+      0.32742,
+      -0.00781,
+      0.65383
+     ],
+     "roll": 2.889965,
+     "deform": true
+    },
+    {
+     "name": "forearm_twist.L",
+     "parent": "forearm.L",
+     "head": [
+      0.2926,
+      0.00391,
+      0.79084
+     ],
+     "tail": [
+      0.32742,
+      -0.00781,
+      0.65383
+     ],
+     "roll": -1.822932,
+     "deform": true
+    },
+    {
+     "name": "hand.L",
+     "parent": "forearm.L",
+     "head": [
+      0.32742,
+      -0.00781,
+      0.65383
+     ],
+     "tail": [
+      0.34185,
+      -0.01267,
+      0.58596
+     ],
+     "roll": -1.780236,
+     "deform": true
+    },
+    {
+     "name": "index.01.L",
+     "parent": "hand.L",
+     "head": [
+      0.33808,
+      -0.04896,
+      0.58974
+     ],
+     "tail": [
+      0.34317,
+      -0.05461,
+      0.5658
+     ],
+     "roll": -1.780235,
+     "deform": true
+    },
+    {
+     "name": "index.02.L",
+     "parent": "index.01.L",
+     "head": [
+      0.34317,
+      -0.05461,
+      0.5658
+     ],
+     "tail": [
+      0.34689,
+      -0.05874,
+      0.54831
+     ],
+     "roll": -1.780236,
+     "deform": true
+    },
+    {
+     "name": "index.03.L",
+     "parent": "index.02.L",
+     "head": [
+      0.34689,
+      -0.05874,
+      0.54831
+     ],
+     "tail": [
+      0.34982,
+      -0.062,
+      0.5345
+     ],
+     "roll": -1.780236,
+     "deform": true
+    },
+    {
+     "name": "middle.01.L",
+     "parent": "hand.L",
+     "head": [
+      0.33883,
+      -0.02481,
+      0.58619
+     ],
+     "tail": [
+      0.34422,
+      -0.02777,
+      0.56084
+     ],
+     "roll": -1.780237,
+     "deform": true
+    },
+    {
+     "name": "middle.02.L",
+     "parent": "middle.01.L",
+     "head": [
+      0.34422,
+      -0.02777,
+      0.56084
+     ],
+     "tail": [
+      0.34811,
+      -0.0299,
+      0.54254
+     ],
+     "roll": -1.780237,
+     "deform": true
+    },
+    {
+     "name": "middle.03.L",
+     "parent": "middle.02.L",
+     "head": [
+      0.34811,
+      -0.0299,
+      0.54254
+     ],
+     "tail": [
+      0.35101,
+      -0.03149,
+      0.52892
+     ],
+     "roll": -1.780234,
+     "deform": true
+    },
+    {
+     "name": "ring.01.L",
+     "parent": "hand.L",
+     "head": [
+      0.33879,
+      -0.00039,
+      0.58641
+     ],
+     "tail": [
+      0.34401,
+      -0.0004,
+      0.56185
+     ],
+     "roll": -1.780237,
+     "deform": true
+    },
+    {
+     "name": "ring.02.L",
+     "parent": "ring.01.L",
+     "head": [
+      0.34401,
+      -0.0004,
+      0.56185
+     ],
+     "tail": [
+      0.34782,
+      -0.0004,
+      0.54389
+     ],
+     "roll": -1.780236,
+     "deform": true
+    },
+    {
+     "name": "ring.03.L",
+     "parent": "ring.02.L",
+     "head": [
+      0.34782,
+      -0.0004,
+      0.54389
+     ],
+     "tail": [
+      0.35084,
+      -0.0004,
+      0.52972
+     ],
+     "roll": -1.780235,
+     "deform": true
+    },
+    {
+     "name": "pinky.01.L",
+     "parent": "hand.L",
+     "head": [
+      0.33792,
+      0.02314,
+      0.59048
+     ],
+     "tail": [
+      0.34211,
+      0.02561,
+      0.57079
+     ],
+     "roll": -1.780235,
+     "deform": true
+    },
+    {
+     "name": "pinky.02.L",
+     "parent": "pinky.01.L",
+     "head": [
+      0.34211,
+      0.02561,
+      0.57079
+     ],
+     "tail": [
+      0.3452,
+      0.02743,
+      0.55625
+     ],
+     "roll": -1.780236,
+     "deform": true
+    },
+    {
+     "name": "pinky.03.L",
+     "parent": "pinky.02.L",
+     "head": [
+      0.3452,
+      0.02743,
+      0.55625
+     ],
+     "tail": [
+      0.34779,
+      0.02896,
+      0.54406
+     ],
+     "roll": -1.780236,
+     "deform": true
+    },
+    {
+     "name": "thumb.01.L",
+     "parent": "hand.L",
+     "head": [
+      0.32164,
+      -0.03229,
+      0.63455
+     ],
+     "tail": [
+      0.32885,
+      -0.03472,
+      0.60062
+     ],
+     "roll": -1.780236,
+     "deform": true
+    },
+    {
+     "name": "thumb.02.L",
+     "parent": "thumb.01.L",
+     "head": [
+      0.31184,
+      -0.05617,
+      0.61125
+     ],
+     "tail": [
+      0.31504,
+      -0.07181,
+      0.58941
+     ],
+     "roll": -1.280449,
+     "deform": true
+    },
+    {
+     "name": "thumb.03.L",
+     "parent": "thumb.02.L",
+     "head": [
+      0.31504,
+      -0.07181,
+      0.58941
+     ],
+     "tail": [
+      0.31446,
+      -0.08122,
+      0.57145
+     ],
+     "roll": -1.005006,
+     "deform": true
+    },
+    {
+     "name": "clavicle.R",
+     "parent": "chest",
+     "head": [
+      -0.022,
+      -0.00758,
+      1.18423
+     ],
+     "tail": [
+      -0.18832,
+      -0.00108,
+      1.18573
+     ],
+     "roll": -1.561806,
+     "deform": true
+    },
+    {
+     "name": "upper_arm.R",
+     "parent": "clavicle.R",
+     "head": [
+      -0.18832,
+      -0.00108,
+      1.18573
+     ],
+     "tail": [
+      -0.26411,
+      0.0135,
+      0.90294
+     ],
+     "roll": -2.881834,
+     "deform": true
+    },
+    {
+     "name": "forearm.R",
+     "parent": "upper_arm.R",
+     "head": [
+      -0.26411,
+      0.0135,
+      0.90294
+     ],
+     "tail": [
+      -0.32742,
+      -0.00781,
+      0.65383
+     ],
+     "roll": -2.889965,
+     "deform": true
+    },
+    {
+     "name": "forearm_twist.R",
+     "parent": "forearm.R",
+     "head": [
+      -0.2926,
+      0.00391,
+      0.79084
+     ],
+     "tail": [
+      -0.32742,
+      -0.00781,
+      0.65383
+     ],
+     "roll": 1.822932,
+     "deform": true
+    },
+    {
+     "name": "hand.R",
+     "parent": "forearm.R",
+     "head": [
+      -0.32742,
+      -0.00781,
+      0.65383
+     ],
+     "tail": [
+      -0.34185,
+      -0.01267,
+      0.58596
+     ],
+     "roll": 1.780236,
+     "deform": true
+    },
+    {
+     "name": "index.01.R",
+     "parent": "hand.R",
+     "head": [
+      -0.33808,
+      -0.04896,
+      0.58974
+     ],
+     "tail": [
+      -0.34317,
+      -0.05461,
+      0.5658
+     ],
+     "roll": 1.780235,
+     "deform": true
+    },
+    {
+     "name": "index.02.R",
+     "parent": "index.01.R",
+     "head": [
+      -0.34317,
+      -0.05461,
+      0.5658
+     ],
+     "tail": [
+      -0.34689,
+      -0.05874,
+      0.54831
+     ],
+     "roll": 1.780236,
+     "deform": true
+    },
+    {
+     "name": "index.03.R",
+     "parent": "index.02.R",
+     "head": [
+      -0.34689,
+      -0.05874,
+      0.54831
+     ],
+     "tail": [
+      -0.34982,
+      -0.062,
+      0.5345
+     ],
+     "roll": 1.780236,
+     "deform": true
+    },
+    {
+     "name": "middle.01.R",
+     "parent": "hand.R",
+     "head": [
+      -0.33883,
+      -0.02481,
+      0.58619
+     ],
+     "tail": [
+      -0.34422,
+      -0.02777,
+      0.56084
+     ],
+     "roll": 1.780236,
+     "deform": true
+    },
+    {
+     "name": "middle.02.R",
+     "parent": "middle.01.R",
+     "head": [
+      -0.34422,
+      -0.02777,
+      0.56084
+     ],
+     "tail": [
+      -0.34811,
+      -0.0299,
+      0.54254
+     ],
+     "roll": 1.780237,
+     "deform": true
+    },
+    {
+     "name": "middle.03.R",
+     "parent": "middle.02.R",
+     "head": [
+      -0.34811,
+      -0.0299,
+      0.54254
+     ],
+     "tail": [
+      -0.35101,
+      -0.03149,
+      0.52892
+     ],
+     "roll": 1.780234,
+     "deform": true
+    },
+    {
+     "name": "ring.01.R",
+     "parent": "hand.R",
+     "head": [
+      -0.33879,
+      -0.00039,
+      0.58641
+     ],
+     "tail": [
+      -0.34401,
+      -0.0004,
+      0.56185
+     ],
+     "roll": 1.780237,
+     "deform": true
+    },
+    {
+     "name": "ring.02.R",
+     "parent": "ring.01.R",
+     "head": [
+      -0.34401,
+      -0.0004,
+      0.56185
+     ],
+     "tail": [
+      -0.34782,
+      -0.0004,
+      0.54389
+     ],
+     "roll": 1.780236,
+     "deform": true
+    },
+    {
+     "name": "ring.03.R",
+     "parent": "ring.02.R",
+     "head": [
+      -0.34782,
+      -0.0004,
+      0.54389
+     ],
+     "tail": [
+      -0.35084,
+      -0.0004,
+      0.52972
+     ],
+     "roll": 1.780234,
+     "deform": true
+    },
+    {
+     "name": "pinky.01.R",
+     "parent": "hand.R",
+     "head": [
+      -0.33792,
+      0.02314,
+      0.59048
+     ],
+     "tail": [
+      -0.34211,
+      0.02561,
+      0.57079
+     ],
+     "roll": 1.780235,
+     "deform": true
+    },
+    {
+     "name": "pinky.02.R",
+     "parent": "pinky.01.R",
+     "head": [
+      -0.34211,
+      0.02561,
+      0.57079
+     ],
+     "tail": [
+      -0.3452,
+      0.02743,
+      0.55625
+     ],
+     "roll": 1.780236,
+     "deform": true
+    },
+    {
+     "name": "pinky.03.R",
+     "parent": "pinky.02.R",
+     "head": [
+      -0.3452,
+      0.02743,
+      0.55625
+     ],
+     "tail": [
+      -0.34779,
+      0.02896,
+      0.54406
+     ],
+     "roll": 1.780236,
+     "deform": true
+    },
+    {
+     "name": "thumb.01.R",
+     "parent": "hand.R",
+     "head": [
+      -0.32164,
+      -0.03229,
+      0.63455
+     ],
+     "tail": [
+      -0.32885,
+      -0.03472,
+      0.60062
+     ],
+     "roll": 1.780236,
+     "deform": true
+    },
+    {
+     "name": "thumb.02.R",
+     "parent": "thumb.01.R",
+     "head": [
+      -0.31184,
+      -0.05617,
+      0.61125
+     ],
+     "tail": [
+      -0.31504,
+      -0.07181,
+      0.58941
+     ],
+     "roll": 1.280449,
+     "deform": true
+    },
+    {
+     "name": "thumb.03.R",
+     "parent": "thumb.02.R",
+     "head": [
+      -0.31504,
+      -0.07181,
+      0.58941
+     ],
+     "tail": [
+      -0.31446,
+      -0.08122,
+      0.57145
+     ],
+     "roll": 1.005006,
+     "deform": true
+    },
+    {
+     "name": "belly",
+     "parent": "spine",
+     "head": [
+      0.0,
+      0.0592,
+      0.86823
+     ],
+     "tail": [
+      0.0,
+      0.0592,
+      0.95703
+     ],
+     "roll": -0.0,
+     "deform": true
+    },
+    {
+     "name": "hand_ik.L",
+     "parent": "root",
+     "head": [
+      0.32742,
+      -0.00781,
+      0.65383
+     ],
+     "tail": [
+      0.34185,
+      -0.01267,
+      0.58596
+     ],
+     "roll": -1.780236,
+     "deform": false
+    },
+    {
+     "name": "elbow_pole.L",
+     "parent": "root",
+     "head": [
+      0.32411,
+      0.4335,
+      0.90294
+     ],
+     "tail": [
+      0.32411,
+      0.4835,
+      0.90294
+     ],
+     "roll": 0.0,
+     "deform": false
+    },
+    {
+     "name": "foot_ik.L",
+     "parent": "root",
+     "head": [
+      0.16456,
+      0.04862,
+      0.0
+     ],
+     "tail": [
+      0.16456,
+      -0.07178,
+      0.0
+     ],
+     "roll": 0.0,
+     "deform": false
+    },
+    {
+     "name": "heel.L",
+     "parent": "foot_ik.L",
+     "head": [
+      0.16456,
+      0.04862,
+      0.0
+     ],
+     "tail": [
+      0.16456,
+      0.01422,
+      0.0
+     ],
+     "roll": -3.141593,
+     "deform": false
+    },
+    {
+     "name": "toe_tip.L",
+     "parent": "heel.L",
+     "head": [
+      0.16456,
+      -0.1767,
+      0.0
+     ],
+     "tail": [
+      0.16456,
+      -0.2111,
+      0.0
+     ],
+     "roll": 3.141593,
+     "deform": false
+    },
+    {
+     "name": "ball.L",
+     "parent": "toe_tip.L",
+     "head": [
+      0.16456,
+      -0.11392,
+      0.02408
+     ],
+     "tail": [
+      0.16456,
+      -0.14832,
+      0.02408
+     ],
+     "roll": 3.141593,
+     "deform": false
+    },
+    {
+     "name": "ankle_ik.L",
+     "parent": "ball.L",
+     "head": [
+      0.16456,
+      -0.0047,
+      0.06536
+     ],
+     "tail": [
+      0.16456,
+      -0.0391,
+      0.06536
+     ],
+     "roll": -0.0,
+     "deform": false
+    },
+    {
+     "name": "foot_mch.L",
+     "parent": "ball.L",
+     "head": [
+      0.16456,
+      -0.0047,
+      0.06536
+     ],
+     "tail": [
+      0.16456,
+      -0.11392,
+      0.02408
+     ],
+     "roll": 3.141592,
+     "deform": false
+    },
+    {
+     "name": "toe_ctrl.L",
+     "parent": "toe_tip.L",
+     "head": [
+      0.16456,
+      -0.11392,
+      0.02408
+     ],
+     "tail": [
+      0.16456,
+      -0.15262,
+      0.02236
+     ],
+     "roll": -3.141593,
+     "deform": false
+    },
+    {
+     "name": "knee_pole.L",
+     "parent": "foot_ik.L",
+     "head": [
+      0.16226,
+      -0.60875,
+      0.40961
+     ],
+     "tail": [
+      0.16226,
+      -0.65875,
+      0.40961
+     ],
+     "roll": 0.0,
+     "deform": false
+    },
+    {
+     "name": "hand_ik.R",
+     "parent": "root",
+     "head": [
+      -0.32742,
+      -0.00781,
+      0.65383
+     ],
+     "tail": [
+      -0.34185,
+      -0.01267,
+      0.58596
+     ],
+     "roll": 1.780236,
+     "deform": false
+    },
+    {
+     "name": "elbow_pole.R",
+     "parent": "root",
+     "head": [
+      -0.32411,
+      0.4335,
+      0.90294
+     ],
+     "tail": [
+      -0.32411,
+      0.4835,
+      0.90294
+     ],
+     "roll": 0.0,
+     "deform": false
+    },
+    {
+     "name": "foot_ik.R",
+     "parent": "root",
+     "head": [
+      -0.16456,
+      0.04862,
+      0.0
+     ],
+     "tail": [
+      -0.16456,
+      -0.07178,
+      0.0
+     ],
+     "roll": 0.0,
+     "deform": false
+    },
+    {
+     "name": "heel.R",
+     "parent": "foot_ik.R",
+     "head": [
+      -0.16456,
+      0.04862,
+      0.0
+     ],
+     "tail": [
+      -0.16456,
+      0.01422,
+      0.0
+     ],
+     "roll": -3.141593,
+     "deform": false
+    },
+    {
+     "name": "toe_tip.R",
+     "parent": "heel.R",
+     "head": [
+      -0.16456,
+      -0.1767,
+      0.0
+     ],
+     "tail": [
+      -0.16456,
+      -0.2111,
+      0.0
+     ],
+     "roll": 3.141593,
+     "deform": false
+    },
+    {
+     "name": "ball.R",
+     "parent": "toe_tip.R",
+     "head": [
+      -0.16456,
+      -0.11392,
+      0.02408
+     ],
+     "tail": [
+      -0.16456,
+      -0.14832,
+      0.02408
+     ],
+     "roll": 3.141593,
+     "deform": false
+    },
+    {
+     "name": "ankle_ik.R",
+     "parent": "ball.R",
+     "head": [
+      -0.16456,
+      -0.0047,
+      0.06536
+     ],
+     "tail": [
+      -0.16456,
+      -0.0391,
+      0.06536
+     ],
+     "roll": -0.0,
+     "deform": false
+    },
+    {
+     "name": "foot_mch.R",
+     "parent": "ball.R",
+     "head": [
+      -0.16456,
+      -0.0047,
+      0.06536
+     ],
+     "tail": [
+      -0.16456,
+      -0.11392,
+      0.02408
+     ],
+     "roll": 3.141592,
+     "deform": false
+    },
+    {
+     "name": "toe_ctrl.R",
+     "parent": "toe_tip.R",
+     "head": [
+      -0.16456,
+      -0.11392,
+      0.02408
+     ],
+     "tail": [
+      -0.16456,
+      -0.15262,
+      0.02236
+     ],
+     "roll": -3.141593,
+     "deform": false
+    },
+    {
+     "name": "knee_pole.R",
+     "parent": "foot_ik.R",
+     "head": [
+      -0.16226,
+      -0.60875,
+      0.40961
+     ],
+     "tail": [
+      -0.16226,
+      -0.65875,
+      0.40961
+     ],
+     "roll": 0.0,
+     "deform": false
+    }
+   ]
+  },
+  "WOMAN-arm.L": {
+   "type": "MESH",
+   "parent": "RIG-woman",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 9000,
+   "islands": 1,
+   "area_m2": 0.14874,
+   "camera_distance_m": 0.404,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-woman",
+   "want_px": 399,
+   "materials_x5": [
+    "WOMAN-skin"
+   ],
+   "atlas": "woman-a02",
+   "tris_export": 9000,
+   "vertex_groups": 19
+  },
+  "WOMAN-arm.R": {
+   "type": "MESH",
+   "parent": "RIG-woman",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 9000,
+   "islands": 1,
+   "area_m2": 0.14874,
+   "camera_distance_m": 0.584,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-woman",
+   "want_px": 399,
+   "materials_x5": [
+    "WOMAN-skin"
+   ],
+   "atlas": "woman-a02",
+   "tris_export": 9000,
+   "vertex_groups": 19
+  },
+  "WOMAN-basket": {
+   "type": "MESH",
+   "parent": "RIG-woman",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 2140,
+   "islands": 3,
+   "area_m2": 0.15427,
+   "camera_distance_m": 0.409,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-woman",
+   "want_px": 407,
+   "materials_x5": [
+    "WOMAN-wicker"
+   ],
+   "atlas": "woman-a02",
+   "tris_export": 2140,
+   "vertex_groups": 1
+  },
+  "WOMAN-boot.L": {
+   "type": "MESH",
+   "parent": "RIG-woman",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 4000,
+   "islands": 1,
+   "area_m2": 0.08609,
+   "camera_distance_m": 0.951,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-woman",
+   "want_px": 304,
+   "materials_x5": [
+    "WOMAN-shoe"
+   ],
+   "atlas": "woman-a02",
+   "tris_export": 4000,
+   "vertex_groups": 3
+  },
+  "WOMAN-boot.R": {
+   "type": "MESH",
+   "parent": "RIG-woman",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 4000,
+   "islands": 1,
+   "area_m2": 0.08609,
+   "camera_distance_m": 0.927,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-woman",
+   "want_px": 304,
+   "materials_x5": [
+    "WOMAN-shoe"
+   ],
+   "atlas": "woman-a02",
+   "tris_export": 4000,
+   "vertex_groups": 3
+  },
+  "WOMAN-brow.L": {
+   "type": "MESH",
+   "parent": "RIG-woman",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 2408,
+   "islands": 1,
+   "area_m2": 0.00196,
+   "camera_distance_m": 0.605,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-woman",
+   "want_px": 46,
+   "materials_x5": [
+    "WOMAN-brow"
+   ],
+   "atlas": "woman-a02",
+   "tris_export": 2408,
+   "vertex_groups": 3
+  },
+  "WOMAN-brow.R": {
+   "type": "MESH",
+   "parent": "RIG-woman",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 2408,
+   "islands": 1,
+   "area_m2": 0.00199,
+   "camera_distance_m": 0.532,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-woman",
+   "want_px": 46,
+   "materials_x5": [
+    "WOMAN-brow"
+   ],
+   "atlas": "woman-a02",
+   "tris_export": 2408,
+   "vertex_groups": 3
+  },
+  "WOMAN-cuff.L": {
+   "type": "MESH",
+   "parent": "RIG-woman",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 672,
+   "islands": 1,
+   "area_m2": 0.03065,
+   "camera_distance_m": 0.604,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-woman",
+   "want_px": 181,
+   "materials_x5": [
+    "WOMAN-dress"
+   ],
+   "atlas": "woman-a02",
+   "tris_export": 672,
+   "vertex_groups": 3
+  },
+  "WOMAN-cuff.R": {
+   "type": "MESH",
+   "parent": "RIG-woman",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 672,
+   "islands": 1,
+   "area_m2": 0.03061,
+   "camera_distance_m": 0.636,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-woman",
+   "want_px": 181,
+   "materials_x5": [
+    "WOMAN-dress"
+   ],
+   "atlas": "woman-a02",
+   "tris_export": 672,
+   "vertex_groups": 3
+  },
+  "WOMAN-eye.L": {
+   "type": "MESH",
+   "parent": "RIG-woman",
+   "parent_type": "BONE",
+   "parent_bone": "eye.L",
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.05655,
+    -0.11953,
+    1.42903
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     -0.0,
+     0.05655
+    ],
+    [
+     -0.0,
+     1.0,
+     0.0,
+     -0.11953
+    ],
+    [
+     -0.0,
+     0.0,
+     1.0,
+     1.42903
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 2976,
+   "islands": 1,
+   "area_m2": 0.01218,
+   "camera_distance_m": 0.612,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-woman",
+   "want_px": 114,
+   "materials_x5": [
+    "WOMAN-eye"
+   ],
+   "atlas": "woman-a02",
+   "tris_export": 2976,
+   "vertex_groups": 0
+  },
+  "WOMAN-eye.R": {
+   "type": "MESH",
+   "parent": "RIG-woman",
+   "parent_type": "BONE",
+   "parent_bone": "eye.R",
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    -0.05655,
+    -0.11953,
+    1.42903
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     -0.0,
+     -0.05655
+    ],
+    [
+     -0.0,
+     1.0,
+     0.0,
+     -0.11953
+    ],
+    [
+     -0.0,
+     0.0,
+     1.0,
+     1.42903
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 2976,
+   "islands": 1,
+   "area_m2": 0.01218,
+   "camera_distance_m": 0.554,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-woman",
+   "want_px": 114,
+   "materials_x5": [
+    "WOMAN-eye"
+   ],
+   "atlas": "woman-a02",
+   "tris_export": 2976,
+   "vertex_groups": 0
+  },
+  "WOMAN-hair": {
+   "type": "MESH",
+   "parent": "RIG-woman",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 5095,
+   "islands": 15,
+   "area_m2": 0.10301,
+   "camera_distance_m": 0.335,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-woman",
+   "want_px": 332,
+   "materials_x5": [
+    "WOMAN-hair",
+    "WOMAN-hair-shell"
+   ],
+   "atlas": "woman-a02",
+   "tris_export": 5095,
+   "vertex_groups": 5
+  },
+  "WOMAN-head": {
+   "type": "MESH",
+   "parent": "RIG-woman",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 39999,
+   "islands": 6,
+   "area_m2": 0.42562,
+   "camera_distance_m": 0.339,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-woman",
+   "want_px": 676,
+   "materials_x5": [
+    "WOMAN-beard",
+    "WOMAN-beard-shell",
+    "WOMAN-skin"
+   ],
+   "atlas": "woman-a00",
+   "tris_export": 39999,
+   "shape_keys": [
+    "Basis",
+    "smile.L",
+    "smile.R",
+    "frown.L",
+    "frown.R",
+    "corner_in.L",
+    "corner_in.R",
+    "lip_press.L",
+    "lip_press.R",
+    "cheek_lift.L",
+    "cheek_lift.R",
+    "cheek_puff.L",
+    "cheek_puff.R",
+    "jaw_clench.L",
+    "jaw_clench.R",
+    "nose_scrunch",
+    "nostril_flare",
+    "brow_knit",
+    "swallow"
+   ],
+   "vertex_groups": 12
+  },
+  "WOMAN-kerchief": {
+   "type": "MESH",
+   "parent": "RIG-woman",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 1944,
+   "islands": 1,
+   "area_m2": 0.11155,
+   "camera_distance_m": 0.474,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-woman",
+   "want_px": 346,
+   "materials_x5": [
+    "WOMAN-kerchief"
+   ],
+   "atlas": "woman-a02",
+   "tris_export": 1944,
+   "vertex_groups": 5
+  },
+  "WOMAN-laces.L": {
+   "type": "MESH",
+   "parent": "RIG-woman",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 720,
+   "islands": 1,
+   "area_m2": 0.00146,
+   "camera_distance_m": 1.056,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-woman",
+   "want_px": 40,
+   "materials_x5": [
+    "WOMAN-eyelet",
+    "WOMAN-lace"
+   ],
+   "atlas": "woman-a02",
+   "tris_export": 720,
+   "vertex_groups": 2
+  },
+  "WOMAN-laces.R": {
+   "type": "MESH",
+   "parent": "RIG-woman",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 720,
+   "islands": 1,
+   "area_m2": 0.00148,
+   "camera_distance_m": 1.028,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-woman",
+   "want_px": 40,
+   "materials_x5": [
+    "WOMAN-eyelet",
+    "WOMAN-lace"
+   ],
+   "atlas": "woman-a02",
+   "tris_export": 720,
+   "vertex_groups": 2
+  },
+  "WOMAN-lid_lo.L": {
+   "type": "MESH",
+   "parent": "RIG-woman",
+   "parent_type": "BONE",
+   "parent_bone": "lid_lo.L",
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     -0.0,
+     0.0
+    ],
+    [
+     -0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     -0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 2276,
+   "islands": 1,
+   "area_m2": 0.0128,
+   "camera_distance_m": 0.606,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-woman",
+   "want_px": 117,
+   "materials_x5": [
+    "WOMAN-lid"
+   ],
+   "atlas": "woman-a02",
+   "tris_export": 2276,
+   "vertex_groups": 0
+  },
+  "WOMAN-lid_lo.R": {
+   "type": "MESH",
+   "parent": "RIG-woman",
+   "parent_type": "BONE",
+   "parent_bone": "lid_lo.R",
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     -0.0,
+     0.0
+    ],
+    [
+     -0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     -0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 2276,
+   "islands": 1,
+   "area_m2": 0.0128,
+   "camera_distance_m": 0.559,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-woman",
+   "want_px": 117,
+   "materials_x5": [
+    "WOMAN-lid"
+   ],
+   "atlas": "woman-a02",
+   "tris_export": 2276,
+   "vertex_groups": 0
+  },
+  "WOMAN-lid_up.L": {
+   "type": "MESH",
+   "parent": "RIG-woman",
+   "parent_type": "BONE",
+   "parent_bone": "lid_up.L",
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     -0.0,
+     -0.0,
+     0.0
+    ],
+    [
+     -0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     -0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 2276,
+   "islands": 1,
+   "area_m2": 0.01471,
+   "camera_distance_m": 0.614,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-woman",
+   "want_px": 126,
+   "materials_x5": [
+    "WOMAN-lid"
+   ],
+   "atlas": "woman-a02",
+   "tris_export": 2276,
+   "vertex_groups": 0
+  },
+  "WOMAN-lid_up.R": {
+   "type": "MESH",
+   "parent": "RIG-woman",
+   "parent_type": "BONE",
+   "parent_bone": "lid_up.R",
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     -0.0,
+     -0.0,
+     0.0
+    ],
+    [
+     -0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     -0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 2276,
+   "islands": 1,
+   "area_m2": 0.01471,
+   "camera_distance_m": 0.547,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-woman",
+   "want_px": 126,
+   "materials_x5": [
+    "WOMAN-lid"
+   ],
+   "atlas": "woman-a02",
+   "tris_export": 2276,
+   "vertex_groups": 0
+  },
+  "WOMAN-scarf": {
+   "type": "MESH",
+   "parent": "RIG-woman",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 12399,
+   "islands": 3,
+   "area_m2": 0.49985,
+   "camera_distance_m": 0.314,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-woman",
+   "want_px": 732,
+   "materials_x5": [
+    "WOMAN-scarf"
+   ],
+   "atlas": "woman-a02",
+   "tris_export": 12399,
+   "vertex_groups": 1
+  },
+  "WOMAN-scarf-knot": {
+   "type": "MESH",
+   "parent": "RIG-woman",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 4500,
+   "islands": 2,
+   "area_m2": 0.05223,
+   "camera_distance_m": 0.369,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-woman",
+   "want_px": 237,
+   "materials_x5": [
+    "WOMAN-scarf"
+   ],
+   "atlas": "woman-a02",
+   "tris_export": 4500,
+   "vertex_groups": 3
+  },
+  "WOMAN-shawl": {
+   "type": "MESH",
+   "parent": "RIG-woman",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 6144,
+   "islands": 1,
+   "area_m2": 0.7604,
+   "camera_distance_m": 0.196,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-woman",
+   "want_px": 903,
+   "materials_x5": [
+    "WOMAN-shawl"
+   ],
+   "atlas": "woman-a02",
+   "tris_export": 6144,
+   "vertex_groups": 10
+  },
+  "WOMAN-shirt": {
+   "type": "MESH",
+   "parent": "RIG-woman",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 2658,
+   "islands": 3,
+   "area_m2": 0.34064,
+   "camera_distance_m": 0.217,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-woman",
+   "want_px": 604,
+   "materials_x5": [
+    "WOMAN-dress"
+   ],
+   "atlas": "woman-a02",
+   "tris_export": 2658,
+   "vertex_groups": 10
+  },
+  "WOMAN-skirt": {
+   "type": "MESH",
+   "parent": "RIG-woman",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 7680,
+   "islands": 1,
+   "area_m2": 3.16491,
+   "camera_distance_m": 0.245,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-woman",
+   "want_px": 1842,
+   "materials_x5": [
+    "WOMAN-dress"
+   ],
+   "atlas": "woman-a01",
+   "tris_export": 7680,
+   "vertex_groups": 10
+  },
+  "WOMAN-sleeve.L": {
+   "type": "MESH",
+   "parent": "RIG-woman",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 1518,
+   "islands": 1,
+   "area_m2": 0.16775,
+   "camera_distance_m": 0.325,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-woman",
+   "want_px": 424,
+   "materials_x5": [
+    "WOMAN-dress"
+   ],
+   "atlas": "woman-a02",
+   "tris_export": 1518,
+   "vertex_groups": 5
+  },
+  "WOMAN-sleeve.R": {
+   "type": "MESH",
+   "parent": "RIG-woman",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 1522,
+   "islands": 1,
+   "area_m2": 0.16841,
+   "camera_distance_m": 0.573,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-woman",
+   "want_px": 425,
+   "materials_x5": [
+    "WOMAN-dress"
+   ],
+   "atlas": "woman-a02",
+   "tris_export": 1522,
+   "vertex_groups": 5
+  },
+  "WOMAN-sole.L": {
+   "type": "MESH",
+   "parent": "RIG-woman",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 798,
+   "islands": 1,
+   "area_m2": 0.05024,
+   "camera_distance_m": 1.048,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-woman",
+   "want_px": 232,
+   "materials_x5": [
+    "WOMAN-sole"
+   ],
+   "atlas": "woman-a02",
+   "tris_export": 798,
+   "vertex_groups": 3
+  },
+  "WOMAN-sole.R": {
+   "type": "MESH",
+   "parent": "RIG-woman",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 798,
+   "islands": 1,
+   "area_m2": 0.05019,
+   "camera_distance_m": 1.026,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-woman",
+   "want_px": 232,
+   "materials_x5": [
+    "WOMAN-sole"
+   ],
+   "atlas": "woman-a02",
+   "tris_export": 798,
+   "vertex_groups": 3
+  },
+  "WOMAN-trousers": {
+   "type": "MESH",
+   "parent": "RIG-woman",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 3353,
+   "islands": 2,
+   "area_m2": 0.25142,
+   "camera_distance_m": 0.777,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-woman",
+   "want_px": 519,
+   "materials_x5": [
+    "WOMAN-stocking"
+   ],
+   "atlas": "woman-a02",
+   "tris_export": 3353,
+   "vertex_groups": 8
+  }
+ },
+ "atlases": [
+  {
+   "id": "woman-a00",
+   "size": 1024,
+   "class": "opaque",
+   "feature": "ASSET-woman",
+   "objects": [
+    "WOMAN-head"
+   ],
+   "plan": {
+    "rough": [
+     "bake",
+     null
+    ],
+    "metal": [
+     "const",
+     0.0
+    ],
+    "alpha": [
+     "none",
+     1.0
+    ],
+    "emit": [
+     "none",
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "normal": [
+     "bake",
+     null
+    ]
+   },
+   "emit_strength": 0.0
+  },
+  {
+   "id": "woman-a01",
+   "size": 2048,
+   "class": "opaque",
+   "feature": "ASSET-woman",
+   "objects": [
+    "WOMAN-skirt"
+   ],
+   "plan": {
+    "rough": [
+     "const",
+     0.8999999761581421
+    ],
+    "metal": [
+     "const",
+     0.0
+    ],
+    "alpha": [
+     "none",
+     1.0
+    ],
+    "emit": [
+     "none",
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "normal": [
+     "bake",
+     null
+    ]
+   },
+   "emit_strength": 0.0
+  },
+  {
+   "id": "woman-a02",
+   "size": 2048,
+   "class": "opaque",
+   "feature": "ASSET-woman",
+   "objects": [
+    "WOMAN-arm.L",
+    "WOMAN-arm.R",
+    "WOMAN-basket",
+    "WOMAN-boot.L",
+    "WOMAN-boot.R",
+    "WOMAN-brow.L",
+    "WOMAN-brow.R",
+    "WOMAN-cuff.L",
+    "WOMAN-cuff.R",
+    "WOMAN-eye.L",
+    "WOMAN-eye.R",
+    "WOMAN-hair",
+    "WOMAN-kerchief",
+    "WOMAN-laces.L",
+    "WOMAN-laces.R",
+    "WOMAN-lid_lo.L",
+    "WOMAN-lid_lo.R",
+    "WOMAN-lid_up.L",
+    "WOMAN-lid_up.R",
+    "WOMAN-scarf",
+    "WOMAN-scarf-knot",
+    "WOMAN-shawl",
+    "WOMAN-shirt",
+    "WOMAN-sleeve.L",
+    "WOMAN-sleeve.R",
+    "WOMAN-sole.L",
+    "WOMAN-sole.R",
+    "WOMAN-trousers"
+   ],
+   "plan": {
+    "rough": [
+     "bake",
+     null
+    ],
+    "metal": [
+     "bake",
+     null
+    ],
+    "alpha": [
+     "none",
+     1.0
+    ],
+    "emit": [
+     "none",
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "normal": [
+     "bake",
+     null
+    ]
+   },
+   "emit_strength": 0.0
+  }
+ ],
+ "textures": [
+  {
+   "atlas": "woman-a00",
+   "channel": "base",
+   "file": "textures/woman/woman-a00-base.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "gpu_bytes_rgba8_mips": 5592405
+  },
+  {
+   "atlas": "woman-a00",
+   "channel": "orm",
+   "file": "textures/woman/woman-a00-orm.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "gpu_bytes_rgba8_mips": 5592405
+  },
+  {
+   "atlas": "woman-a00",
+   "channel": "normal",
+   "file": "textures/woman/woman-a00-normal.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "gpu_bytes_rgba8_mips": 5592405
+  },
+  {
+   "atlas": "woman-a01",
+   "channel": "base",
+   "file": "textures/woman/woman-a01-base.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "gpu_bytes_rgba8_mips": 22369621
+  },
+  {
+   "atlas": "woman-a01",
+   "channel": "normal",
+   "file": "textures/woman/woman-a01-normal.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "gpu_bytes_rgba8_mips": 5592405
+  },
+  {
+   "atlas": "woman-a02",
+   "channel": "base",
+   "file": "textures/woman/woman-a02-base.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "gpu_bytes_rgba8_mips": 22369621
+  },
+  {
+   "atlas": "woman-a02",
+   "channel": "orm",
+   "file": "textures/woman/woman-a02-orm.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "gpu_bytes_rgba8_mips": 5592405
+  },
+  {
+   "atlas": "woman-a02",
+   "channel": "normal",
+   "file": "textures/woman/woman-a02-normal.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "gpu_bytes_rgba8_mips": 5592405
+  }
+ ],
+ "instances": [],
+ "warnings": [
+  "WOMAN-head: shape keys and modifiers ['NODES']: modifiers NOT applied (shape keys kept)"
+ ],
+ "vertex_colour_objects": {},
+ "stats": {
+  "objects_exported": 31,
+  "tris": 139204,
+  "instance_tris": 0,
+  "textures": 8,
+  "texture_gpu_MB": 74.7,
+  "glb_MB": 11.2,
+  "seconds": 98.6
+ },
+ "unknown_shaders": []
+}

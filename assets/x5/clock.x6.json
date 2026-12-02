@@ -1,0 +1,517 @@
+{
+ "asset": "clock",
+ "schema": "x6-x5-export/1",
+ "blender": "5.2.0 LTS",
+ "input": {
+  "blend": "/Users/nellwatson/Documents/GitHub/AIFables/output/fable-films/X5-broom-showcase/blender/assets/clock.blend",
+  "sha256": "e49c37b7facc5285aae820b5f73777f2d352712fcbb7704e1322568a588b7e7e",
+  "bytes": 130267,
+  "collections": [
+   "ASSET-clock"
+  ]
+ },
+ "settings": {
+  "density_px_per_m": 1024,
+  "atlas_max": 2048,
+  "bake_samples": 8,
+  "margin_px": 8
+ },
+ "axis": "glTF Y up: Blender (x, y, z) -> glTF (x, z, -y). At the three.js scene root the glb sits where X6's WORLD group (rotation.x = -PI/2) puts Blender coordinates; inside WORLD wrap it in a group with rotation.x = +PI/2.",
+ "exclusions": [
+  {
+   "name": "COL-clock-body",
+   "type": "MESH",
+   "reason": "collision proxy (COL-*): hidden from render in X5, measured only by its collide gate"
+  }
+ ],
+ "lights": [],
+ "nodes": {
+  "CLOCK-root": {
+   "type": "EMPTY",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.85,
+    3.4,
+    1.85
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.85
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     3.4
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     1.85
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "CLOCK-cap": {
+   "type": "MESH",
+   "parent": "CLOCK-root",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.85,
+    3.4,
+    1.85
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.85
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     3.4
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     1.85
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 360,
+   "islands": 1,
+   "area_m2": 0.00052,
+   "camera_distance_m": 0.943,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-clock",
+   "want_px": 31,
+   "materials_x5": [
+    "CLOCK-mat-iron"
+   ],
+   "atlas": "clock-a00",
+   "tris_export": 360,
+   "vertex_groups": 0
+  },
+  "CLOCK-case": {
+   "type": "MESH",
+   "parent": "CLOCK-root",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.85,
+    3.4,
+    1.85
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.85
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     3.4
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     1.85
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 1920,
+   "islands": 1,
+   "area_m2": 0.16946,
+   "camera_distance_m": 0.824,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-clock",
+   "want_px": 568,
+   "materials_x5": [
+    "CLOCK-mat-case"
+   ],
+   "atlas": "clock-a00",
+   "tris_export": 1920,
+   "vertex_groups": 0
+  },
+  "CLOCK-face": {
+   "type": "MESH",
+   "parent": "CLOCK-root",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.85,
+    3.4,
+    1.85
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.85
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     3.4
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     1.85
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 380,
+   "islands": 1,
+   "area_m2": 0.13199,
+   "camera_distance_m": 0.852,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-clock",
+   "want_px": 502,
+   "materials_x5": [
+    "CLOCK-mat-face"
+   ],
+   "atlas": "clock-a00",
+   "tris_export": 380,
+   "vertex_groups": 0
+  },
+  "CLOCK-hand-hour": {
+   "type": "MESH",
+   "parent": "CLOCK-root",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.85,
+    3.4,
+    1.85
+   ],
+   "matrix_world_blender": [
+    [
+     0.573576,
+     0.0,
+     -0.819152,
+     0.85
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     3.4
+    ],
+    [
+     0.819152,
+     0.0,
+     0.573576,
+     1.85
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 160,
+   "islands": 1,
+   "area_m2": 0.00244,
+   "camera_distance_m": 0.924,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-clock",
+   "want_px": 68,
+   "materials_x5": [
+    "CLOCK-mat-iron"
+   ],
+   "atlas": "clock-a00",
+   "tris_export": 160,
+   "vertex_groups": 0
+  },
+  "CLOCK-hand-minute": {
+   "type": "MESH",
+   "parent": "CLOCK-root",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.85,
+    3.4,
+    1.85
+   ],
+   "matrix_world_blender": [
+    [
+     0.5,
+     0.0,
+     0.866025,
+     0.85
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     3.4
+    ],
+    [
+     -0.866025,
+     0.0,
+     0.5,
+     1.85
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 160,
+   "islands": 1,
+   "area_m2": 0.00233,
+   "camera_distance_m": 0.94,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-clock",
+   "want_px": 67,
+   "materials_x5": [
+    "CLOCK-mat-iron"
+   ],
+   "atlas": "clock-a00",
+   "tris_export": 160,
+   "vertex_groups": 0
+  },
+  "CLOCK-hanger": {
+   "type": "MESH",
+   "parent": "CLOCK-root",
+   "parent_type": "OBJECT",
+   "parent_bone": null,
+   "hidden_by_default": false,
+   "object_colour_at_bake": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "visible_shadow": true,
+   "pivot_blender": [
+    0.85,
+    3.4,
+    1.85
+   ],
+   "matrix_world_blender": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.85
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     3.4
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     1.85
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tris": 12,
+   "islands": 1,
+   "area_m2": 0.00116,
+   "camera_distance_m": 1.074,
+   "density_weight": 1.0,
+   "cls": "opaque",
+   "feature": "ASSET-clock",
+   "want_px": 47,
+   "materials_x5": [
+    "CLOCK-mat-iron"
+   ],
+   "atlas": "clock-a00",
+   "tris_export": 12,
+   "vertex_groups": 0
+  }
+ },
+ "atlases": [
+  {
+   "id": "clock-a00",
+   "size": 1024,
+   "class": "opaque",
+   "feature": "ASSET-clock",
+   "objects": [
+    "CLOCK-cap",
+    "CLOCK-case",
+    "CLOCK-face",
+    "CLOCK-hand-hour",
+    "CLOCK-hand-minute",
+    "CLOCK-hanger"
+   ],
+   "plan": {
+    "rough": [
+     "bake",
+     null
+    ],
+    "metal": [
+     "bake",
+     null
+    ],
+    "alpha": [
+     "none",
+     1.0
+    ],
+    "emit": [
+     "none",
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "normal": [
+     "bake",
+     null
+    ]
+   },
+   "emit_strength": 0.0
+  }
+ ],
+ "textures": [
+  {
+   "atlas": "clock-a00",
+   "channel": "base",
+   "file": "textures/clock/clock-a00-base.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "gpu_bytes_rgba8_mips": 5592405
+  },
+  {
+   "atlas": "clock-a00",
+   "channel": "orm",
+   "file": "textures/clock/clock-a00-orm.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "gpu_bytes_rgba8_mips": 5592405
+  },
+  {
+   "atlas": "clock-a00",
+   "channel": "normal",
+   "file": "textures/clock/clock-a00-normal.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "gpu_bytes_rgba8_mips": 5592405
+  }
+ ],
+ "instances": [],
+ "warnings": [],
+ "vertex_colour_objects": {},
+ "stats": {
+  "objects_exported": 7,
+  "tris": 2992,
+  "instance_tris": 0,
+  "textures": 3,
+  "texture_gpu_MB": 16.0,
+  "glb_MB": 0.22,
+  "seconds": 9.5
+ },
+ "unknown_shaders": []
+}
