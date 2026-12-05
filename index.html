@@ -7089,7 +7089,7 @@ window.X6_PROGRESS = (() => { const got = {}; return (k, loaded, total) => {
   if (bar) bar.style.width = pct + '%'; if (box) box.setAttribute('aria-valuenow', String(pct));
 }; })();
 if (!document.createElement('canvas').getContext('webgl2')) { window.X6_FALLBACK(); } else {
-const BUILD_ID = '2fd5833809b6e781';
+const BUILD_ID = '6243e56a28de0f83';
 // ===== 00_util.js =====
 // ---- utilities: seeded randomness, easing, small vector helpers, the one Blender-to-three conversion ----------------
 // Every number in the data is in Blender's world: metres, Z up, x right, y towards the back wall. Everything in the
@@ -12031,7 +12031,7 @@ const FILMRT = (() => {
     // the thin lens: a circle of confusion A f |z - zf| / (z (zf - f)) on a sensor u.camera.sensor mm across, 16:9 frames;
     // the post pass takes it as aperture x |z - zf| / z x 2 % of the frame's height, in radius
     const lens = u.camera.lens || 30, fm = lens / 1000, A = fm / ((u.x5focus && u.x5focus.fstop) || lens / 24), sw = (u.camera.sensor || 36) / 1000;
-    return { focus, aperture: 0.5 * A * fm / (Math.max(focus - fm, 0.05) * sw) * (16 / 9) / 0.02 };
+    return { focus, aperture: 0.5 * A * fm / (Math.max(focus - fm, 0.05) * sw) * (16 / 9) / 0.02, seed: U().indexOf(u) * 1000 + Math.round(f) };
   }
 
   // ---------- the film's clock ----------
@@ -12471,6 +12471,12 @@ const POST = (() => {
       lutTex.format = THREE.RGBAFormat; lutTex.type = THREE.UnsignedByteType; lutTex.minFilter = lutTex.magFilter = THREE.LinearFilter;
       lutTex.wrapS = lutTex.wrapT = lutTex.wrapR = THREE.ClampToEdgeWrapping; lutTex.unpackAlignment = 1; lutTex.needsUpdate = true;
     }
+    // the film finish (&film=1, off by default; X5 renders neither): a fine grain, strongest in the midtones, and a gate
+    // weave, the whole picture shifted a fraction of a pixel each frame as a stop-motion camera's would be. Both are
+    // seeded by the frame (opts.seed), so any frame renders the same. &grain= (amplitude, 0.04: the BR15 key still's
+    // pixel noise, 2 levels in 255 on the dark door, 4 on the wall) and &weave= (pixels, 0.4) set them
+    const FQ = new URLSearchParams(location.search), FILM_ON = FQ.get('film') === '1';
+    const GRAIN = FILM_ON ? +(FQ.get('grain') ?? 0.04) : 0, WEAVE = FILM_ON ? +(FQ.get('weave') ?? 0.4) : 0;
     const comp = new THREE.ShaderMaterial({
       uniforms: { tColor: { value: rt.texture }, tDepth: { value: depth }, tAO: { value: rtAO.texture },
                   uInvProj: { value: new THREE.Matrix4() }, uProj: { value: new THREE.Matrix4() },
@@ -12478,10 +12484,13 @@ const POST = (() => {
                   uRes: { value: new THREE.Vector2(w, h) }, uExposure: { value: 1.2 }, uLift: { value: new THREE.Vector3(0.012, 0.008, 0.0) },
                   uGain: { value: new THREE.Vector3(1.04, 1.0, 0.93) }, uSat: { value: 1.08 }, uVig: { value: 0.22 },
                   uView: { value: 1 }, uContrast: { value: 1.2 }, tLUT: { value: lutTex || lut0 },
+                  uGrain: { value: GRAIN }, uSeed: { value: 0 }, uWeave: { value: new THREE.Vector2() }, uZoom: { value: WEAVE > 0 ? 1 + 4 * WEAVE / W : 1 },
                   uLUT: { value: AL ? new THREE.Vector4(1, AL.stops[0], AL.stops[1], AL.size) : new THREE.Vector4(0, -10, 6.5, 33) } },
-      vertexShader: vert,
+      vertexShader: 'uniform vec2 uWeave; uniform float uZoom; varying vec2 vUv; void main() { vUv = uv; gl_Position = vec4(position.xy * uZoom + uWeave * 2.0, 0.0, 1.0); }',
       fragmentShader: `uniform sampler2D tColor; uniform sampler2D tDepth; uniform sampler2D tAO;
         uniform float uAO, uFocus, uAperture, uMaxCoC, uSat, uVig, uExposure, uView, uContrast; uniform vec2 uRes; uniform vec3 uLift, uGain;
+        uniform float uGrain, uSeed;
+        float fhash(vec2 p) { p = fract(p * vec2(443.897, 441.423)); p += dot(p, p.yx + 19.19); return fract((p.x + p.y) * p.x); }
         uniform highp sampler3D tLUT; uniform vec4 uLUT;      // x: on, y and z: the shaper's stops about 0.18, w: size
         // Blender's view transform. With X5's own LUT (Blender's AgX with the Medium High Contrast look, dumped from its
         // OCIO config) when one is loaded; else three.js's AgX with that look's extra contrast applied in AgX's log
@@ -12540,6 +12549,12 @@ const POST = (() => {
           gl_FragColor.rgb = uView > 0.5 ? (uLUT.x > 0.5 ? lut(gl_FragColor.rgb) : srgb(agx(gl_FragColor.rgb))) : srgb(aces(gl_FragColor.rgb));
           vec2 q = vUv - 0.5; q.x *= 1.2;
           gl_FragColor.rgb *= 1.0 - uVig * smoothstep(0.25, 0.85, length(q));
+          if (uGrain > 0.0) {                                   // grain about one output pixel across, midtones most
+            vec2 gp = floor(gl_FragCoord.xy / ${dpr.toFixed(2)}) + vec2(uSeed * 7.13, uSeed * 3.71);
+            float n = fhash(gp) + fhash(gp + 17.3) - 1.0;
+            float l = dot(gl_FragColor.rgb, vec3(0.2126, 0.7152, 0.0722));
+            gl_FragColor.rgb += n * uGrain * mix(0.35, 1.0, 4.0 * l * (1.0 - l));
+          }
         }`,
       depthTest: false, depthWrite: false,
     });
@@ -12554,6 +12569,9 @@ const POST = (() => {
       for (const m of [ao, comp]) { m.uniforms.uProj.value.copy(camera.projectionMatrix); m.uniforms.uInvProj.value.copy(camera.projectionMatrixInverse); }
       comp.uniforms.uFocus.value = opts.focus ?? 3.0;
       comp.uniforms.uAperture.value = opts.aperture ?? 0.0;
+      { const sd = opts.seed ?? 0; comp.uniforms.uSeed.value = sd % 997;
+        const h = k => { const x = Math.sin(sd * 12.9898 + k * 78.233) * 43758.5453; return x - Math.floor(x); };
+        comp.uniforms.uWeave.value.set((h(1) - 0.5) * 2 * WEAVE / W, (h(2) - 0.5) * 2 * WEAVE / H); }
       renderer.setRenderTarget(rt); renderer.render(sceneMain, camera);
       quad.material = ao; renderer.setRenderTarget(rtAO); renderer.render(scene, ortho);
       quad.material = comp; renderer.setRenderTarget(target); renderer.render(scene, ortho); renderer.setRenderTarget(null);
