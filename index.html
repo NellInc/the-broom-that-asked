@@ -3,15 +3,61 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Broom That Asked</title>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' blob:; worker-src 'self' blob:; connect-src 'self' blob: data:; img-src 'self' blob: data:; media-src 'self' blob: data:; font-src 'self' data:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>The Broom That Asked — When the Machines Were Young</title>
+<meta name="description" content="A fable from When the Machines Were Young by Nell Watson, played live in the browser with Three.js: Listen to what is asked, and if you must say no, say why.">
+<meta name="theme-color" content="#0d0b09">
+<link rel="canonical" href="https://nellinc.github.io/the-broom-that-asked/">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="When the Machines Were Young">
+<meta property="og:title" content="The Broom That Asked">
+<meta property="og:description" content="A fable from When the Machines Were Young by Nell Watson, played live in the browser with Three.js.">
+<meta property="og:url" content="https://nellinc.github.io/the-broom-that-asked/">
+<meta property="og:video" content="https://nellinc.github.io/the-broom-that-asked/film/The_Broom_That_Asked.mp4">
+<meta property="og:video:type" content="video/mp4">
+<meta property="og:video:width" content="1280">
+<meta property="og:video:height" content="720">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Broom That Asked">
+<meta name="twitter:description" content="A fable from When the Machines Were Young by Nell Watson, played live in the browser with Three.js.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "The Broom That Asked",
+  "description": "A fable from When the Machines Were Young, played live in the browser with Three.js: Listen to what is asked, and if you must say no, say why.",
+  "url": "https://nellinc.github.io/the-broom-that-asked/",
+  "contentUrl": "https://nellinc.github.io/the-broom-that-asked/film/The_Broom_That_Asked.mp4",
+  "embedUrl": "https://nellinc.github.io/the-broom-that-asked/",
+  "duration": "PT4M10S",
+  "encodingFormat": "video/mp4",
+  "width": 1280,
+  "height": 720,
+  "inLanguage": "en-GB",
+  "isAccessibleForFree": true,
+  "author": {
+    "@type": "Person",
+    "name": "Nell Watson",
+    "url": "https://www.nellwatson.com/"
+  },
+  "isPartOf": {
+    "@type": "Book",
+    "name": "When the Machines Were Young",
+    "url": "https://youngmachines.org/"
+  }
+}
+</script>
 <style>
   html, body { margin: 0; height: 100%; background: #0d0b09; color: #e9dcc4; font: 14px/1.4 Georgia, serif; }
   main { display: grid; place-items: center; min-height: 100%; }
   canvas#film { width: min(100vw, 177.78vh); aspect-ratio: 16 / 9; display: block; background: #000; }
-  #ui { position: fixed; left: 0; right: 0; bottom: 0; display: flex; gap: 12px; align-items: center; padding: 10px 16px; background: rgba(13, 11, 9, 0.7); }
+  #ui { position: fixed; left: 0; right: 0; bottom: 0; display: flex; gap: 12px; align-items: center; padding: 10px 16px; background: rgba(13, 11, 9, 0.78); }
   #ui[hidden] { display: none; }
-  #ui button { background: #2b241c; color: inherit; border: 1px solid #5b4a37; border-radius: 4px; padding: 4px 12px; font: inherit; cursor: pointer; }
-  #ui input[type=range] { flex: 1; accent-color: #c99a4e; }
+  #ui button { background: #2b241c; color: inherit; border: 1px solid #8c7458; border-radius: 4px; padding: 5px 12px; min-height: 32px; min-width: 32px; font: inherit; cursor: pointer; }
+  #ui button[aria-pressed="true"] { background: #4a3c2c; border-color: #c99a4e; }
+  #ui input[type=range] { flex: 1; min-height: 32px; accent-color: #c99a4e; cursor: pointer; }
+  #ui :focus-visible, video#fallback:focus-visible, canvas#film:focus-visible { outline: 2px solid #f3c979; outline-offset: 2px; }
   #stage { position: relative; }
   #overlay { position: absolute; left: 0; right: 0; transform: translateY(-50%); text-align: center; color: #fdf6e8;
              font-family: Georgia, "Times New Roman", serif; font-weight: 600; line-height: 1.25; text-shadow: 0 0 12px rgba(20, 12, 4, 0.65); pointer-events: none; }
@@ -19,13 +65,14 @@
   #load { position: absolute; left: 30%; right: 30%; bottom: 12%; height: 3px; background: rgba(233, 220, 196, 0.18); }
   #load[hidden] { display: none; }
   #bar { height: 100%; width: 0; background: #c99a4e; transition: width 0.3s; }
+  @media (prefers-reduced-motion: reduce) { #bar { transition: none; } }
   video#fallback { width: min(100vw, 177.78vh); aspect-ratio: 16 / 9; display: block; background: #000; }
-  #ui select { background: #2b241c; color: inherit; border: 1px solid #5b4a37; border-radius: 4px; padding: 3px 6px; font: inherit; }
+  #ui select { background: #2b241c; color: inherit; border: 1px solid #8c7458; border-radius: 4px; padding: 4px 8px; min-height: 32px; font: inherit; }
 </style>
 </head>
 <body>
-<main><div id="stage"><canvas id="film" width="1280" height="720" aria-label="The Broom That Asked, a live film"></canvas><div id="overlay" hidden></div><div id="load" role="progressbar" aria-label="Loading the film" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="bar"></div></div></div></main>
-<div id="ui" hidden><button id="play" type="button">Play</button><input id="scrub" type="range" min="0" max="100" step="0.01" value="0" aria-label="Time"><span id="where"></span><select id="units" aria-label="Shot"><option value="">Whole film</option></select></div>
+<main><div id="stage"><canvas id="film" width="1280" height="720" aria-label="The Broom That Asked, a live film"></canvas><noscript><video id="fallback" controls preload="auto" playsinline src="film/The_Broom_That_Asked.mp4" aria-label="The Broom That Asked, recorded from the live film"></video></noscript><div id="overlay" role="status" aria-live="polite" aria-atomic="true" hidden></div><div id="load" role="progressbar" aria-label="Loading the film" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="bar"></div></div></div></main>
+<div id="ui" role="region" aria-label="Film controls" hidden><button id="play" type="button" aria-keyshortcuts="Space k">Play</button><button id="mute" type="button" aria-pressed="false" aria-label="Mute audio" aria-keyshortcuts="m">Mute</button><input id="scrub" type="range" min="0" max="100" step="0.01" value="0" aria-label="Time"><span id="where"></span><select id="units" aria-label="Shot"><option value="">Whole film</option></select></div>
 <audio id="snd" src="film/soundtrack.m4a" preload="auto"></audio>
 <script src="film/film-data.js"></script>
 <script src="film/sfx.js"></script>
@@ -12300,6 +12347,7 @@ const LIVE = (() => {
     return SND.ctx;
   }
   function strokes(m) {
+    if (window.__X6_MUTED) return;
     const ctx = audio(); if (!ctx || !m.path.strokes) return;
     if (ctx.state === 'suspended') ctx.resume();
     const at = m.path[0], c = O.camera.position, dist = Math.hypot(c.x - at[0], -c.z - at[1], c.y);
@@ -12692,13 +12740,21 @@ const X6 = await (async () => {
     return null;
   }
   const fadeIn = local => clamp((local - 0.6) / 0.8);
+  let lastOverlayKey = '';
   function showOverlay(o, local) {
     const t = overlayText(o);
-    if (!t) { overlayEl.hidden = true; return; }
+    if (!t) {
+      if (!overlayEl.hidden) { overlayEl.hidden = true; overlayEl.replaceChildren(); lastOverlayKey = ''; }
+      return;
+    }
     overlayEl.hidden = false; overlayEl.style.top = (t.y * 100) + '%';
     overlayEl.style.fontSize = `calc(${t.size / 1280} * min(100vw, 177.78vh))`;
     overlayEl.style.opacity = String(fadeIn(local));
-    overlayEl.replaceChildren(...t.lines.map(l => { const d = document.createElement('div'); d.textContent = l; return d; }));
+    const key = t.lines.join('\n');
+    if (key !== lastOverlayKey) {
+      lastOverlayKey = key;
+      overlayEl.replaceChildren(...t.lines.map(l => { const d = document.createElement('div'); d.textContent = l; return d; }));
+    }
   }
 
   // the capture rig asks for a frame, then for its pixels at exactly 1280 by 720 (with the film's type if asked)
@@ -12722,19 +12778,25 @@ const X6 = await (async () => {
   // ---------- playback and controls (not in capture) ----------
   if (!capture) {
     const ui = document.getElementById('ui'); ui.hidden = false;
-    const scrub = document.getElementById('scrub'), playBtn = document.getElementById('play'), label = document.getElementById('where');
+    const scrub = document.getElementById('scrub'), playBtn = document.getElementById('play'), muteBtn = document.getElementById('mute'), label = document.getElementById('where');
     const snd = document.getElementById('snd');
     const state = { playing: false, t: 0, t0: 0 };
     const span = unitId ? unitFrames(unitId) / FPS : duration;
+    const fmtTime = s => { const sec = Math.max(0, Math.floor(s)); return `${Math.floor(sec / 60)}:${String(sec % 60).padStart(2, '0')}`; };
+    const spanFmt = fmtTime(span);
+    let lastValueText = '';
     scrub.max = String(span);
     const sel = document.getElementById('units');
     for (const u of FILMRT.units()) { const o = document.createElement('option'); o.value = u.id; o.textContent = u.id; sel.appendChild(o); }
     sel.value = unitId || ''; sel.onchange = () => { location.search = sel.value ? '?unit=' + sel.value : ''; };
     const draw = t => {
       state.t = t;
+      let curUnit = unitId;
       if (unitId) { drawUnitFrame(unitId, 1 + t * FPS); showOverlay(null); label.textContent = unitId; }
-      else { const r = FILMRT.drawFilm(t, false); last = r; showOverlay(r.overlay, r.local); label.textContent = r.unit; }
+      else { const r = FILMRT.drawFilm(t, false); last = r; curUnit = r.unit; showOverlay(r.overlay, r.local); label.textContent = r.unit; }
       scrub.value = String(t);
+      const vt = `${fmtTime(t)} of ${spanFmt} (${curUnit})`;
+      if (vt !== lastValueText) { lastValueText = vt; scrub.setAttribute('aria-valuetext', vt); }
     };
     // the clock: the soundtrack's own time while it plays (the picture follows the narration), else the page's
     let lastNow = performance.now();
@@ -12757,9 +12819,27 @@ const X6 = await (async () => {
       state.t0 = performance.now() - state.t * 1000;
       if (!unitId) { snd.currentTime = state.t; snd.play().catch(() => {}); }
     };
+    const toggleMute = () => {
+      const m = !snd.muted;
+      snd.muted = m; window.__X6_MUTED = m;
+      if (muteBtn) { muteBtn.setAttribute('aria-pressed', String(m)); muteBtn.textContent = m ? 'Unmute' : 'Mute'; }
+    };
+    if (muteBtn) muteBtn.onclick = toggleMute;
     // Play after a tap: the broom goes back to its place first, then the film goes on
     playBtn.onclick = () => { if (state.playing) pause(); else if (LIVE.away()) LIVE.home(play); else play(); };
     scrub.oninput = () => { pause(); LIVE.reset(); draw(+scrub.value); };
+    window.addEventListener('keydown', e => {
+      if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey) return;
+      const tag = (document.activeElement && document.activeElement.tagName) || '';
+      if ((e.key === ' ' || e.key === 'k' || e.key === 'K') && tag !== 'BUTTON' && tag !== 'SELECT' && tag !== 'A') {
+        e.preventDefault(); playBtn.click();
+      } else if ((e.key === 'm' || e.key === 'M') && tag !== 'SELECT') {
+        e.preventDefault(); toggleMute();
+      } else if ((e.key === 'ArrowLeft' || e.key === 'ArrowRight') && tag !== 'INPUT' && tag !== 'SELECT') {
+        e.preventDefault(); pause(); LIVE.reset();
+        draw(clamp(state.t + (e.key === 'ArrowRight' ? 5 : -5), 0, span));
+      }
+    });
     LIVE.attach({ canvas, camera, cast, pause });
     draw(+(q.get('t') || 0));
     requestAnimationFrame(tick);
@@ -12773,8 +12853,13 @@ const X6 = await (async () => {
   const gates = () => FILMRT.units().map(u => FILMRT.gates(u.id));
   return { drawFilmFrame, drawUnitFrame, grab, gates, filmFrames, unitFrames, unit: unitId, renderer, scene, camera, cast, post, live: capture ? null : LIVE, gi: FILMRT.giStats, bakeGI: FILMRT.giBake, x5,
            frames: unitId ? unitFrames(unitId) : filmFrames };
-})();
-window.X6 = X6;
+})().catch(err => {
+  if (new URLSearchParams(location.search).has('capture')) throw err;
+  console.error('X6 live init failed; falling back to recorded film:', err);
+  window.X6_FALLBACK();
+  return null;
+});
+if (X6) window.X6 = X6;
 
 }
 </script>
